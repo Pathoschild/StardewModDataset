@@ -6,7 +6,7 @@
 	"Description": "ScriptCommandPlus (SCP) A lightweight mod that adds three commands usable in Content Patcher events or other SMAPI mods:\n<br />\n<br />[list]\n<br />[*]/propose\u00A0— NPC proposes marriage to the player\n<br />[/list]\n<br />[list]\n<br />[*]\uFEFF/breakup\u00A0— NPC breaks up with the player\n<br />[/list]\n<br />[list]\n<br />[*]\uFEFF/divorce\u00A0— NPC divorces the player\n<br />[/list]\n<br />\n<br />\n<br />All in-game relationship states are updated automatically. No manual adjustments needed.\n<br />\n<br />No C# coding required. No bundled content.\u00A0\n<br />\n<br />It works for any character, from the vanilla game or mods, as long as they are a\u00A0datable NPC.\n<br />\n<br />\n<br />[size=4][b]About\u00A0\u00A0polygamy\n<br />\n<br />[/b][/size]This optional file is intended for players using polygamy/multi-spouse mods. It modifies the core commands to ensure compatibility.\n<br />\n<br />The main difference is the behavior of the /divorce command:\n<br />\n<br />[list]\n<br />[*][b]Standard Version (Main File):[/b] The spouse and their room/patio are removed immediately.\n<br />[*][b]Polyamory Version (This File):[/b] To ensure safe compatibility, divorce is finalized [b]overnight[/b]. After using the command, the spouse will be gone the [b]next morning[/b].\n<br />[/list]\n<br />If you have any mod that allows multiple spouses, please download this version instead of the main file to avoid potential bugs and save file issues.\n<br />\n<br />[url=https://github.com/HelriaVellon/ScriptCommandPlus]Source code available on GitHub[/url]",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/35751",
 	"Version": "1.6.0",
-	"Updated": "2025-09-28T14:12:31+00:00",
+	"Updated": "2026-11-28T15:05:53+00:00",
 	"Downloads": [
 		{
 			"Id": 141891,
@@ -45,20 +45,20 @@
 			}
 		},
 		{
-			"Id": 144045,
+			"Id": 192932,
 			"Type": "Optional",
 			"DisplayName": "ScriptCommandPlus (Polyamory Compatible Version)",
-			"FileName": "ScriptCommandPlus (Polyamory Compatible Version)-35751-1-6-1759068751.zip",
+			"FileName": "bc/e5/8d/bce58d6f-2377-4998-9168-129a771dddb2",
 			"Description": "This version is for polygamy/multi-spouse players. It allows the propose and divorce commands to work correctly with multiple spouses.",
 			"Version": "1.6",
-			"SizeInBytes": 7487,
-			"Uploaded": "2025-09-28T14:12:31+00:00",
+			"SizeInBytes": 7992,
+			"Uploaded": "2026-11-28T15:05:53+00:00",
 			"Mods": [
 				{
-					"Id": "Helria.SCP",
+					"Id": "Helria.ScriptCommandPlus",
 					"DisplayName": "SCP",
 					"Type": "Smapi",
-					"RelativePath": "ScriptCommandPlus_PolyamoryCompatible",
+					"RelativePath": "ScriptCommandPlus (Polyamory Compatible Version\\ScriptCommandPlus_PolyamoryCompatible",
 					"Manifest": {
 						"Name": "SCP",
 						"Description": "Adds custom commands for CP events to trigger NPC-initiated propose, breakup, and divorce using C# logic---Polyamory Compatible",
@@ -70,12 +70,12 @@
 						"UpdateKeys": [
 							"Nexus:35751"
 						],
-						"UniqueId": "Helria.SCP"
+						"UniqueId": "Helria.ScriptCommandPlus"
 					}
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342530733,
+				"Uid": 5596342579620,
 				"CategoryId": 3,
 				"Primary": false
 			}

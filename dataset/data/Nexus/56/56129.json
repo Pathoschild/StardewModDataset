@@ -1,0 +1,54 @@
+{
+	"Site": "Nexus",
+	"Id": 56129,
+	"Name": "Spouse Spots",
+	"Author": "aedenthorn",
+	"Description": "[u][b][size=5]Overview[/size][/b][/u]\n<br />\n<br />This mod lets players give spouses specific spots in the farmhouse that function similarly to the outdoor spouse patio.\n<br />\n<br />To do so, you will have to either create a config.json file in the mod's folder, or load the game once with the mod installed to have it created.\n<br />\n<br />Then, edit the file to include your spouse and run the game again.\n<br />\n<br />By default, the mod is compatible with the random furniture inspection that spouses may undertake, but neither will conflict with the other. You can disable vanilla furniture inspection in the config by setting PreventWandering to true.\n<br />\n<br />The mod works with [url=https://www.nexusmods.com/stardewvalley/mods/10021]Free Love[/url] for placing multiple spouses or roommates at the beginning of the day.\n<br />\n<br />\n<br />[u][b][size=5]Usage[/size][/b][/u]\n<br />\n<br />Here's an example config that was used for the mod's screenshot:\n<br />\n<br />\u00A0\n<br />[code]{\n<br />\u00A0 \u00A0 \"ModEnabled\": true,\n<br />\u00A0 \u00A0 \"Debug\": false,\n<br />\u00A0 \u00A0 \"ChancePerTick\": 0.0006,\n<br />\u00A0 \u00A0 \"ChanceAtNewDay\": 0.25,\n<br />\u00A0 \u00A0\"PreventWandering\": false,\n<br />\u00A0 \u00A0 \"Animations\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \"EmilyMeditate\": \"24/24 24 24 24 24 25 25 25 25 25/25\"\n<br />\u00A0 \u00A0 },\n<br />\u00A0 \u00A0 \"Dialogues\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \"EmilyMeditate\": \"Emily is busy meditating...$7\"\n<br />\u00A0 \u00A0 },\n<br />\u00A0 \u00A0 \"Spots\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \"Emily\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"EmilyMeditate\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Weight\": 1,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Tile\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"X\": 21,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Y\": 14\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 },\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"StartTime\": 600,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"EndTime\": 1500,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"StayTime\": 100,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Facing\": 2,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Dialogues\": [\"EmilyMeditate\"],\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Animations\": [\"EmilyMeditate\"],\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"MinFarmHouseLevel\": -1,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"MaxFarmHouseLevel\": 2147483647\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 }\n<br />}[/code]This gives Emily a 25% chance to start the day meditating in the NW corner room, and a 0.06% chance at every tick of going there to meditate throughout the day (the same chance spouses have of going to look at a random piece of furniture) until 3PM.\n<br />\n<br />If multiple spots are designated for a given character, they will be chosen randomly based on the Weight field.\n<br />\n<br />Once at her spot, she will stay there for 1 hour (100 = 1 hour), and perform the animation called EmilyMeditate. The config allows you to create the animation string as I've done above, but this just adds the animation to Data/animationDescriptions for you, so you can alternatively use an animation from that file. Animations are split into three parts - the first part is the intro, the second part is looped continuously, and the third part is the outro at the end. Numbers refer to the index on the character sprite sheet, left to right from top to bottom.\n<br />\n<br />Talking to Emily responds with the custom dialogue EmilyMeditate, which is also created by the config above. Again this simply adds that dialogue string to Characters/Dialogue/MarriageDialogue, so you can alternatively use any dialogue string from that file.\n<br />\n<br />\n<br />[u][b][size=5]Content Patcher[/size][/b][/u]\n<br />\n<br />Modders can also use Content Patcher to create set places for NPCs, if that is interesting. E.g.:\n<br />\n<br />[code]{\n<br />\u00A0 \u00A0 \"Format\": \"2.9.0\",\n<br />\u00A0 \u00A0 \"Changes\": [\n<br />\u00A0 \u00A0 \u00A0 \u00A0 {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Action\": \"EditData\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Target\": \"aedenthorn.SpouseSpots/dict\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Entries\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Emily\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"EmilyMeditate\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Weight\": 1,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Tile\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"X\": 21,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Y\": 14\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 },\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"StartTime\": 600,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"EndTime\": 1500,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"StayTime\": 100,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Facing\": 2,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Dialogues\": [\"EmilyMeditate\"],\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Animations\": [\"EmilyMeditate\"],\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"MinFarmHouseLevel\": -1,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"MaxFarmHouseLevel\": 2147483647\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 },\n<br />\u00A0 \u00A0 \u00A0 \u00A0 {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Action\": \"EditData\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Target\": \"Characters/Dialogue/MarriageDialogue\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Entries\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"EmilyMeditate\": \"Emily is busy meditating...$7\"\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 },\n<br />\u00A0 \u00A0 \u00A0 \u00A0 {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Action\": \"EditData\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Target\": \"Data/animationDescriptions\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Entries\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"EmilyMeditate\": \"24/24 24 24 24 24 25 25 25 25 25/25\"\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 ]\n<br />}[/code]\n<br />[u][b][size=5]Technical[/size][/b][/u]\n<br />\n<br />Requires SMAPI.\n<br />\n<br />Implements a\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url]\u00A0interface to change config settings in-game. To change colors, you will need [url=https://www.nexusmods.com/stardewvalley/mods/10505]GMCM Options[/url] as well.\n<br />\n<br />Translations should use config variable names as the keys, adding .Desc to the end of the key for hover descriptions.\n<br />\n<br />Code is at [url=https://github.com/aedenthorn/StardewValleyMods]https://github.com/aedenthorn/StardewValleyMods[/url].\n<br />\n<br />A list of all my mods for Stardew Valley is available at [url=https://www.nexusmods.com/stardewvalley/articles/895]https://www.nexusmods.com/stardewvalley/articles/895[/url].",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56129",
+	"Version": "0.3.0",
+	"Updated": "2026-11-28T16:31:01+00:00",
+	"Downloads": [
+		{
+			"Id": 192938,
+			"Type": "Main",
+			"DisplayName": "SpouseSpots",
+			"FileName": "08/50/e3/0850e305-4641-42a9-84cb-4b982a2e9bc3",
+			"Description": "Changes:<br /><br />Switched to Dialogues and Animations for allowing random choice<br />Added option to prevent vanilla random wandering",
+			"Version": "0.3.0",
+			"SizeInBytes": 24607,
+			"Uploaded": "2026-11-28T16:31:01+00:00",
+			"Mods": [
+				{
+					"Id": "aedenthorn.SpouseSpots",
+					"DisplayName": "Spouse Spots",
+					"Type": "Smapi",
+					"RelativePath": "SpouseSpots",
+					"Manifest": {
+						"Name": "Spouse Spots",
+						"Description": "Spouse Spots.",
+						"Author": "aedenthorn",
+						"Version": "0.3.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "SpouseSpots.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:56129"
+						],
+						"UniqueId": "aedenthorn.SpouseSpots"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342579626,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342442817,
+		"UploaderId": 18901754,
+		"CategoryId": 5,
+		"Adult": false
+	}
+}

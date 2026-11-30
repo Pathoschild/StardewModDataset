@@ -1,0 +1,103 @@
+{
+	"Site": "Nexus",
+	"Id": 55970,
+	"Name": "Fish Tank Capacity",
+	"Author": "aedenthorn",
+	"Description": "[u][b][size=5]Overview[/size][/b][/u]\n<br />\n<br />This mod lets you put as much stuff in fish tanks, aquariums, etc. as you like and customize both decoration appearance and position.\n<br />\n<br />By default, it removes all fish tank limits (technically sets the limit of each category to 2,147,483,647), but you can set limit multipliers or set custom limits in the config.\n<br />\n<br />It also lets you add items not normally allowed in fish tanks as decorations by holding down the modifier key (default [b]Left Shift[/b]) while adding the item.\n<br />\n<br />Note that fish tanks have a limited number of decoration slots, so there is a maximum to the number of decorations displayed at one time.\n<br />\n<br />Also check out [b][url=https://www.nexusmods.com/stardewvalley/mods/56087]Fish Tank Wallpaper[/url][/b] for adding wallpaper to fish tanks.\n<br />\n<br />\n<br />[u][b][size=5]Decoration Position[/size][/b][/u]\n<br />\n<br />The vanilla game resets decoration positions randomly each time you pick up a fish tank. With this mod, you can lock decoration positions by holding down the mod key (default [b]Left Shift[/b]), hovering over a decoration, and pressing the lock key (default [b]L[/b]). Locked decorations will display a lock icon when holding down the mod key.\n<br />\n<br />You can also shift a decoration's position, locked or not, by hovering over the decoration, holding down the mod key, and pressing one of the shift keys (default are the NumPad direction keys).\n<br />\n<br />\n<br />[u][b][size=5]Custom Decoration Display[/size][/b][/u]\n<br />\n<br />Modders can cause specific objects to display differently from their ordinary appearance, similar to the modified appearances of ordinary fish tank decorations, using Content Patcher, e.g.:\n<br />\n<br />[code]{\n<br />\u00A0 \u00A0 \"Format\": \"2.9.0\",\n<br />\u00A0 \u00A0 \"Changes\": [\n<br />\u00A0 \u00A0 \u00A0 \u00A0 {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Action\": \"Load\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Target\": \"aedenthorn.SeaweedDecorationCP/seaweed\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"FromFile\": \"assets/seaweed.png\"\n<br />\u00A0 \u00A0 \u00A0 \u00A0 },\n<br />\u00A0 \u00A0 \u00A0 \u00A0 {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Action\": \"EditData\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Target\": \"aedenthorn.FishTankCapacity/decor\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Entries\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"152\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Seaweed1\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Texture\": \"aedenthorn.SeaweedDecorationCP/seaweed\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"SourceRect\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"X\": 0,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Y\": 0,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Width\": 16,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Height\": 16\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 },\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Frames\": 4,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"FrameRate\": 120,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Scale\": 4\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 ]\n<br />}[/code]This causes seaweed to display using a custom animated sprite when placed in a fish tank. I've included a pack using the above code in the optional files if you want to use it as a template.\u00A0\n<br />\n<br />Frames and FrameRate should be omitted for non-animated decorations. Frames are taken from the source texture in horizontal order. FrameRate is the number of ticks per frame.\n<br />\n<br />Note that the dictionary value is itself a dictionary, so you can include multiple entries and the mod will choose one at random, similar to how seaweed ordinarily\u00A0has a random appearance taken from three different sprites. The keys for the sub-dictionary can be anything as long as they are unique among the dictionary.\n<br />\n<br />The above method works for items not ordinarily placeable in fish tanks as well.\n<br />\n<br />\n<br />[u][b][size=5]Technical[/size][/b][/u]\n<br />\n<br />Requires SMAPI.\n<br />\n<br />Implements a\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url]\u00A0interface to change config settings in-game.\n<br />\n<br />Translations should use config variable names as the keys, adding .Desc to the end of the key for hover descriptions.\n<br />\n<br />Code is at [url=https://github.com/aedenthorn/StardewValleyMods]https://github.com/aedenthorn/StardewValleyMods[/url].\n<br />\n<br />A list of all my mods for Stardew Valley is available at [url=https://www.nexusmods.com/stardewvalley/articles/895]https://www.nexusmods.com/stardewvalley/articles/895[/url].\n<br />\n<br />7000e6e4-2c0d-40e5-b0ef-134c496c17b2",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/55970",
+	"Version": "0.6.0",
+	"Updated": "2026-11-29T11:27:48+00:00",
+	"Downloads": [
+		{
+			"Id": 192910,
+			"Type": "Optional",
+			"DisplayName": "Seaweed Decoration",
+			"FileName": "7f/68/9b/7f689b54-62d5-4d63-8163-cbd47ca02d8d",
+			"Description": "An example of a custom decoration appearance, making seaweed animated.",
+			"Version": "0.1.1",
+			"SizeInBytes": 2023,
+			"Uploaded": "2026-11-28T11:27:38+00:00",
+			"Mods": [
+				{
+					"Id": "aedenthorn.SeaweedDecorationCP",
+					"DisplayName": "Seaweed Decoration",
+					"Type": "ContentPack",
+					"RelativePath": "[CP] [FTC] Seaweed Decoration",
+					"Manifest": {
+						"Name": "Seaweed Decoration",
+						"Description": "Seaweed Decoration.",
+						"Author": "aedenthorn",
+						"Version": "0.1.1",
+						"MinimumApiVersion": "4.0.0",
+						"MinimumGameVersion": "1.6.0",
+						"ContentPackFor": {
+							"UniqueId": "Pathoschild.ContentPatcher",
+							"MinimumVersion": "2.4.0"
+						},
+						"Dependencies": [
+							{
+								"UniqueId": "Pathoschild.ContentPatcher",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "aedenthorn.FishTankCapacity",
+								"IsRequired": true
+							}
+						],
+						"UpdateKeys": [
+							"Nexus:55970@Seaweed"
+						],
+						"UniqueId": "aedenthorn.SeaweedDecorationCP"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342579598,
+				"CategoryId": 3,
+				"Primary": false
+			}
+		},
+		{
+			"Id": 193053,
+			"Type": "Main",
+			"DisplayName": "Fish Tank Capacity",
+			"FileName": "f9/fe/55/f9fe558e-9a4e-429b-898b-58491f3d1ff4",
+			"Description": "Changes:<br /><br />Added locking and shifting decorations<br />Take control of vanilla decorations for better integration",
+			"Version": "0.6.0",
+			"SizeInBytes": 28061,
+			"Uploaded": "2026-11-29T11:27:48+00:00",
+			"Mods": [
+				{
+					"Id": "aedenthorn.FishTankCapacity",
+					"DisplayName": "Fish Tank Capacity",
+					"Type": "Smapi",
+					"RelativePath": "FishTankCapacity",
+					"Manifest": {
+						"Name": "Fish Tank Capacity",
+						"Description": "Fish Tank Capacity.",
+						"Author": "aedenthorn",
+						"Version": "0.6.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "FishTankCapacity.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:55970"
+						],
+						"UniqueId": "aedenthorn.FishTankCapacity"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342579741,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342442658,
+		"UploaderId": 18901754,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}

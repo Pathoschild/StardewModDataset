@@ -1,0 +1,51 @@
+{
+	"Site": "Nexus",
+	"Id": 56147,
+	"Name": "TreeSeedPredictor",
+	"Author": "lyrasatlas",
+	"Description": "[b]ree Seed Predictor[/b] shows, on each tile, exactly how many seeds a felled tree will drop there.\n<br />When you chop down a tree in Stardew Valley, it drops 0–2 seeds. Many players deliberately plant oaks on tiles that are guaranteed to give 2 acorns — but that number comes from the game's RNG and is completely invisible.\n<br />This mod replays the exact same sequence of random calls that vanilla\n<br />[code]Tree.performToolAction[/code]makes, computes the result for every tile, and marks them with a cyan square:\n<br />[list]\n<br />[*]The number inside the square is how many seeds that tile will drop[/*]\n<br />[/list][list]\n<br />[*]Squares are anchored to the ground — they follow the terrain when you walk or the camera pans[/*]\n<br />[/list][list]\n<br />[*]Defaults to acorns; cycle to maple seed / pine cone / mahogany seed[/*]\n<br />[/list][b]Why it is accurate:[/b] the RNG is seeded only from [i]save ID + days played + tile coordinates[/i] — not from chopping order, daily luck, or farm type. So the result can be computed in advance. Every step that consumes extra random numbers in vanilla (having read [i]Woody's Secret[/i], the Lumberjack profession, sap and other\n<br />[code]ChopItems[/code]) is replayed in the same order.\n<br />[quote]The in-game UI text is Simplified Chinese.[/quote][heading]Installation instructions[/heading]\n<br />[list=1]\n<br />[*]Install [b]SMAPI 4.0.0[/b] or later[/*]\n<br />[/list][list=1]\n<br />[*]Extract the\n<br />[code]TreeSeedPredictor[/code]folder into your game's\n<br />[code]Mods[/code]directory[/*]\n<br />[/list][list=1]\n<br />[*]Launch the game through SMAPI and load any save[/*]\n<br />[/list]In-game keys:\n<br />[table][tr][td]Key[/td]\n<br />[td]Action[/td]\n<br />[/tr]\n<br />[tr][td][b]F8[/b][/td]\n<br />[td]Toggle the overlay[/td]\n<br />[/tr]\n<br />[tr][td][b]F7[/b][/td]\n<br />[td]Cycle the day: today → tomorrow → … → +7 → 8-day overlay → back to today[/td]\n<br />[/tr]\n<br />[tr][td][b]F9[/b][/td]\n<br />[td]Cycle the seed: acorn → maple seed → pine cone → mahogany seed[/td]\n<br />[/tr]\n<br />[/table]SMAPI console commands:\n<br />[code]acorn[/code],\n<br />[code]acorn here[/code],\n<br />[code]acorn day 14[/code],\n<br />[code]acorn all[/code],\n<br />[code]acorn diag[/code].\n<br />[heading]Main features[/heading]\n<br />[b]Per-tile, exact values[/b] Not a probability hint — a definite number.\n<br />[b]Multi-day preview[/b] Press F7 to look up to 7 days ahead, or enter 8-day overlay mode where the number becomes \"days from now\" and the colour encodes the day.\n<br />[b]True to vanilla[/b]\n<br />[list]\n<br />[*]Reading [i]Woody's Secret[/i] consumes one extra random number → handled[/*]\n<br />[/list][list]\n<br />[*]The Lumberjack profession's extra hardwood loop consumes random numbers → handled[/*]\n<br />[/list][list]\n<br />[*]Foraging level 0 means no seed drop at all → shown correctly as unmarked[/*]\n<br />[/list][list]\n<br />[*]Legacy-random saves (\n<br />[code]useLegacyRandom[/code]) use a different formula → followed automatically[/*]\n<br />[/list][list]\n<br />[*]Multiplayer uses a different RNG seed → supported[/*]\n<br />[/list][list]\n<br />[*]Other mods that edit\n<br />[code]Data/WildTrees[/code]→ read live, so changes are respected[/*]\n<br />[/list][b]Display only[/b] Nothing is written to your save, no vanilla file is modified, and drop results are untouched. Disable or uninstall and the game behaves exactly as before.\n<br />[b]Lightweight[/b] Only visible tiles are computed, results are cached, and the multi-day overlay fills in over a few frames.\n<br />[b]Configurable[/b]\n<br />[code]config.json[/code]exposes the hotkeys, default seed, day offset, opacity, whether to also mark \"1 seed\" tiles, and water filtering.\n<br />[heading]Requirements[/heading]\n<br />[list]\n<br />[*][b]Stardew Valley 1.6+[/b][/*]\n<br />[/list][list]\n<br />[*][b]SMAPI 4.0.0+[/b][/*]\n<br />[/list][heading]Shout outs[/heading]\n<br />[list]\n<br />[*][b]BlaDe[/b] — the Tree Felling mode in the desktop [i]Map Predictor[/i] was the main inspiration and confirmed this RNG could be predicted per tile[/*]\n<br />[/list][list]\n<br />[*][b]Pathoschild[/b] — SMAPI, without which none of this exists[/*]\n<br />[/list][list]\n<br />[*][b]琴殇Melanody[/b] — the Bilibili tutorial that introduced this tool family to Chinese players[/*]\n<br />[/list][list]\n<br />[*]Everyone maintaining the drop-mechanics notes on the Stardew Valley wiki[/*]\n<br />[/list][heading]Known limitations[/heading]\n<br />[list]\n<br />[*]Water tiles are hidden (this filter can be disabled in the config)[/*]\n<br />[/list][list]\n<br />[*]Future-day predictions assume your [b]current[/b] professions / levels / book state[/*]\n<br />[/list][list]\n<br />[*]If another mod rewrites the chopping code with Harmony (rather than editing data), predictions will diverge from vanilla[/*]\n<br />[/list][list]\n<br />[*]In multiplayer the prediction assumes [i]you[/i] fell the tree; if someone else does, their professions and book state apply[/*]\n<br />[/list]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56147",
+	"Version": "1",
+	"Updated": "2026-11-28T16:27:39+00:00",
+	"Downloads": [
+		{
+			"Id": 192937,
+			"Type": "Main",
+			"DisplayName": "TreeSeedPredictor V1.6.0",
+			"FileName": "6b/17/83/6b1783b2-d7f5-407e-a03c-5e6a6b4556f1",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 14612,
+			"Uploaded": "2026-11-28T16:27:39+00:00",
+			"Mods": [
+				{
+					"Id": "Lyra.TreeSeedPredictor",
+					"DisplayName": "Tree Seed Predictor",
+					"Type": "Smapi",
+					"Manifest": {
+						"Name": "Tree Seed Predictor",
+						"Description": "在游戏内用青色方框标出第 N 天砍树会掉几颗种子（默认橡子），可逐日查看或叠加未来 8 天。",
+						"Author": "Lyra",
+						"Version": "1.6.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "TreeAcornPredictor.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "Lyra.TreeSeedPredictor"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342579625,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342442835,
+		"UploaderId": 260936887,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}
