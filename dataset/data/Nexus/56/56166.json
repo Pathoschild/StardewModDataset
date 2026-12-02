@@ -3,10 +3,10 @@
 	"Id": 56166,
 	"Name": "CabinSwap - More Farmers Than Cabins",
 	"Author": "Lumistea",
-	"Description": "[size=5][b]CabinSwap[/b][/size]\n<br />[i]More registered farmers than cabins. Nobody left out.[/i]\n<br />\n<br />Want lots of farmers on your save, but only a few of them ever online at the same time? CabinSwap keeps a hard limit on cabins (and so on players online together) while still letting new players join.\n<br />\n<br />[size=4][b]How it works[/b][/size]\n<br />[list]\n<br />[*]Every farmer keeps [b]their own cabin permanently[/b]: same interior, same upgrades, same data. Nothing is copied or relinked.[/*]\n<br />[*]Only a limited number of cabins stand on the farm (the [b]MaxVisibleCabins[/b] setting). Any other cabin is parked [b]off the map[/b], and the mod swaps cabins in and out as needed.[/*]\n<br />[*]When a farmer whose cabin is parked comes online (this includes brand-new players), their cabin is swapped in. It takes the spot of an unclaimed cabin first, otherwise the cabin of the farmer who has been offline the longest. Cabins with visitors inside are picked last.[/*]\n<br />[*]Cabins whose owner is online are never touched. Visitors inside a cabin that gets parked are not trapped: its exit is redirected.[/*]\n<br />[*]The online limit is the number of cabins on the farm plus the host. When the farm is full, players see the normal \"No available cabins\" screen.[/*]\n<br />[*]Once your target is reached, a hidden spare cabin keeps one \"New Farmer\" slot open for newcomers.[/*]\n<br />[/list]Until the target is reached, you build cabins with Robin as usual. If you raise the target, the mod waits until you have actually built the extra cabins. If you lower it, existing cabins stay where they are; hide extras with the optional hidecabin command.\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[list]\n<br />[*]Stardew Valley 1.6.15 or newer, SMAPI 4.3.2 or newer.[/*]\n<br />[*][b]Host only.[/b] Clients do not need the mod and can join with a vanilla game.[/*]\n<br />[*]Incompatible with JunimoServer.[/*]\n<br />[*]Optional: Unlimited Players by Armitxes, if you want more cabins than the vanilla Robin limit allows.[/*]\n<br />[/list][size=4][b]Installation[/b][/size]\n<br />[list=1]\n<br />[*]Install the latest SMAPI.[/*]\n<br />[*]Unzip this mod into [font=Courier New]Stardew Valley/Mods[/font].[/*]\n<br />[*]Run the game through SMAPI, host a co-op farm, then edit [font=Courier New]config.json[/font] if you want.[/*]\n<br />[/list][size=4][b]Configuration[/b][/size]\n<br />[list]\n<br />[*][b]MaxVisibleCabins[/b] (default 7, which means up to 8 players online including the host). Set it to 0 to turn the swapping off completely.[/*]\n<br />[*][b]AdminIds[/b]: list of player IDs allowed to run admin chat commands. The host is always an admin.[/*]\n<br />[/list][size=4][b]Commands[/b][/size]\n<br />Chat commands work for any player, no mod needed on their side:\n<br />[list]\n<br />[*][font=Courier New]l!help[/font], [font=Courier New]l!myid[/font] (shows your player ID), [font=Courier New]l!cabins[/font][/*]\n<br />[*]Admins only: [font=Courier New]l!setcabins &lt;number&gt;[/font] and [font=Courier New]l!hidecabin [owner name][/font][/*]\n<br />[/list]Console commands (host): list_cabins, offline, setcabins, hidecabin.\n<br />\n<br />[size=4][b]Known limitations[/b][/size]\n<br />[list]\n<br />[*]Early release, tested so far with small groups only. Please back up your save first.[/*]\n<br />[*]Not yet tested: large groups of players online at once.[/*]\n<br />[*]If you uninstall the mod while some cabins are parked off the map, those farmers will have no cabin on the farm, and there is no recovery tool yet.[/*]\n<br />[*][b]Not compatible with JunimoServer[/b] (dedicated-server mod). Both mods manage cabins and the farmhand join list, and they conflict when used together. Do not install both.[/*]\n<br />[/list][size=4][b]Reporting bugs[/b][/size]\n<br />Please include your SMAPI log (upload it at smapi.io/log and share the link), what you did, and what you expected.\n<br />\n<br />[size=4][b]Credits[/b][/size]\n<br />Parts of this mod are adapted from JunimoServer (MIT License).",
+	"Description": "[size=5][b]CabinSwap[/b][/size]\n<br />[i]More registered farmers than cabins. Nobody left out.[/i]\n<br />\n<br />Want lots of farmers on your save, but only a few of them ever online at the same time? CabinSwap keeps a hard limit on cabins (and so on players online together) while still letting new players join.\n<br />\n<br />[size=4][b]How it works[/b][/size]\n<br />[list]\n<br />[*]Every farmer keeps [b]their own cabin permanently[/b]: same interior, same upgrades, same data. Nothing is copied or relinked.[/*]\n<br />[*]Only a limited number of cabins stand on the farm (the [b]MaxVisibleCabins[/b] setting). Any other cabin is parked [b]off the map[/b], and the mod swaps cabins in and out as needed.[/*]\n<br />[*]When a farmer whose cabin is parked comes online (this includes brand-new players), their cabin is swapped in. It takes the spot of an unclaimed cabin first, otherwise the cabin of the farmer who has been offline the longest. Cabins with visitors inside are picked last.[/*]\n<br />[*]Cabins whose owner is online are never touched. Visitors inside a cabin that gets parked are not trapped: its exit is redirected.[/*]\n<br />[*]The online limit is the number of cabins on the farm plus the host. When the farm is full, players see the normal \"No available cabins\" screen.[/*]\n<br />[*]Once your target is reached, a hidden spare cabin keeps one \"New Farmer\" slot open for newcomers.[/*]\n<br />[*]New cabins get a rotating look (Plank, Stone, Log, Trailer, Neighbor, Rustic, Beach), so a big farm does not look monotonous.[/*]\n<br />[*]You can [b]pin[/b] a cabin so it stays on the farm permanently and is never swapped out, even if its owner has been offline for a long time. Useful for cabins with a married NPC or a cellar.[/*]\n<br />[/list]Until the target is reached, you build cabins with Robin as usual. If you raise the target, the mod waits until you have actually built the extra cabins. If you lower it, existing cabins stay where they are; hide extras with the optional hidecabin command.\n<br />\n<br />[size=4][b]Pinning cabins[/b][/size]\n<br />A pinned cabin leaves the rotation and stays on the farm. Like hiding a cabin, pinning uses up one of your spare cabins: it is only allowed while (cabins on the farm - pinned cabins - 1) is still at least your target. If it is refused, lower the target with setcabins first. Pins are saved with the save file.\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[list]\n<br />[*]Stardew Valley 1.6.15 or newer, SMAPI 4.3.2 or newer.[/*]\n<br />[*][b]Host only.[/b] Clients do not need the mod and can join with a vanilla game.[/*]\n<br />[*]Incompatible with JunimoServer.[/*]\n<br />[*]Optional: Unlimited Players by Armitxes, if you want more cabins than the vanilla Robin limit allows.[/*]\n<br />[/list][size=4][b]Installation[/b][/size]\n<br />[list=1]\n<br />[*]Install the latest SMAPI.[/*]\n<br />[*]Unzip this mod into [font=Courier New]Stardew Valley/Mods[/font].[/*]\n<br />[*]Run the game through SMAPI, host a co-op farm, then edit [font=Courier New]config.json[/font] if you want.[/*]\n<br />[/list][size=4][b]Configuration[/b][/size]\n<br />[list]\n<br />[*][b]MaxVisibleCabins[/b] (default 7, which means up to 8 players online including the host). Set it to 0 to turn the swapping off completely.[/*]\n<br />[*][b]AdminIds[/b]: list of player IDs allowed to run admin chat commands. The host is always an admin.[/*]\n<br />[/list][size=4][b]Commands[/b][/size]\n<br />Chat commands work for any player, no mod needed on their side:\n<br />[list]\n<br />[*][font=Courier New]l!help[/font], [font=Courier New]l!myid[/font] (shows your player ID), [font=Courier New]l!cabins[/font][/*]\n<br />[*]Admins only: [font=Courier New]l!setcabins &lt;number&gt;[/font], [font=Courier New]l!hidecabin [owner name][/font], [font=Courier New]l!pincabin [owner name][/font], [font=Courier New]l!unpincabin [owner name][/font][/*]\n<br />[/list]Console commands (host): list_cabins, offline, setcabins, hidecabin, pincabin, unpincabin.\n<br />\n<br />[size=4][b]Known limitations[/b][/size]\n<br />[list]\n<br />[*]Early release, tested so far with small groups only. Please back up your save first.[/*]\n<br />[*]Not yet tested: large groups of players online at once.[/*]\n<br />[*]If you uninstall the mod while some cabins are parked off the map, those farmers will have no cabin on the farm, and there is no recovery tool yet.[/*]\n<br />[*][b]Not compatible with JunimoServer[/b] (dedicated-server mod). Both mods manage cabins and the farmhand join list, and they conflict when used together. Do not install both.[/*]\n<br />[*]Raising the player limit by editing [font=Courier New]startup_preferences[/font] (the [font=Courier New]&lt;playerLimit&gt;[/font] value) is [b]not recommended[/b]. With a very large value (999999) the host could build more cabins at Robin, but a client sharing the same preferences file got stuck on a black screen after choosing a character. Setting it back to [font=Courier New]-1[/font] fixed it. Smaller values and separate computers were not tested. To get past Robin's cabin limit, Unlimited Players by Armitxes is the safer option (also not tested together with CabinSwap).\n<br />[/list][size=4][b]Reporting bugs[/b][/size]\n<br />Please include your SMAPI log (upload it at smapi.io/log and share the link), what you did, and what you expected.\n<br />\n<br />[size=4][b]Credits[/b][/size]\n<br />Parts of this mod are adapted from JunimoServer (MIT License).",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56166",
-	"Version": "1.0.0",
-	"Updated": "2026-11-29T12:03:30+00:00",
+	"Version": "1.1.0",
+	"Updated": "2026-12-01T00:31:06+00:00",
 	"Downloads": [
 		{
 			"Id": 192978,
@@ -78,6 +78,43 @@
 			],
 			"OtherFields": {
 				"Uid": 5596342579748,
+				"CategoryId": 1,
+				"Primary": false
+			}
+		},
+		{
+			"Id": 193246,
+			"Type": "Main",
+			"DisplayName": "CabinSwap 1.1.0",
+			"FileName": "bd/10/87/bd108730-a523-4cf1-b9a5-4e98a2713861",
+			"Description": "Adds pincabin/unpincabin (keep a cabin on the farm permanently). l!cabins shows pinned cabins. Host-only. Needs SMAPI 4.3.2+ and Stardew Valley 1.6.15+. Not compatible with JunimoServer. Back up your save first.",
+			"Version": "1.1.0",
+			"SizeInBytes": 24538,
+			"Uploaded": "2026-12-01T00:31:06+00:00",
+			"Mods": [
+				{
+					"Id": "Lumistea.CabinSwap",
+					"DisplayName": "CabinSwap",
+					"Type": "Smapi",
+					"RelativePath": "CabinSwap",
+					"Manifest": {
+						"Name": "CabinSwap",
+						"Description": "Lets a multiplayer farm register more players than it has cabins, by swapping cabin positions.",
+						"Author": "Lumistea",
+						"Version": "1.1.0",
+						"MinimumApiVersion": "4.3.2",
+						"MinimumGameVersion": "1.6.15",
+						"EntryDll": "CabinSwap.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:56166"
+						],
+						"UniqueId": "Lumistea.CabinSwap"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342579934,
 				"CategoryId": 1,
 				"Primary": true
 			}
