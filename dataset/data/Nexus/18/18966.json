@@ -4,10 +4,10 @@
 	"Name": "Hardware Store",
 	"Author": "StuykGaming",
 	"AuthorLabel": "Stuyk",
-	"Description": "[size=4][b]Hardware Store\n<br />[/b][/size]\n<br />Add a new local hardware store with a snack vending machine out front at the Bus Stop.\n<br />\n<br />The hardware store sells sprinklers, fertilizer, batteries, vanilla stone and wood pavers at a 1.6% price increase.\n<br />\n<br />The snack vending machine sells Joja Cola, Coffee, Field Snack, Miner Treat, and Bug Steak at a 1.5% price increase.\n<br />\n<br />[b]Requirements[/b]\n<br />\n<br />[list]\n<br />[*]ContentPatcher\n<br />[*]ExpandedPreconditionsUtility\n<br />[*]ShopTileFramework\n<br />[/list]\n<br />[b]Installation\n<br />[/b]Insert this mod in the Mods folder after installing the requirements.\n<br />\n<br />[b]Compatibility[/b]\n<br />[size=2]This mod\u00A0[b]should be compatible with 80% of changes to the bus stop area[/b].\n<br />\n<br />[i]Here's a few that are working:[/i]\n<br />[list]\n<br />[*][size=2]Asters Phonebox Shop[/size]\n<br />[*][size=2]SVE[/size]\n<br />[*][size=2]Ridgeside Village[/size]\n<br />[*][size=2]Stardew Valley Reimagined 3[/size]\n<br />[/list]\n<br />[/size]\n<br />[b]Accessing the Store(s)[/b]\n<br />If you are having trouble accessing the two different stores on a controller, you can try moving your right joystick over the door and hitting `A` to open the store. It's sometimes kind of janky, but it works.",
+	"Description": "[size=4][b]Hardware Store[/b][/size]\n<br />Adds a small local hardware store with a snack vending machine out front at the Bus Stop. Fully updated for [b]Stardew Valley 1.6+[/b] using native shops and map layers.\n<br />\n<br />The [b]Hardware Store[/b] (open 8:00 AM – 6:00 PM) sells sprinklers, fertilizers, battery packs, and vanilla stone/wood paths, floors, and fences at a 1.6x markup.\n<br />\n<br />The [b]Snack Vending Machine[/b] (open all day) sells Joja Cola, Coffee, Field Snack, Miner's Treat, and Bug Steak at a 1.2x markup.\n<br />\n<br />[b]Requirements[/b]\n<br />[list]\n<br />[*]SMAPI 4.0.0+[/*]\n<br />[*]Content Patcher 2.0.0+[/*]\n<br />[/list][i]Note: Extra Map Layers, Shop Tile Framework, and Expanded Preconditions Utility are no longer required in Stardew Valley 1.6.[/i]\n<br />\n<br />[b]Installation[/b]\n<br />Extract the [b][CP] Hardware Store[/b] folder into your Stardew Valley [b]Mods[/b] folder after installing SMAPI and Content Patcher.\n<br />\n<br />[b]Upgrading from 1.0.x[/b]\n<br />Delete both the old [b][CP] Hardware Store[/b] and [b][STF] Hardware Store[/b] folders from your [b]Mods[/b] folder before installing v2.0.0.\n<br />\n<br />[b]Compatibility[/b]\n<br />[size=2]This mod [b]should be compatible with most changes to the Bus Stop area[/b] (including lighting edits, which are appended rather than overwritten).\n<br />\n<br />[i]Previously tested with:[/i][/size]\n<br />[list]\n<br />[*][size=2]Asters Phonebox Shop[/size][/*]\n<br />[*][size=2]Stardew Valley Expanded (SVE)[/size][/*]\n<br />[*][size=2]Ridgeside Village[/size][/*]\n<br />[*][size=2]Stardew Valley Reimagined 3[/size][/*]\n<br />[/list]\n<br />[b]Accessing the Store(s)[/b]\n<br />Stand in front of the [b]Hardware Store door[/b] or the [b]Snack Vending Machine[/b] and interact with it to open the shop menu. On a controller, if interacting feels finicky, you can also hover the cursor over the door or vending machine with the right stick and press [b]A[/b].",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/18966",
 	"Version": "2.0.0",
-	"Updated": "2024-05-24T15:19:52+00:00",
+	"Updated": "2026-12-01T19:32:41+00:00",
 	"Downloads": [
 		{
 			"Id": 100770,
@@ -64,6 +64,45 @@
 				"Uid": 5596342487458,
 				"CategoryId": 1,
 				"Primary": false
+			}
+		},
+		{
+			"Id": 193351,
+			"Type": "Main",
+			"DisplayName": "HardwareStore 2.0.0",
+			"FileName": "53/08/7d/53087d8d-1ce0-471f-a8a3-04a82200c843",
+			"Description": "",
+			"Version": "2.0.0",
+			"SizeInBytes": 8780,
+			"Uploaded": "2026-12-01T19:32:41+00:00",
+			"Mods": [
+				{
+					"Id": "Stuyk.HardwareStoreCP",
+					"DisplayName": "(CP) Hardware Store",
+					"Type": "ContentPack",
+					"RelativePath": "[CP] Hardware Store",
+					"Manifest": {
+						"Name": "(CP) Hardware Store",
+						"Description": "Adds a small hardware store and snack machine near the bus stop",
+						"Author": "Stuyk",
+						"Version": "2.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"ContentPackFor": {
+							"UniqueId": "Pathoschild.ContentPatcher",
+							"MinimumVersion": "2.0.0"
+						},
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:18966"
+						],
+						"UniqueId": "Stuyk.HardwareStoreCP"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580039,
+				"CategoryId": 1,
+				"Primary": true
 			}
 		}
 	],

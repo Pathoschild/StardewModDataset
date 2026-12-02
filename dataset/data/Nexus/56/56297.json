@@ -1,0 +1,55 @@
+{
+	"Site": "Nexus",
+	"Id": 56297,
+	"Name": "Flipbook",
+	"Author": "ioicaleb",
+	"Description": "[b]BETA.[/b] Flipbook works, and it has been tested, but it's new. Please report anything odd in the Bugs tab.\n<br />\n<br />[size=4][b]What it does[/b][/size]\n<br />Flipbook lets event authors define an animation once and play it by name, instead of repeating a long animate command in every event.\n<br />\n<br />[code]Before: animate Abigail false true 180 16 17 18 19 18 17\n<br />After:\u00A0 playAnimation Abigail Flute[/code]\n<br />[size=4][b]For players[/b][/size]\n<br />Install it if another mod asks for it. There's nothing to set up.\n<br />[list=1]\n<br />[*]Install SMAPI and Content Patcher.[/*]\n<br />[*]Unzip Flipbook into your Mods folder.[/*]\n<br />[/list]\n<br />[size=4][b]For mod authors[/b][/size]\n<br />Add Flipbook to your manifest's Dependencies:\n<br />\n<br />[code]\"Dependencies\": [\n<br />\u00A0 { \"UniqueID\": \"ioicaleb.flipbook\" }\n<br />][/code]\n<br />Define your animations with Content Patcher:\n<br />\n<br />[code]{\n<br />\u00A0 \"Action\": \"EditData\",\n<br />\u00A0 \"Target\": \"Mods/ioicaleb.flipbook/Animations\",\n<br />\u00A0 \"Entries\": {\n<br />\u00A0 \u00A0 \"{{ModId}}_Flute\": { \"Frames\": \"16-19 18 17\", \"Duration\": 180, \"Loop\": true },\n<br />\u00A0 \u00A0 \"{{ModId}}_Bow\": { \"Frames\": \"0 12:150 13:900 12:150 0\", \"Duration\": 200 }\n<br />\u00A0 }\n<br />}[/code]\n<br />Then play them in an event:\n<br />\n<br />[code]playAnimation Abigail Flute/pause 2000/stopAnimation Abigail/playAnimation farmer Bow[/code]\n<br />[list]\n<br />[*]Frames can be single (16), a range (16-19, or 19-16 for reverse), given their own time (18:900), or mirrored (7:flip).[/*]\n<br />[*]loop, once, flip, and speed can be changed each time an animation is played.[/*]\n<br />[*]The farmer's hair and arms follow the way each frame faces.[/*]\n<br />[*]flipbook_convert in the SMAPI console turns an animate command into this format, and flipbook_preview plays an animation beside your farmer.[/*]\n<br />[/list]\n<br />VooDew, my event editor, has a tool for making these animations by clicking frames on a sprite sheet. (Link it here once its page is up.)\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />Stardew Valley 1.6.15 or later, SMAPI 4.1.10 or later, and Content Patcher for packs that define animations.\n<br />\n<br />[size=4][b]Reporting a bug[/b][/size]\n<br />Please include your SMAPI log (upload it at https://smapi.io/log and paste the link), the animation's entry from your content.json, and the event line that plays it.\n<br />\n<br />[size=4][b]Translating[/b][/size]\n<br />Copy i18n/default.json to your language (like de.json) and translate the text on the right.\n<br />",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56297",
+	"Version": "0.1.0-beta",
+	"Updated": "2026-12-01T22:51:55+00:00",
+	"Downloads": [
+		{
+			"Id": 193366,
+			"Type": "Main",
+			"DisplayName": "Flipbook 0.1.0 Beta.1",
+			"FileName": "61/31/98/613198f9-6769-4797-bd25-66019241ba20",
+			"Description": "Initial release for beta testing",
+			"Version": "0.1.0-beta",
+			"SizeInBytes": 30840,
+			"Uploaded": "2026-12-01T22:51:55+00:00",
+			"Mods": [
+				{
+					"Id": "ioicaleb.flipbook",
+					"DisplayName": "Flipbook",
+					"Type": "Smapi",
+					"RelativePath": "Flipbook",
+					"Manifest": {
+						"Name": "Flipbook",
+						"Description": "Replaces long animate commands with reusable, named event animations.",
+						"Author": "ioicaleb",
+						"Version": "0.1.0-beta.1",
+						"MinimumApiVersion": "4.1.10",
+						"MinimumGameVersion": "1.6.15",
+						"EntryDll": "Flipbook.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:56297"
+						],
+						"UniqueId": "ioicaleb.flipbook"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580054,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342442985,
+		"UploaderId": 54003797,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}
