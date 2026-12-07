@@ -1,0 +1,52 @@
+{
+	"Site": "Nexus",
+	"Id": 56517,
+	"Name": "CP Texture Export",
+	"Author": "CnNameMoFaShaoNvOcYveWen",
+	"Description": "# CP Texture Export\n<br />\n<br />Dumps the **final** texture of any game asset to PNG after every Content Patcher edit has been applied.\n<br />\n<br />Built for one specific job: a content pack that crops 89 separate regions out of `LooseSprites/Cursors` with 89 `EditImage` patches can replace all of them with a **single full-image `Overwrite`** that ships the merged sheet. To do that you need the merged sheet, and the game will not give it to you. This mod will.\n<br />\n<br />## Command\n<br />\n<br />| Command\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Effect\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />| ------------------------------ | ------------------------------------------ |\n<br />| `cpexport`\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Export every asset listed in `config.json` |\n<br />| `cpexport &lt;asset&gt; [asset ...]` | Export the named assets only\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />\n<br />Example:\n<br />\n<br />```\n<br />cpexport LooseSprites/Cursors Characters/Abigail\n<br />```\n<br />\n<br />## Output\n<br />\n<br />`Mods/&lt;this folder&gt;/Export/`\n<br />\n<br />- `&lt;asset name with / replaced by _&gt;.png`\n<br />- `index.txt` — one line per asset: `asset name`, `width x height`, file name, plus a timestamp header\n<br />\n<br />## Config\n<br />\n<br />`config.json` is created on first launch.\n<br />\n<br />| Key\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Default\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Meaning\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />| ----------------- | ------------------------------------------------ | ------------------------------------------ |\n<br />| `ExportOnStartup` | `true`\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Export `Targets` once on `GameLaunched`.\u00A0 |\n<br />| `Targets`\u00A0 \u00A0 \u00A0 \u00A0 | the three vanilla `LooseSprites/Cursors*` sheets | Assets exported when no argument is given. |\n<br />| `WriteIndex`\u00A0 \u00A0 \u00A0 | `true`\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Write `Export/index.txt`.\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />\n<br />Set `ExportOnStartup` to `false` and use the command if you only need a one-off dump and do not want a write on every boot.\n<br />\n<br />## Notes\n<br />\n<br />- SMAPI 4.0.0 or later.\n<br />- Works on any asset type the game loads as a texture, not just `LooseSprites`.\n<br />- Export happens on `GameLaunched` or on command, both after Content Patcher has registered its edits. If a pack edits an asset lazily on first request, the exported image is what the game sees at that moment.\n<br />- Nothing is patched, nothing is rewritten. This mod only reads and writes PNG files under its own folder.\n<br />\n<br />## Changelog\n<br />\n<br />**1.1.0** — `cpexport` console command (arbitrary assets, not just the config list); `ModConfig` (`ExportOnStartup` / `Targets` / `WriteIndex`); `Export/index.txt` manifest; English logs; UniqueID `Nile.CPTextureExport`.\n<br />\n<br />**1.0.0** — initial version. Fixed three `LooseSprites` targets, export on launch.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56517",
+	"Version": "1",
+	"Updated": "2026-12-06T07:49:03+00:00",
+	"Downloads": [
+		{
+			"Id": 194071,
+			"Type": "Main",
+			"DisplayName": "CP Texture Export",
+			"FileName": "91/06/e4/9106e459-7ac9-47b1-9a42-c716fc97447d",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 6264,
+			"Uploaded": "2026-12-06T07:49:03+00:00",
+			"Mods": [
+				{
+					"Id": "Nile.CPTextureExport",
+					"DisplayName": "CP Texture Export",
+					"Type": "Smapi",
+					"RelativePath": "CP Texture Export",
+					"Manifest": {
+						"Name": "CP Texture Export",
+						"Description": "Dumps the final texture of any game asset to PNG after all Content Patcher edits are applied.",
+						"Author": "Nile",
+						"Version": "1.1.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "CPTextureExport.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "Nile.CPTextureExport"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580759,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443205,
+		"UploaderId": 222985419,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}

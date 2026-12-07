@@ -1,0 +1,52 @@
+{
+	"Site": "Nexus",
+	"Id": 56522,
+	"Name": "Stardew Guard",
+	"Author": "CnNameMoFaShaoNvOcYveWen",
+	"Description": "# Stardew Guard\n<br />\n<br />Two narrow guards for crashes that happen inside the daily-update pass and leave no usable stack trace.\n<br />\n<br />## 1. Crop daily-update guard\n<br />\n<br />`CropExtensions.canGrow()` reads `Game1.objectData[crop.indexOfHarvest.Value]`. For forage crops `indexOfHarvest` is `null`, so the daily update throws `ArgumentNullException`, SMAPI retries every tick, and the log grows without bound (observed: 730,110 lines / 62 MB in one in-game day).\n<br />\n<br />The guard short-circuits that call for crops without `indexOfHarvest` and lets the vanilla growth logic handle them.\n<br />\n<br />## 2. Daily-update exception guard\n<br />\n<br />Wraps the per-day task so a single failing mod cannot abort the whole new-day sequence.\n<br />\n<br />## Scope\n<br />\n<br />This is **not** a general crash blocker. It targets one specific null-reference class of failure and one retry loop. If your crash comes from a Harmony patch, a bad asset, or a corrupted save, this mod does nothing.\n<br />\n<br />Symptoms it addresses:\n<br />\n<br />- game freezes on \"day ending\" with no error dialog\n<br />- SMAPI log grows by tens of MB within minutes\n<br />- log repeats the same exception thousands of times\n<br />\n<br />## Install\n<br />\n<br />SMAPI 4.0.0 or later. Unzip into `Stardew Valley/Mods`. No configuration.\n<br />\n<br />## Config\n<br />\n<br />`config.json` is created on first launch:\n<br />\n<br />```json\n<br />{\n<br />\u00A0 \"EnableCropGuard\": true,\n<br />\u00A0 \"EnableDailyFallback\": true,\n<br />\u00A0 \"VerboseLogging\": false\n<br />}\n<br />```\n<br />\n<br />| Option\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Default | Meaning\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />| --------------------- | ------- | --------------------------------------------------------- |\n<br />| `EnableCropGuard`\u00A0 \u00A0 | `true`\u00A0 | Skip `canGrow` for forage crops and null harvest IDs\u00A0 \u00A0 \u00A0 |\n<br />| `EnableDailyFallback` | `true`\u00A0 | Swallow daily-update exceptions so the new day can finish |\n<br />| `VerboseLogging`\u00A0 \u00A0 \u00A0 | `false` | Extra detail in the log\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />\n<br />## Changelog\n<br />\n<br />**1.1.0** — config options `EnableCropGuard`, `EnableDailyFallback`, `VerboseLogging`.\n<br />\n<br />**1.0.1** — English log output and English `guard` command help.\n<br />\n<br />**1.0.0** — initial release.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56522",
+	"Version": "1",
+	"Updated": "2026-12-06T08:26:27+00:00",
+	"Downloads": [
+		{
+			"Id": 194078,
+			"Type": "Main",
+			"DisplayName": "Stardew Guard",
+			"FileName": "3f/c9/49/3fc9496c-a5f9-40a9-a93e-54699eb6d962",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 9556,
+			"Uploaded": "2026-12-06T08:26:27+00:00",
+			"Mods": [
+				{
+					"Id": "Nile.StardewGuard",
+					"DisplayName": "Stardew Guard",
+					"Type": "Smapi",
+					"RelativePath": "Stardew Guard",
+					"Manifest": {
+						"Name": "Stardew Guard",
+						"Description": "Narrow guards for the daily-update null crash and its retry loop. Not a general crash blocker.",
+						"Author": "Nile",
+						"Version": "1.1.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "StardewGuard.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "Nile.StardewGuard"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580766,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443210,
+		"UploaderId": 222985419,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}

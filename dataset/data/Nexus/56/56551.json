@@ -1,0 +1,61 @@
+{
+	"Site": "Nexus",
+	"Id": 56551,
+	"Name": "Ambient Particles",
+	"Author": "drake3540",
+	"Description": "[center][size=6][b]Ambient Particles\u00A0[/b][/size]\n<br />[i]Lightweight C11 Ambient Particle Engine — 30+ Tasteful Pixel-Art Effects for Stardew Valley 1.6[/i][/center]\n<br />\n<br />[line]\n<br />[size=4][b]Feedback &amp; Bug Reports[/b][/size]\n<br />If you run into any bugs, notice a particle behaving weirdly, or have suggestions for new effects or tweaks, please let me know in the [b]Posts[/b] or [b]Bugs[/b] tab! Mentioning the location/season (and attaching a SMAPI log for bugs) helps me fix and improve things quickly.\n<br />\n<br />\n<br />[b]Ambient Particles [/b]\u00A0brings the valley to life with fireflies at dusk, sunlit dust motes, drifting petals and autumn leaves, fireplace &amp; furnace embers, water sun-glints, bioluminescent cave spores, terrain-aware footsteps, and gentle wind wake—all simulated in a [b]pure C11 native engine[/b]\n<br />\n<br />\n<br />\n<br />Designed to stay [b]subtle, diegetic, and never noisy[/b], every effect has strict per-category screen caps and smooth ease-in/ease-out lifecycles.\n<br />\n<br />[size=4][b]30+ Effects Across 7 Categories[/b][/size]\n<br />[list]\n<br />[*][b]Atmospheric &amp; Seasonal:[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*]Dusk &amp; night fireflies (Spring/Summer clear evenings &amp; Secret Woods) with soft glow halos.\n<br />\u00A0 [/*]\n<br />[*]Sunlit pollen outdoors, faint floating dust motes indoors / in the Greenhouse, and crisp 16-bit Spring/Summer dandelion fluff.\n<br />\u00A0 [/*]\n<br />[*]Spring blossom petals, Autumn leaf flurries, Winter frost sparkles, and subtle rain mist &amp; ground ripples.\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[*][b]Fire, Chimneys &amp; Lamps:[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*]Torches, campfires, braziers, and lit indoor fireplaces emit rising embers that cool from bright amber to deep crimson.\n<br />\u00A0 [/*]\n<br />[*]Farmhouse &amp; cabin chimneys release soft pixel smoke puffs carried by the global wind field.\n<br />\u00A0 [/*]\n<br />[*]Outdoor streetlamps and lanterns attract 1–3 tiny orbiting glow motes at night.\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[*][b]Water, Flowers &amp; Crops:[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*]Daytime water sun-glints on ponds, rivers, and oceans, plus rising mist near waterfalls and the Town fountain.\n<br />\u00A0 [/*]\n<br />[*]Wind-blown pixel sea spray along the Beach shoreline.\n<br />\u00A0 [/*]\n<br />[*]Golden pollen around blooming flowers and bee houses, rare 4-point sparkles on ripe crops, and single leaves/petals shed from tree canopies during wind gusts.\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[*][b]Machines &amp; Magic:[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*]Active furnaces, charcoal kilns, and fish smokers emit subtle sparks and smoke wisps while processing.\n<br />\u00A0 [/*]\n<br />[*]Lightning Rods crackle with cyan-white electric pixel sparks during storms/charging and glint when a Battery Pack is ready.\n<br />\u00A0 [/*]\n<br />[*]Morning sprinkler mist, ready artisan machine steam (kegs, preserves jars, cheese/mayo presses), Crystalarium glints, and pastel motes around Junimo Huts &amp; Obelisks.\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[*][b]Caves, Mines &amp; Desert:[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*]Bioluminescent teal/emerald spores in Upper Mines &amp; Secret Woods, crystalline frost in Ice Mines, rising embers &amp; ash in Lava Mines / Volcano, and wind-swept sand wisps in Calico Desert.\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[*][b]Farm &amp; Homestead Life:[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*]Coat-matched pixel feathers when petting poultry/rabbits and soft cream puffs for barn animals.\n<br />\u00A0 [/*]\n<br />[*]Cozy floating golden-straw dust inside Coops &amp; Barns, Shipping Bin gold glints, and warm steam wisps when eating/drinking.\n<br />\u00A0 [/*]\n<br />[*]Arcane violet/starlight motes at Grandpa's Shrine, Wizard's Tower, and the Community Center plaque.\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[*][b]Interactive Feedback &amp; Player Wind Wake:[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*]Terrain-aware footsteps &amp; horse gallop trails (dirt, rain puddles, fall leaves/green grass blades, winter snow, mine stone—cleanly skipping solid sidewalks, bridges, indoor floors, and placed flooring), tool bursts, fishing bobber splashes, and winter outdoor cold breath.\n<br />\u00A0 [/*]\n<br />[*][b]Player Wind Wake:[/b] Walking briskly through fireflies, petals, dandelions, or dust motes gently parts and swirls nearby particles.\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[/list]\n<br />[size=4][b]Built for Performance &amp; Pixel Relief Lighting[/b][/size]\n<br />[list]\n<br />[*][b]Pure C11 Core (~12 µs/frame):[/b] Uses a fixed 2,048-slot memory pool in C with zero per-frame managed allocations and a zero-copy\n<br />[code]ReadOnlySpan[/code]render handoff to SMAPI.[/*]\n<br />[*][b]Pixel-Art Native Look:[/b] Procedurally generated 16-sprite pixel-art atlas rendered with\n<br />[code]PointClamp[/code]and optional 4px art-pixel grid snapping.[/*]\n<br />[*][b]Pixel Relief Lighting Compatible:[/b] Runs at\n<br />[code]EventPriority.Low[/code]on\n<br />[code]RenderSteps.World[/code](after [i]Pixel Relief Lighting[/i] finishes its deferred lighting &amp; rain pass, and before HUD/menus), so particles never corrupt normal maps, shadows, or water reflections. In\n<br />[code]Auto[/code]compat mode, it automatically scales down redundant rain ripples and balances additive glow intensity.[/*]\n<br />[/list]\n<br />[size=4][b]Presets, GMCM &amp; Console Commands[/b][/size]\n<br />Supports [b]Generic Mod Config Menu (GMCM)[/b] with 3 presets ([i]Subtle[/i], [i]Balanced[/i], [i]Lush[/i]), density &amp; glow sliders, pixel-snap toggle, and individual toggles for every category + Player Wake.\n<br />[list]\n<br />[*][code]pe_stats[/code]— Live particle counts, anchor count, wind speed, and C step time in microseconds.[/*]\n<br />[*][code]pe_preset &lt;subtle|balanced|lush&gt;[/code]— Switch preset live.[/*]\n<br />[*][code]pe_toggle[/code]— Toggle the mod on/off.[/*]\n<br />[*][code]pe_burst &lt;0..15&gt;[/code]— Test a particle burst at the player's position.[/*]\n<br />[/list]\n<br />[size=4][b]Installation &amp; Platform Support[/b][/size]\n<br />[list=1]\n<br />[*]Install [b]SMAPI 4.0.0+[/b] for Stardew Valley 1.6+.[/*]\n<br />[*](Optional) Install [b]Generic Mod Config Menu[/b].[/*]\n<br />[*]Extract the zip into your\n<br />[code]Stardew Valley/Mods[/code]folder so you have\n<br />[code]Mods/AmbientParticlesC/AmbientParticlesC.dll[/code]and\n<br />[code]Mods/AmbientParticlesC/stardew_particles.dll[/code].[/*]\n<br />[*]Launch the game via SMAPI.[/*]\n<br />[/list][b]Platform Note:[/b] The download includes the prebuilt [b]Windows x64[/b] native engine (\n<br />[code]stardew_particles.dll[/code], static CRT with no extra runtime installs required). Safe to add or remove mid-save—it stores no data in your save file.\n<br />\n<br />[size=4][b]Changelog[/b][/size]\n<br />[spoiler]\n<br />[b]Version 1.1.0[/b]\n<br />[list]\n<br />[*]Added Farm &amp; Homestead Life category: coat-matched feathers &amp; cream puffs when petting farm animals, Coop &amp; Barn cozy straw dust, Shipping Bin gold glint, eating/drinking steam, and arcane motes at Grandpa's Shrine, Wizard's Tower &amp; Community Center.[/*]\n<br />[*]Added crisp 16-bit pixel-art Dandelion Fluff (Spring/Summer), Beach Sea Spray, Lightning Rod electric sparks (active &amp; ready battery glint), and Horse Gallop trails.[/*]\n<br />[/list][b]Version 1.0.0[/b]\n<br />[list]\n<br />[*]Initial release: C11 fixed-pool particle engine, 25 ambient/anchor/interactive effects across 6 categories, player wind wake, GMCM presets, and automatic Pixel Relief Lighting compatibility.[/*]\n<br />[/list][/spoiler]\n<br />",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56551",
+	"Version": "1.1",
+	"Updated": "2026-12-06T17:57:30+00:00",
+	"Downloads": [
+		{
+			"Id": 194146,
+			"Type": "Main",
+			"DisplayName": "AmbientParticlesC 1.1.0",
+			"FileName": "0a/ea/89/0aea89d7-537f-4d61-af19-e0e6ce376a6b",
+			"Description": "",
+			"Version": "1.1",
+			"SizeInBytes": 114998,
+			"Uploaded": "2026-12-06T17:57:30+00:00",
+			"Mods": [
+				{
+					"Id": "AmbientParticlesC.Engine",
+					"DisplayName": "Ambient Particles C",
+					"Type": "Smapi",
+					"RelativePath": "AmbientParticlesC",
+					"Manifest": {
+						"Name": "Ambient Particles C",
+						"Description": "Lightweight C11 ambient particle engine adding 30+ tasteful seasonal, biome, fire, water, machine, homestead, and interactive pixel-art particle effects for Stardew Valley 1.6.",
+						"Author": "drake3540",
+						"Version": "1.1.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "AmbientParticlesC.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "PixelReliefLighting.Tier1",
+								"IsRequired": false
+							},
+							{
+								"UniqueId": "spacechase0.GenericModConfigMenu",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [],
+						"UniqueId": "AmbientParticlesC.Engine"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580834,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443239,
+		"UploaderId": 173806692,
+		"CategoryId": 25,
+		"Adult": false
+	}
+}
