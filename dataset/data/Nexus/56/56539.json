@@ -1,0 +1,61 @@
+{
+	"Site": "Nexus",
+	"Id": 56539,
+	"Name": "Save Grimoire",
+	"Author": "EvenifBIROK",
+	"AuthorLabel": "BIROK",
+	"Description": "[size=4][b]한국어 설명 (Korean)[/b][/size]\n<br />[spoiler]\n<br />[size=5][b]다중 세이브·모드 렉 진단·오류 정리 및 리텍 충돌 해결\u00A0 -\u00A0 Save Grimoire[/b][/size]\n<br />농장 하나에 여러 개의 세이브를 두고, 타이틀 화면에서 원하는 시점의 세이브를 바로 불러올 수 있는 SMAPI 모드입니다. 모드 렉 진단과 삭제한 모드가 남긴 오류 정리 및 리텍 충돌 해결 기능이 포함되어 있습니다. (단축키: F9)\n<br />\n<br />\n<br />[quote][size=4][b]주요 기능[/b][/size][/quote][list]\n<br />[*][b]다중 세이브[/b] - 농장마다\u00A0여러 개의 세이브를 둘 수 있습니다.\n<br />[list]\n<br />[*]타이틀 화면→[불러오기]에서 농장 세이브 목록 오른쪽의 화살표 아이콘을 누르면 그 농장의 세이브 백업 목록을 열 수 있고, 원하는 시점의\u00A0백업을 골라 바로 불러올 수 있습니다.[/*]\n<br />[*]세이브를 불러오기 전에 누락/변경된 모드 여부를 알 수 있습니다.[/*]\n<br />[*]백업은 Saves 폴더 밖에 따로 보관하고, 설정한 파일 개수나 용량을 초과하면 오래된 백업부터 삭제합니다.[/*]\n<br />[*]고정한 백업은 자동으로 삭제되지 않습니다.[/*]\n<br />[*][세이브/백업 옮기기]로 세이브와 백업을 zip 파일로 내보내거나 가져올 수 있습니다.[/*]\n<br />[/list][/*]\n<br />[*][b]실시간 성능 진단[/b] - 모드마다 SMAPI 이벤트 처리 시간을 측정합니다. [10초 정밀 진단]은 각 모드의 Harmony 패치 시간을\u00A0측정합니다. 모드를 선택하면 병목 현상이 생기는 부분과 해결법을 알려줍니다.[/*]\n<br />[*][b]오류 정리[/b] - 삭제한 모드가 세이브에 남긴 에러 아이템이나 건물, 사라진 동물/NPC, 어긋나거나 꼬여버린 결혼/연애 기록, 맵 밖에 갇힌 물건 등을 찾아 정리합니다. 정리하기 전에 자동으로 백업하고 하루를 저장하기 전까지는 [정리 취소]로 되돌릴 수 있습니다.[/*]\n<br />[*][b]리텍 충돌 찾기[/b] - 같은 자리를 서로 덮어 충돌하는 리텍 팩을 찾아 리텍을 끄거나 켤 수 있습니다. [화면에서 찾기]로 그 자리에서 보이는 리텍 오류를 즉시\u00A0해결할 수 있습니다.[/*]\n<br />[/list]\n<br />[quote][size=4][b]요구 사항[/b][/size][/quote][list]\n<br />[*]스타듀밸리 1.6.8 이상[/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/2400]SMAPI[/url] 4.0 이상[/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/1915]Content Patcher[/url][/*]\n<br />[*](권장) [url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu (GMCM)[/url] [/*]\n<br />[/list][quote][size=4][b]설치[/b][/size][/quote][list]\n<br />[*]SMAPI와 Content Patcher를 설치합니다.[/*]\n<br />[*]다운로드 받은 [b]Save Grimoire[/b] 파일을 압축 해제하여 [b]Stardew Valley&#92;Mods[/b] 폴더에 넣습니다.[/*]\n<br />[*]SMAPI로 게임을 실행합니다.[/*]\n<br />[/list]업데이트할 때는 기존 폴더에 새 파일을 덮어쓰세요. 설정 파일(config.json)은 그대로 남습니다.\n<br />백업 데이터는 [b]%AppData%&#92;StardewValley&#92;SaveGrimoire&#92;Snapshots[/b]에 저장됩니다. 모드를 지워도 백업은 해당 폴더에 남습니다.\n<br />\n<br />[quote][size=4][b]설정 (GMCM)[/b][/size][/quote][list]\n<br />[*][b]대시보드 열기(F9) / 화면에서 찾기(F10)[/b][/*]\n<br />[*][b]성능 진단[/b] - 모드별 성능 측정 여부 / 끊김으로 기록할 기준 시간(ms) 설정.[/*]\n<br />[*][b]백업[/b]\n<br />[list]\n<br />[*]불러올 때 백업[/*]\n<br />[*]하루 저장 후 백업[/*]\n<br />[*]세이브당 자동 백업 수 (기본 10개)[/*]\n<br />[*]최소 남은 공간 (MB)[/*]\n<br />[*]공간이 모자라면 오래된 백업 지우기[/*]\n<br />[*]타이틀 세이브 목록에 뱃지 표시[/*]\n<br />[/list][/*]\n<br />[*][b]오류 정리[/b] - 오류 정리 기능 켜기/끄기와 남은 물건을 분실물 상자에 넣기.[/*]\n<br />[/list]\n<br />[quote][size=4][b]호환성[/b][/size][/quote][list]\n<br />[*]멀티 플레이 시 다른 플레이어가 접속해 있을 때는 오류 정리가 실행되지 않습니다.[/*]\n<br />[*]백업/복원/성능 진단은 멀티 플레이에서 세이브 파일을 가진 호스트가 사용할 수 있습니다. 다른 플레이어는 이 모드를 설치하지 않아도 됩니다.[/*]\n<br />[*]리텍 고르기와 끄기는 Content Patcher 팩에 적용됩니다. C# 모드가 직접 그리는 텍스처는 검사 결과에 나오지만 끌 수 없을 수 있습니다.[/*]\n<br />[*]Steam 클라우드가 옛 세이브를 다시 내려받으면 [불러오기] 목록에 '복원 확인 필요' 뱃지가 표시됩니다. 충돌 창이 뜨면 로컬 파일을 골라 주세요.[/*]\n<br />[*]화면 문구는 한국어와 영어를 지원하며 게임 언어를 따릅니다.[/*]\n<br />[/list]\n<br />[quote][size=4][b]문제 신고[/b][/size][/quote][list]\n<br />[*]궁금한 점이나 건의 사항, 버그 제보는 언제든 Posts 또는 Bugs 탭에 남겨 주세요. [/*]\n<br />[*]버그를 제보할 때는 [url=https://smapi.io/log]smapi.io/log[/url]에 SMAPI 로그를 올리고 링크를 함께 남겨 주세요.[/*]\n<br />[*]렉 문제는 [10초 정밀 진단] 결과 화면을 함께 남겨 주시면 가장 도움이 됩니다.[/*]\n<br />[/list]\n<br />[quote][size=4][b]이용 범위[/b][/size][/quote][list]\n<br />[*]디컴파일, 수정, 2차 배포를 허용합니다.[/*]\n<br />[*]단, 2차 배포 시 원본과 같은 조건으로 배포해야 하며 영리적 이용은 허용하지 않습니다.[/*]\n<br />[*]원작자(BIROK) 표기를 권장합니다.[/*]\n<br />[/list]\n<br />[quote][size=4][b]변경 내역[/b][/size][/quote][b]\u00A0 \u00A01.0.1[/b]\n<br />[list]\n<br />[*]일부 모드와 함께 사용할 때 잠자리에 들면 오류가 대량으로 발생하고 검은 화면에서 멈추는 문제를 수정했습니다.[/*]\n<br />[*]오류 정리 기능이 설치된 모드의 아이템을 잔여 데이터로 잘못 판단하여 삭제하던 문제를 수정했습니다. 현재 설치된 모드의 아이템·NPC·건물·동물·작물·나무를\u00A0정확히 구분하여 보존합니다.[/*]\n<br />[*]오류 정리 기능이 설치된 모드가 제공하는 레시피를 삭제하던 문제를 수정했습니다.[/*]\n<br />[*]갇힌 물건 검사에서 설치된 모드의 물건을 옮기지 않도록 개선했습니다.[/*]\n<br />[/list][/spoiler]\n<br />\n<br />[line]\n<br />\n<br />[size=5][b]Multiple saves per farm, mod lag diagnosis, error cleanup &amp; retex conflict fixes\u00A0 -\u00A0 Save Grimoire[/b][/size]\n<br />A SMAPI mod that lets you keep several saves for one farm and load a save from any point in time right from the title screen. It also includes mod lag diagnosis, cleanup of errors left by removed mods, and retexture conflict fixes. (Hotkey: F9)\n<br />\n<br />\n<br />[quote][size=4][b]Features[/b][/size][/quote][list]\n<br />[*][b]Multiple saves[/b] - Keep several saves for each farm.\n<br />[list]\n<br />[*]On the title screen, go to [Load] and click the arrow icon on the right of a farm's save to open that farm's backup list, then pick a backup from the point in time you want and load it right away.[/*]\n<br />[*]Before loading a save, you can see whether any mods are missing or changed.[/*]\n<br />[*]Backups are kept outside the Saves folder, and once they go over the number of files or the space you set, the oldest ones are deleted first.[/*]\n<br />[*]Pinned backups are never deleted automatically.[/*]\n<br />[*]With [Move saves &amp; backups], you can export saves and backups as a zip file or import them.[/*]\n<br />[/list][/*]\n<br />[*][b]Live Performance[/b] - Measures how long each mod's SMAPI event handlers take. [10s Deep Scan] measures each mod's Harmony patch time. Select a mod to see where bottlenecks happen and how to fix them.[/*]\n<br />[*][b]Error Cleanup[/b] - Finds and cleans up what removed mods left in your save, such as error items or buildings, missing animals/NPCs, mismatched or tangled marriage/dating records, and things stuck off the map. A backup is made automatically before cleaning, and [Undo cleanup] works until you save the day.[/*]\n<br />[*][b]Retex conflicts[/b] - Finds retexture packs that overwrite the same spot and conflict, and lets you turn retextures off or on. Use [Find on screen] to instantly fix a retex issue right where you see it.[/*]\n<br />[/list]\n<br />[quote][size=4][b]Requirements[/b][/size][/quote][list]\n<br />[*]Stardew Valley 1.6.8 or later[/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/2400]SMAPI[/url] 4.0 or later[/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/1915]Content Patcher[/url][/*]\n<br />[*](Recommended) [url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu (GMCM)[/url][/*]\n<br />[/list]\n<br />[quote][size=4][b]Install[/b][/size][/quote][list]\n<br />[*]Install SMAPI and Content Patcher.[/*]\n<br />[*]Unzip the downloaded [b]Save Grimoire[/b] file and put it in your [b]Stardew Valley&#92;Mods[/b] folder.[/*]\n<br />[*]Run the game through SMAPI.[/*]\n<br />[/list]To update, copy the new files over the old folder. Your settings file (config.json) is kept.\n<br />Backup data is stored in [b]%AppData%&#92;StardewValley&#92;SaveGrimoire&#92;Snapshots[/b]. Backups stay in that folder even if you remove the mod.\n<br />\n<br />[quote][size=4][b]Settings (GMCM)[/b][/size][/quote][list]\n<br />[*][b]Open dashboard (F9) / Find on screen (F10)[/b][/*]\n<br />[*][b]Performance[/b] - Per-mod profiling on/off / stutter threshold (ms).[/*]\n<br />[*][b]Backups[/b]\n<br />[list]\n<br />[*]Back up on load[/*]\n<br />[*]Back up after daily save[/*]\n<br />[*]Automatic backups per save (default 10)[/*]\n<br />[*]Minimum free space (MB)[/*]\n<br />[*]Delete old backups if disk is full[/*]\n<br />[*]Show badges in the title load list[/*]\n<br />[/list][/*]\n<br />[*][b]Error cleanup[/b] - Error cleanup on/off, and sending leftovers to the lost and found.[/*]\n<br />[/list]\n<br />[quote][size=4][b]Compatibility[/b][/size][/quote][list]\n<br />[*]In multiplayer, error cleanup won't run while other players are connected.[/*]\n<br />[*]In multiplayer, backups, restore and the performance tools are available to the host with the save file. Other players don't need this mod.[/*]\n<br />[*]Picking and turning off retextures work on Content Patcher packs. Textures drawn directly by C# mods show up in the results but may not be possible to turn off.[/*]\n<br />[*]If Steam Cloud downloads an old save again, the [Load] list shows a 'Check restore' badge. If Steam shows a cloud conflict, choose the local files.[/*]\n<br />[*]The UI supports English and Korean and follows your game language.[/*]\n<br />[/list]\n<br />[quote][size=4][b]Bug reports[/b][/size][/quote][list]\n<br />[*]Questions, suggestions and bug reports are welcome anytime in the Posts or Bugs tabs.[/*]\n<br />[*]When reporting a bug, please upload your SMAPI log to [url=https://smapi.io/log]smapi.io/log[/url] and include the link.[/*]\n<br />[*]For lag problems, a screenshot of the [10s Deep Scan] result helps the most.[/*]\n<br />[/list]\n<br />[quote][size=4][b]Permissions[/b][/size][/quote][list]\n<br />[*]Decompiling, modifying and redistributing are allowed.[/*]\n<br />[*]Redistributions must use the same terms as the original, and commercial use is not allowed.[/*]\n<br />[*]Crediting the original author (BIROK) is recommended.[/*]\n<br />[/list]\n<br />[quote][size=4][b]Changelog[/b][/size][/quote][b]\u00A0 \u00A01.0.1[/b]\n<br />[list]\n<br />[*]Fixed an issue where, with certain mods installed, the game would display a flood of red errors and freeze on a black screen when going to bed.[/*]\n<br />[*]Fixed an issue where Error Cleanup could mistake items from installed mods for leftover data and remove them. Items, NPCs, buildings, animals, crops and trees belonging to a currently installed mod are now correctly recognized and preserved.[/*]\n<br />[*]Fixed an issue where Error Cleanup could remove recipes taught by an installed mod.[/*]\n<br />[*]The stuck-object check no longer relocates objects belonging to an installed mod.[/*]\n<br />[/list]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56539",
+	"Version": "1.0.1",
+	"Updated": "2026-12-07T13:50:05+00:00",
+	"Downloads": [
+		{
+			"Id": 194225,
+			"Type": "Main",
+			"DisplayName": "Save Grimoire",
+			"FileName": "5f/16/2a/5f162a9f-f501-4275-9403-03dd92fc8395",
+			"Description": "Unzip into your Mods folder. Requires SMAPI 4.0+ and Content Patcher.",
+			"Version": "1.0.1",
+			"SizeInBytes": 333382,
+			"Uploaded": "2026-12-07T13:50:05+00:00",
+			"Mods": [
+				{
+					"Id": "BIROK.SaveGrimoire",
+					"DisplayName": "Save Grimoire",
+					"Type": "Smapi",
+					"RelativePath": "Save Grimoire",
+					"Manifest": {
+						"Name": "Save Grimoire",
+						"Description": "Keep several saves for one farm and load a save from any point right from the title screen. Also mod lag diagnosis, cleanup of errors left by removed mods, and retexture conflict fixes. Open it with F9.",
+						"Author": "BIROK",
+						"Version": "1.0.1",
+						"MinimumApiVersion": "4.0.0",
+						"MinimumGameVersion": "1.6.8",
+						"EntryDll": "SaveGrimoire.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "Pathoschild.ContentPatcher",
+								"IsRequired": true
+							}
+						],
+						"UpdateKeys": [
+							"Nexus:56539"
+						],
+						"UniqueId": "BIROK.SaveGrimoire"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580913,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443227,
+		"UploaderId": 306829611,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}

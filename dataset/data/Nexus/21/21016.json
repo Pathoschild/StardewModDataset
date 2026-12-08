@@ -4,19 +4,19 @@
 	"Name": "AddMoney",
 	"Author": "StephHoel",
 	"AuthorLabel": "Steph Hoel",
-	"Description": "Stardew Valley Mod: Press G to Add 100.00 Gold on Wallet,\n<br />Modify the \"config.json\" file to change the value of the money added and the key pressed to activate the hack.\n<br />Or open Generic Mod Config Menu to change values!\n<br />\n<br />[size=4]\uFEFF[url=https://github.com/StephHoel/ModsStardewValley/tree/main/AddMoney]Source Code[/url]\u00A0\n<br />\n<br />For new translations, open a new issue or make a pull-request on GitHub, thanks![/size]",
+	"Description": "[b]Add Money[/b]\n<br />\n<br />Press the configured key to add [b]100,000 whole gold[/b] to your wallet by default.\n<br />\n<br />Change the amount and activation key in `config.json`, or use Generic Mod Config Menu (GMCM).\n<br />\n<br />[b]Amount rules[/b]\n<br />[list]\n<br />[*]Only whole-number gold amounts are supported. Decimal values are never rounded.\n<br />[*]If `GoldToAdd` is decimal in `config.json`, its fractional part is discarded. For example, `123.99` is loaded as `123`.\n<br />[*]Negative values in `config.json` are normalized to `0`, logged, and saved.\n<br />[*]The GMCM amount field accepts whole numbers from `0` to `2,147,483,647`. Invalid text, decimal values, negative values, and numbers outside this range are converted to `0`.\n<br />[*]If the configured number is greater than `2,147,483,647` in `config.json`, it is clamped to `2,147,483,647`, preserving other valid settings.\n<br />[*]The wallet balance never exceeds the game's supported integer limit. If the requested amount exceeds the remaining capacity, only the amount that fits is added, and an in-game message reports the actual amount added and explains the wallet limitation.\n<br />[/list]\n<br />[size=4][url=https://github.com/StephHoel/ModsStardewValley/tree/main/AddMoney]Source Code[/url]\n<br />\n<br />For new translations, open an issue or submit a pull request on GitHub. Thanks![/size]\n<br />",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/21016",
-	"Version": "1.3.1",
-	"Updated": "2026-12-01T14:21:38+00:00",
+	"Version": "1.3.4",
+	"Updated": "2026-12-07T15:48:05+00:00",
 	"Downloads": [
 		{
-			"Id": 193325,
+			"Id": 194237,
 			"Type": "Main",
-			"DisplayName": "AddMoney v1.3.1",
-			"FileName": "95/ed/86/95ed86af-42ff-48dd-b2f3-ef152789b265",
-			"Version": "1.3.1",
-			"SizeInBytes": 27902,
-			"Uploaded": "2026-12-01T14:21:38+00:00",
+			"DisplayName": "AddMoney v1.3.4",
+			"FileName": "e5/59/9b/e5599b7a-c7eb-4ed5-b902-d08de4969a4b",
+			"Version": "1.3.4",
+			"SizeInBytes": 31551,
+			"Uploaded": "2026-12-07T15:48:05+00:00",
 			"Mods": [
 				{
 					"Id": "StephHoel.AddMoney",
@@ -25,9 +25,9 @@
 					"RelativePath": "AddMoney",
 					"Manifest": {
 						"Name": "Add Money",
-						"Description": "A mod for add money",
+						"Description": "Press the configured key to add 100,000 whole gold by default. Fractional amounts are not supported.",
 						"Author": "Steph Hoel",
-						"Version": "1.3.1",
+						"Version": "1.3.4",
 						"MinimumApiVersion": "4.2.0",
 						"EntryDll": "AddMoney.dll",
 						"Dependencies": [],
@@ -39,7 +39,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342580013,
+				"Uid": 5596342580925,
 				"CategoryId": 1,
 				"Primary": true
 			}
