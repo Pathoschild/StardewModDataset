@@ -1,0 +1,85 @@
+{
+	"Site": "Nexus",
+	"Id": 56732,
+	"Name": "StarShed",
+	"Author": "object3053",
+	"Description": "[center][size=6][b]StarShed — 宏伟大屋[/b][/size]\n<br />[size=3]给大屋子再加一级升级：1×3 的入口、可陈酿的地窖、可布置的阁楼——而且每栋都是独立的。[/size][/center]\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]这个 MOD 做了什么[/b][/size]\n<br />\n<br />在原版[b]大屋子[/b]之后再加一级升级：[b]宏伟大屋[/b]。\n<br />\n<br />入口变成底墙上的 1×3 凹口——左边活板门、中间门洞、右边墙梯——并且[b]每栋[/b]宏伟大屋都有自己独立的地窖和阁楼，不是共用一份。\n<br />\n<br />[list]\n<br />[*][b]造价：[/b]25,000g + 木材 300 + 硬木 100 + 石头 300，罗宾建造，[b]2 天[/b]。[/*]\n<br />[*][b]地窖 17×12：[/b]和大屋子室内同尺寸，可以放木桶陈酿（和农舍地窖同规则）。[/*]\n<br />[*][b]阁楼 11×9：[/b]小屋室内尺寸，光照与原版小屋一致（白天明亮、19:00 后转暖）。[/*]\n<br />[*][b]每栋一份：[/b]各自独立的家具、箱子和木桶。[/*]\n<br />[*][b]双向通行：[/b]右键活板门下去、右键梯子上去；在房间里右键楼梯（或走到楼梯上）回到你来的那栋大屋子。[/*]\n<br />[*][b]兼容重绘：[/b]入口道具是透明贴图，房间边框保持原版瓦片，地板/墙体重绘照常生效。[/*]\n<br />[*][b]安全设计：[/b]墙体保持实心（不会从入口穿出去），房间里的东西不会被静默删除。[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]前置[/b][/size]\n<br />\n<br />[list]\n<br />[*]Stardew Valley [b]1.6[/b] 或更高[/*]\n<br />[*][b]SMAPI 4.0+[/b]（实测 4.5.2）[/*]\n<br />[*][b]Content Patcher 2.0+[/b]（实测 2.8.1）[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]安装[/b][/size]\n<br />\n<br />[list=1]\n<br />[*]先装好 SMAPI 和 Content Patcher。[/*]\n<br />[*]把压缩包解压到游戏的 [b]Mods[/b] 文件夹。[/*]\n<br />[*]应得到并列的两个文件夹：\n<br />[code]Mods/StarShed/[/code]和\n<br />[code]Mods/[CP] StarShed/[/code]，缺一不可。[/*]\n<br />[*]启动游戏，在 SMAPI 控制台里看到\n<br />[code]StarShed is ready[/code]即安装成功。[/*]\n<br />[/list]\n<br />[i]Microsoft Store 版提示：[/i]Mods 目录在游戏安装目录里（例如\n<br />[code]C:&#92;Program Files&#92;WindowsApps&#92;ConcernedApe.StardewValleyPC_1.6.*&#92;Mods[/code]），写入需要管理员权限。\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]使用方式[/b][/size]\n<br />\n<br />[list]\n<br />[*]木匠商店里选择 [b]升级 → 大屋子 → 宏伟大屋[/b]（需要已经建好大屋子）。[/*]\n<br />[*]进屋后[b]右键[/b]门洞左边的活板门下去，或右键右边的梯子上去。[/*]\n<br />[*]在地窖/阁楼里[b]右键楼梯[/b]（或走到楼梯上）回到你进来的那栋大屋子。[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]配置[/b][/size]\n<br />\n<br />首次启动会在\n<br />[code]Mods/StarShed/[/code]生成\n<br />[code]config.json[/code]：\n<br />\n<br />[list]\n<br />[*][code]DrawEntranceTiles[/code]（默认\n<br />[code]true[/code]）——是否绘制活板门/梯子道具；关掉后传送功能仍然有效。[/*]\n<br />[*][code]EntranceTileOverride[/code]（默认\n<br />[code]null[/code]）——强制指定门洞格，例如\n<br />[code]\"9, 16\"[/code]，仅当别的 MOD 替换了小屋室内地图时才需要。[/*]\n<br />[*][code]VerboseLogging[/code]（默认\n<br />[code]false[/code]）——输出更详细的日志。[/*]\n<br />[/list]\n<br />游戏内调试命令：\n<br />[code]ss_info[/code]、\n<br />[code]ss_dump [半径][/code]、\n<br />[code]ss_reload[/code]、\n<br />[code]ss_tp cellar|attic|shed[/code]。\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]兼容性与说明[/b][/size]\n<br />\n<br />[list]\n<br />[*]与 [b]PIF（Personal Indoor Farm）[/b] 可以共存：PIF 给农舍加房间，本 MOD 给农场建筑加房间，两者不共用任何资源。[/*]\n<br />[*]只在\n<br />[code]Data/Buildings[/code]与\n<br />[code]Data/Locations[/code]里[b]新增键[/b]，不修改原版条目。[/*]\n<br />[*]地窖与阁楼是由内容包注册的[b]真实地点[/b]，里面的东西会随存档保存。[/*]\n<br />[/list]\n<br />[b]已知限制[/b]\n<br />\n<br />[list]\n<br />[*]内容包只注册了 [b]6[/b] 对房间，第 7 栋宏伟大屋不会有地窖/阁楼（日志里会说明怎么扩容）。[/*]\n<br />[*]拆掉宏伟大屋后，房间里的东西会保留，该编号会被下一栋复用——拆之前请先清空。[/*]\n<br />[*]还有宏伟大屋时不要卸载本 MOD：建筑和房间都引用本 MOD 的地图资源。[/*]\n<br />[*]多人游戏未测试；房间与编号由主机保存。[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]致谢[/b][/size]\n<br />\n<br />[list]\n<br />[*][b]Pathoschild[/b] — SMAPI 与 Content Patcher，没有它们就没有这个 MOD。[/*]\n<br />[*][b]ConcernedApe[/b] — Stardew Valley 及其图集；入口道具的配色取自原版室内素材。[/*]\n<br />[/list]\n<br />[size=4][b]版本历史[/b][/size]\n<br />\n<br />[b]1.0.0[/b] — 首个版本：宏伟大屋升级、每栋独立的地窖与阁楼、木桶陈酿、右键传送、两个房间均使用原版光照。\n<br />\n<br />[line]\n<br />\n<br />[center][size=5][b]English[/b][/size][/center]\n<br />\n<br />[center][size=4][b]StarShed — Grand Shed[/b][/size]\n<br />[size=3]A third shed upgrade: a wide entrance, a cask cellar below and a loft above — every shed gets its own.[/size][/center]\n<br />\n<br />[size=4][b]What it does[/b][/size]\n<br />\n<br />This mod adds one more upgrade tier after the vanilla [b]Big Shed[/b]: the [b]Grand Shed[/b].\n<br />\n<br />The entrance becomes a 1×3 recess in the bottom wall — a trapdoor on the left, the doorway in the middle, a wall ladder on the right — and each Grand Shed is linked to [b]its own[/b] cellar and loft, not a shared one.\n<br />\n<br />[list]\n<br />[*][b]Upgrade cost:[/b] 25,000g + 300 Wood + 100 Hardwood + 300 Stone, built by Robin in [b]2 days[/b].[/*]\n<br />[*][b]Cellar (17×12):[/b] same size as the big shed interior, and casks work there exactly like in the farmhouse cellar (wine/cheese/juice aging).[/*]\n<br />[*][b]Loft (11×9):[/b] the small shed interior, with the vanilla shed lighting (bright by day, warm after 19:00).[/*]\n<br />[*][b]Per-shed rooms:[/b] every Grand Shed owns its own cellar and loft, with independent furniture, chests and casks.[/*]\n<br />[*][b]Two-way travel:[/b] right-click the trapdoor to go down, right-click the ladder to go up; right-click the stairs in a room (or walk down onto them) to come back to the shed you came from.[/*]\n<br />[*][b]Retexture friendly:[/b] the entrance props are transparent overlays and the room borders are untouched vanilla tiles, so floor/wall retexture mods keep working.[/*]\n<br />[*][b]Safe by design:[/b] the wall stays solid (no walking out through the entrance), and room contents are never silently deleted.[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />\n<br />[list]\n<br />[*]Stardew Valley [b]1.6[/b] or later[/*]\n<br />[*][b]SMAPI 4.0+[/b] (tested on 4.5.2)[/*]\n<br />[*][b]Content Patcher 2.0+[/b] (tested on 2.8.1)[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]Installation[/b][/size]\n<br />\n<br />[list=1]\n<br />[*]Install SMAPI and Content Patcher.[/*]\n<br />[*]Unzip this archive into your game's [b]Mods[/b] folder.[/*]\n<br />[*]You should end up with two folders side by side:\n<br />[code]Mods/StarShed/[/code]and\n<br />[code]Mods/[CP] StarShed/[/code]. Both are required.[/*]\n<br />[*]Start the game and check the SMAPI console for\n<br />[code]StarShed is ready[/code].[/*]\n<br />[/list]\n<br />[i]Note for the Microsoft Store version:[/i] the Mods folder lives inside the game's install folder (e.g.\n<br />[code]C:&#92;Program Files&#92;WindowsApps&#92;ConcernedApe.StardewValleyPC_1.6.*&#92;Mods[/code]) and needs administrator rights to write to.\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]How to use[/b][/size]\n<br />\n<br />[list]\n<br />[*]Go to Robin's shop and pick [b]Upgrade → Big Shed → Grand Shed[/b] (the Big Shed must already exist).[/*]\n<br />[*]Inside the shed, [b]right-click[/b] the trapdoor on the left of the doorway to go down, or the ladder on the right to go up.[/*]\n<br />[*]In the cellar or the loft, [b]right-click the stairs[/b] (or walk down onto them) to return to the shed you entered from.[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]Configuration[/b][/size]\n<br />\n<br />A\n<br />[code]config.json[/code]is generated in\n<br />[code]Mods/StarShed/[/code]on first launch:\n<br />\n<br />[list]\n<br />[*][code]DrawEntranceTiles[/code](default\n<br />[code]true[/code]) — draw the trapdoor/ladder props. The travel still works when disabled.[/*]\n<br />[*][code]EntranceTileOverride[/code](default\n<br />[code]null[/code]) — force the doorway tile, e.g.\n<br />[code]\"9, 16\"[/code], if another mod replaced the shed interior map.[/*]\n<br />[*][code]VerboseLogging[/code](default\n<br />[code]false[/code]) — extra log output.[/*]\n<br />[/list]\n<br />In-game console commands (for troubleshooting):\n<br />[code]ss_info[/code],\n<br />[code]ss_dump [radius][/code],\n<br />[code]ss_reload[/code],\n<br />[code]ss_tp cellar|attic|shed[/code].\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]Compatibility and notes[/b][/size]\n<br />\n<br />[list]\n<br />[*]Works alongside [b]PIF (Personal Indoor Farm)[/b]: that framework adds rooms to the farmhouse, this mod adds rooms to farm buildings, and they do not share any asset.[/*]\n<br />[*]Only adds new keys to\n<br />[code]Data/Buildings[/code]and\n<br />[code]Data/Locations[/code]— it does not edit vanilla entries.[/*]\n<br />[*]The cellar and loft are real locations registered by the content pack, so their contents are saved with your game.[/*]\n<br />[/list]\n<br />[b]Known limitations[/b]\n<br />\n<br />[list]\n<br />[*]The content pack registers [b]6[/b] cellar/loft pairs. A 7th Grand Shed gets no rooms (the log explains how to raise the limit).[/*]\n<br />[*]If you demolish a Grand Shed, its room keeps whatever is inside and that slot is reused by the next shed — empty the room first.[/*]\n<br />[*]Do not remove this mod while a Grand Shed still exists: the building and its rooms reference the mod's map assets.[/*]\n<br />[*]Multiplayer has not been tested; the rooms and slots are saved by the host.[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]Credits[/b][/size]\n<br />\n<br />[list]\n<br />[*][b]Pathoschild[/b] — SMAPI and Content Patcher, without which this would not exist.[/*]\n<br />[*][b]ConcernedApe[/b] — Stardew Valley and its tilesheets; the entrance props are colour-matched to the vanilla interior palette.[/*]\n<br />[/list]\n<br />[size=4][b]Version history[/b][/size]\n<br />\n<br />[b]1.0.0[/b] — first release: Grand Shed upgrade, per-shed cellar and loft, cask support, right-click travel, vanilla lighting for both rooms.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56732",
+	"Version": "1",
+	"Updated": "2026-12-10T11:59:11+00:00",
+	"Downloads": [
+		{
+			"Id": 194594,
+			"Type": "Main",
+			"DisplayName": "StarShed 1.0.0",
+			"FileName": "b2/18/e8/b218e840-49f7-4996-a4f5-146b5eea3c2c",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 32583,
+			"Uploaded": "2026-12-10T11:59:11+00:00",
+			"Mods": [
+				{
+					"Id": "StarShed.ShedExpansion",
+					"DisplayName": "StarShed - Grand Shed (Maps)",
+					"Type": "Smapi",
+					"RelativePath": "StarShed",
+					"Manifest": {
+						"Name": "StarShed - Grand Shed (Maps)",
+						"Description": "Generates the Grand Shed interiors from the vanilla shed maps: 3-tile entrance, trapdoor cellar and ladder attic.",
+						"Author": "object3053",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "StarShed.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "Pathoschild.ContentPatcher",
+								"IsRequired": true
+							}
+						],
+						"UpdateKeys": [
+							"Nexus:56732"
+						],
+						"UniqueId": "StarShed.ShedExpansion"
+					}
+				},
+				{
+					"Id": "StarShed.ShedExpansion.CP",
+					"DisplayName": "StarShed - Grand Shed (Content)",
+					"Type": "ContentPack",
+					"RelativePath": "[CP] StarShed",
+					"Manifest": {
+						"Name": "StarShed - Grand Shed (Content)",
+						"Description": "Content Patcher pack: adds the Grand Shed building (Big Shed upgrade) and the per-shed cellar/loft room pool.",
+						"Author": "object3053",
+						"Version": "1.0.0",
+						"ContentPackFor": {
+							"UniqueId": "Pathoschild.ContentPatcher",
+							"MinimumVersion": "2.0.0"
+						},
+						"Dependencies": [
+							{
+								"UniqueId": "StarShed.ShedExpansion",
+								"IsRequired": true
+							}
+						],
+						"UpdateKeys": [
+							"Nexus:56732"
+						],
+						"UniqueId": "StarShed.ShedExpansion.CP"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342581282,
+				"CategoryId": 1,
+				"Primary": false
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443420,
+		"UploaderId": 16450899,
+		"CategoryId": 17,
+		"Adult": false
+	}
+}
