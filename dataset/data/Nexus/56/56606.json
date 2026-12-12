@@ -5,18 +5,18 @@
 	"Author": "warfarin5323",
 	"Description": "[heading]这个模组做什么[/heading]\n<br />星露谷里吃东西通常只是为了回体力。这个模组把“尝遍山谷”变成了一条独立的成长路线：\n<br />[list]\n<br />[*]每记录一种[b]没吃过[/b]的食物，计数 +1（同一物品只算一次）[/*]\n<br />[*]计数会转化成生命、体力、攻击、暴击，以及技能、防御、免疫、运气、无敌帧[/*]\n<br />[*]所有加成跟随存档保存，读档自动恢复[/*]\n<br />[*]背包里新增「饮食记录」页，能看到计数、当前加成和已经尝过的食物图标[/*]\n<br />[/list]它适合喜欢收集、做饭、钓鱼、酿酒，或者单纯想把“吃”当成主线的玩家。\n<br />[heading]What it does[/heading]\n<br />[list]\n<br />[*]Each new food you taste increments a permanent counter (each item counts once)[/*]\n<br />[*]The counter converts into health, stamina, attack, crit, plus skills, defense, immunity, luck and invincibility frames[/*]\n<br />[*]All bonuses are saved with your save file and restored on load[/*]\n<br />[*]A new \"Food Journal\" tab in the inventory shows your count, current bonuses and every food you've tried\n<br />[/*]\n<br />[/list][heading]成长内容[/heading]\n<br />基础四项\n<br />[table][tr][th]属性[/th]\n<br />[th]默认规则[/th]\n<br />[th]默认上限[/th]\n<br />[/tr]\n<br />[tr][td]生命[/td]\n<br />[td]每 2 种 +5[/td]\n<br />[td]+200[/td]\n<br />[/tr]\n<br />[tr][td]体力[/td]\n<br />[td]每 3 种 +5[/td]\n<br />[td]+200[/td]\n<br />[/tr]\n<br />[tr][td]攻击[/td]\n<br />[td]每 5 种 +5%[/td]\n<br />[td]+100%[/td]\n<br />[/tr]\n<br />[tr][td]暴击[/td]\n<br />[td]每 10 种 +5%[/td]\n<br />[td]+50%[/td]\n<br />[/tr]\n<br />[/table]额外成长\n<br />[table][tr][th]属性[/th]\n<br />[th]默认规则[/th]\n<br />[th]默认上限[/th]\n<br />[/tr]\n<br />[tr][td]技能[/td]\n<br />[td]每 20 种 +1 级，耕种→采矿→采集→钓鱼→战斗循环[/td]\n<br />[td]每项 50 级[/td]\n<br />[/tr]\n<br />[tr][td]防御 / 免疫[/td]\n<br />[td]每 50 种各 +1[/td]\n<br />[td]各 +50[/td]\n<br />[/tr]\n<br />[tr][td]每日运气[/td]\n<br />[td]每 100 种 +0.25[/td]\n<br />[td]+5[/td]\n<br />[/tr]\n<br />[tr][td]无敌帧[/td]\n<br />[td]每 200 种 +0.325 秒[/td]\n<br />[td]+5 秒[/td]\n<br />[/tr]\n<br />[/table]技能可以超过原版 10 级（11、12……），默认封顶 50。所有上限都支持填 -1表示不限制。\n<br />[heading]Growth[/heading]\n<br />Base stats\n<br />[table][tr][th]Stat[/th]\n<br />[th]Default rule[/th]\n<br />[th]Default cap[/th]\n<br />[/tr]\n<br />[tr][td]Health[/td]\n<br />[td]+5 per 2 foods[/td]\n<br />[td]+200[/td]\n<br />[/tr]\n<br />[tr][td]Stamina[/td]\n<br />[td]+5 per 3 foods[/td]\n<br />[td]+200[/td]\n<br />[/tr]\n<br />[tr][td]Attack[/td]\n<br />[td]+5% per 5 foods[/td]\n<br />[td]+100%[/td]\n<br />[/tr]\n<br />[tr][td]Crit[/td]\n<br />[td]+5% per 10 foods[/td]\n<br />[td]+50%[/td]\n<br />[/tr]\n<br />[/table]Extra growth\n<br />[table][tr][th]Stat[/th]\n<br />[th]Default rule[/th]\n<br />[th]Default cap[/th]\n<br />[/tr]\n<br />[tr][td]Skills[/td]\n<br />[td]+1 level per 20 foods, cycling Farming → Mining → Foraging → Fishing → Combat[/td]\n<br />[td]50 per skill[/td]\n<br />[/tr]\n<br />[tr][td]Defense / Immunity[/td]\n<br />[td]+1 each per 50 foods[/td]\n<br />[td]+50 each[/td]\n<br />[/tr]\n<br />[tr][td]Daily luck[/td]\n<br />[td]+0.25 per 100 foods[/td]\n<br />[td]+5[/td]\n<br />[/tr]\n<br />[tr][td]Invincibility frames[/td]\n<br />[td]+0.325s per 200 foods[/td]\n<br />[td]+5s[/td]\n<br />[/tr]\n<br />[/table]Skills may exceed the vanilla level 10 (11, 12, …), default cap 50. Every cap accepts -1for unlimited.\n<br />[heading]界面[/heading]\n<br />[list]\n<br />[*]背包新增「饮食记录」标签页，金苹果图标[/*]\n<br />[*]四项基础属性卡片 + 两排额外成长图标卡片[/*]\n<br />[*]食物图标网格，滚轮翻页，悬停显示名字[/*]\n<br />[*]「隐藏食物」只隐藏图标列表，计数和加成保留[/*]\n<br />[*]猫猫谷风格：深棕木框、奶油纸面、蓝花装饰[/*]\n<br />[*]可在 GMCM 关闭自定义样式，回到朴素界面[/*]\n<br />[*]标签位置支持左 / 右 / 上，并可用 TabOffsetX\u00A0/ TabOffsetY像素级微调，避让其他模组的图标\n<br />UI[/*]\n<br />[*][list]\n<br />[*]New Food Journal tab with a golden apple icon[/*]\n<br />[*]Four base stat cards plus two rows of extra growth icon cards[/*]\n<br />[*]Food icon grid with mouse-wheel paging and hover names[/*]\n<br />[*]\"Hide foods\" hides only the grid; counts and bonuses stay[/*]\n<br />[*]Cat Valley-inspired frame: dark wood, cream paper, blue flowers[/*]\n<br />[*]Custom style can be disabled in GMCM[/*]\n<br />[*]Tab placement left / right / top, with TabOffsetX/ TabOffsetY pixel offsets to avoid other mods' icons\n<br />[/*]\n<br />[/list]配置需要\u00A0Generic Mod Config Menu（推荐）或直接编辑 config.json。所有数值都可以改：[/*]\n<br />[*][list]\n<br />[*]每多少种食物提升一次[/*]\n<br />[*]每次提升多少[/*]\n<br />[*]上限（-1= 不限制）[/*]\n<br />[*]四类额外成长和四项基础加成都有独立开关[/*]\n<br />[*]血条 / 体力条的显示长度上限（只影响 HUD，不改实际数值）[/*]\n<br />[/list]GMCM 里按分区排列：基础加成、生命、体力、攻击、暴击、技能、防御与免疫、每日运气、无敌帧、显示与上限、界面。ConfigurationRequires\u00A0Generic Mod Config Menu\u00A0(recommended) or edit config.json\u00A0directly.Everything is editable: foods per step, gain per step, caps (-1= unlimited), individual toggles for all four extra progressions and the four base stats, and HUD display caps (visual only).命令命令作用foodlist size查看当前计数和加成foodlist clear清空食物记录（不回退技能等级）foodlist tab on/off显示 / 隐藏饮食记录标签页CommandsCommandEffectfoodlist sizeShow current count and bonusesfoodlist clearClear the food record (does not lower skill levels)foodlist tab on/offShow / hide the journal tab安装[/*]\n<br />[*][list=1]\n<br />[*]安装 SMAPI 4.0+[/*]\n<br />[*]安装 Generic Mod Config Menu（可选但推荐）[/*]\n<br />[*]把 SpiceOfLife文件夹放进 Stardew Valley/Mods[/*]\n<br />[*]启动游戏，读档即可\n<br />[/*]\n<br />[/list]Installation[/*]\n<br />[*][list=1]\n<br />[*]Install SMAPI 4.0+[/*]\n<br />[*]Install Generic Mod Config Menu (optional but recommended)[/*]\n<br />[*]Put the SpiceOfLife folder into Stardew Valley/Mods[/*]\n<br />[*]Launch the game and load a save\n<br />\n<br />[/*]\n<br />[/list][/*]\n<br />[/list][heading]兼容与注意[/heading]\n<br />[list]\n<br />[*]游戏版本：Stardew Valley 1.6+[/*]\n<br />[*]SMAPI：4.0+[/*]\n<br />[*]多人模式：目前只在主机端生效[/*]\n<br />[*]与「Spices of Life Stardew」不要同时安装，会重复计数[/*]\n<br />[*]技能超过 10 级属于非原版行为，技能菜单显示可能异常，但属性和判定正常[/*]\n<br />[*]老存档按当前已记录的食物数量补发；不会追溯 1.3 之前吃过的食物foodlist clear会清空记录，但技能等级无法安全回退[/*]\n<br />[*]新增选项的翻译以中 / 英为主，其他语言会回退英文\n<br />[/*]\n<br />[/list][heading]Compatibility &amp; notes[/heading]\n<br />[list]\n<br />[*]Stardew Valley 1.6+[/*]\n<br />[*]SMAPI 4.0+[/*]\n<br />[*]Multiplayer: host only for now[/*]\n<br />[*]Do not install alongside \"Spices of Life Stardew\"; foods would be counted twice[/*]\n<br />[*]Skill levels above 10 are non-vanilla; the skills menu may display them oddly, but stats and checks work[/*]\n<br />[*]Old saves catch up based on the currently recorded food count; foods eaten before 1.3 are not retroactively credited foodlist clear wipes the record, but skill levels cannot be safely rolled back[/*]\n<br />[*]New option translations are primarily Chinese/English; other languages fall back to English[/*]\n<br />[/list]",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56606",
-	"Version": "1.4",
-	"Updated": "2026-12-09T15:51:31+00:00",
+	"Version": "1.5",
+	"Updated": "2026-12-11T14:15:18+00:00",
 	"Downloads": [
 		{
-			"Id": 194501,
+			"Id": 194726,
 			"Type": "Main",
-			"DisplayName": "Spice Of Life Stardew 1.4",
-			"FileName": "50/38/34/5038346a-1f75-45ef-b86a-4808ea738672",
-			"Description": "这是一个大版本：在原来的生命 / 体力 / 攻击 / 暴击之外，新增了四类长期成长，并把界面重做成了猫猫谷风格。<br />A major update: four new long-term progressions on top of health / stamina / attack / crit, plus a Cat Valley-style UI overhaul.",
-			"Version": "1.4",
-			"SizeInBytes": 42303,
-			"Uploaded": "2026-12-09T15:51:31+00:00",
+			"DisplayName": "Spice Of Life Stardew 1.5",
+			"FileName": "a7/ef/39/a7ef3946-2bb4-40fe-a6dd-d2980f244f24",
+			"Description": "1.6 更新日志<br />新增移动速度成长：每 75 种食物 +1 速度，默认关闭，需在 GMCM 开启<br />修复快捷存档/回档后食物记录和加成丢失",
+			"Version": "1.5",
+			"SizeInBytes": 45093,
+			"Uploaded": "2026-12-11T14:15:18+00:00",
 			"Mods": [
 				{
 					"Id": "YourName.SpiceOfLife",
@@ -25,9 +25,9 @@
 					"RelativePath": "SpiceOfLife",
 					"Manifest": {
 						"Name": "Spice of Life: Stardew",
-						"Description": "吃得越杂，属性越强：生命、体力、攻击、暴击、技能、防御、运气与无敌帧都靠品尝不同食物成长，背包界面自带饮食图鉴，支持 GMCM 实时调参。",
+						"Description": "吃得越杂，属性越强：生命、体力、攻击、暴击、技能、防御、运气、无敌帧与移动速度都靠品尝不同食物成长，背包界面自带饮食图鉴，支持 GMCM 实时调参。",
 						"Author": "YourName",
-						"Version": "1.4.0",
+						"Version": "1.6.0",
 						"MinimumApiVersion": "4.0.0",
 						"EntryDll": "SpiceOfLife.dll",
 						"Dependencies": [],
@@ -37,7 +37,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342581189,
+				"Uid": 5596342581414,
 				"CategoryId": 1,
 				"Primary": true
 			}

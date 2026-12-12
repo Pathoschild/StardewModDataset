@@ -3,42 +3,73 @@
 	"Id": 56455,
 	"Name": "Stardew Valley Mod Auto Updater",
 	"Author": "Phantomneko1",
-	"Description": "[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8]Tired of updating your mods one by one? This tool checks every mod in your Mods folder, finds the same updates SMAPI warns you about, and downloads and installs them for you. With Nexus Premium it's fully automatic. With a free account it's one click per mod. The Python version's code is open for anyone to read, so you can check exactly what it does before running it.\u00A0\n<br />\n<br />Windows may show a SmartScreen warning because the installer is new and not code-signed. If you'd rather not run an .exe, use the Python version instead: it's one readable file you can inspect before running.\u00A0\n<br />[/color]\n<br />Since the files are under quarantine right now, here is the github link:\u00A0https://github.com/Phantomneko-code/sdv-mod-updater\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]Installer (recommended, no Python needed):\n<br />1. Download the Installer file and run the setup.\n<br />2. If Windows says \"Windows protected your PC\", click More info, then Run anyway.\n<br />3. Close Stardew Valley and open \"Update Stardew Valley Mods\" from your desktop or Start menu.\n<br />4. The first time, the Nexus API key page opens. Copy your Personal API Key from the bottom of that page and paste it into the updater window (Ctrl+V or right-click).\n<br />\n<br />Python script version:\n<br />1. Install Python 3.8 or newer from python.org (tick \"Add Python to PATH\").\n<br />2. Unzip the files into one folder.\n<br />3. Close Stardew Valley and double-click \"Update Mods.bat\".\n<br />4. Paste your Nexus API key when asked.[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#D4D4D8]- Finds the same outdated mods SMAPI does\n<br />- Nexus Premium: downloads and installs everything automatically\n<br />- Free accounts: opens each download page, you click once, the updater installs it\n<br />- Updates mods hosted on GitHub too\n<br />- Backs up every old version to a ModBackups folder (next to your Mods folder)\n<br />- Keeps your mod settings (config.json)\n<br />- Never touches mods without an update key, like your own mods\n<br />- Works alongside Vortex: you choose whether it updates Vortex mods\n<br />- Optional: handles Nexus \"Mod Manager Download\" buttons\n<br />- Handles .zip, .7z and .rar files\n<br />- Finds your game automatically (Steam, GOG, Xbox)\n<br />- Won't run while the game is open[/color]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[color=#D4D4D8]- Windows\n<br />- SMAPI\n<br />- A Nexus Mods account (free or Premium) and your personal API key\n<br />- Python 3.8+ (Python script version only)\n<br />\n<br />Having a problem? Open \"Updater log and settings folder\" from the Start menu and attach updater_log.txt to your bug report or post. It never contains your API key.[/color]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />[color=#D4D4D8]Thanks to Pathoschild for SMAPI, whose update checks this tool follows, and to the Nexus Mods team for their API.[/color]",
+	"Description": "SDV Mod Updater\n<br />Keeps your Stardew Valley mods up to date - for Windows, Linux and macOS.\n<br />\n<br />It reads every mod in your Mods folder, checks Nexus Mods and GitHub for newer versions (using the same update keys SMAPI uses), and installs the updates for you. Old versions are backed up first, and each mod's config.json is kept.\n<br />For some reason, the Windows installer doesn't pass Nexus' virus check. I'll try to appeal the flag. For now, you can find everything here.\u00A0https://github.com/Phantomneko-code/sdv-mod-updater\n<br />\n<br />\n<br />FEATURES\n<br />\n<br />- One click. \"Check &amp; update\" does everything; \"Check only\" just lists what's out of date.\n<br />- Fast. After the first check, it asks Nexus which mods changed and only re-checks those, several at a time. A second check usually takes seconds.\n<br />- See what it's doing. A live line shows which mods are being checked, and the log lists every mod and its result.\n<br />- Safe. Every replaced mod is backed up to a ModBackups folder next to your Mods folder. Mods without an update key (including your own mods) are never touched.\n<br />- Vortex mods too. Mods installed through Vortex are updated like any other. If Vortex later says files changed, choose to keep the changes.\n<br />- Free and Premium Nexus accounts. Premium is fully automatic. On a free account, the app opens each mod's download page; click download and it installs the file by itself, from your Downloads folder or straight from the \"Mod Manager Download\" button.\n<br />- GitHub-hosted mods update automatically for everyone.\n<br />- Finds your game on Steam (every library drive), GOG and Xbox, and Flatpak/Snap Steam on Linux.\n<br />\n<br />\n<br />REQUIREMENTS\n<br />\n<br />- Stardew Valley with SMAPI\n<br />- A Nexus Mods account (free is fine) and your personal API key. The app links you to it the first time.\n<br />\n<br />\n<br />INSTALLING\n<br />\n<br />Windows: run \"SDV Mod Updater Setup 1.2.0.exe\". No admin rights needed. It isn't code-signed yet, so SmartScreen may warn you: choose \"More info\", then \"Run anyway\".\n<br />\n<br />Linux: download the .AppImage, make it executable (right-click &gt; Properties &gt; Allow executing, or chmod +x) and double-click it. It opens in your web browser; use its Quit button when you're done.\n<br />\n<br />macOS (Apple Silicon, M1 and newer): open the .dmg and drag the app into Applications. The first time, right-click the app and choose \"Open\" (it isn't notarized yet). Free accounts on macOS use the Downloads-folder mode.\n<br />\n<br />The first time you run it, paste your Nexus API key into the app. It's stored only on your computer.\n<br />\n<br />\n<br />GOOD TO KNOW\n<br />\n<br />- Close the game before updating. The app checks and tells you if it's running.\n<br />- .7z and .rar mods need 7-Zip (Windows) or 7-Zip/unar (Linux and macOS). .zip mods work out of the box.\n<br />- The app only connects to Nexus Mods, GitHub and the download links they give. Nothing is sent anywhere else.\n<br />- Settings and the log live in %LOCALAPPDATA%&#92;SDV Mod Updater (Windows), ~/Library/Application Support/SDV Mod Updater (macOS) or ~/.local/share/SDV Mod Updater (Linux).\n<br />\n<br />\n<br />PROBLEMS?\n<br />\n<br />Open the log folder from the app and send me updater_log.txt in the Posts or Bugs tab. It tells me exactly what happened.\n<br />\n<br />Source code: https://github.com/Phantomneko-code/sdv-mod-updater (MIT licence)",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56455",
 	"Version": "1.2.1",
-	"Updated": "2026-12-05T03:15:30+00:00",
+	"Updated": "2026-12-11T18:18:06+00:00",
 	"Downloads": [
 		{
-			"Id": 193925,
+			"Id": 194738,
 			"Type": "Main",
-			"DisplayName": "SDV Mod Updater 1.2.1 Installer",
-			"FileName": "1f/29/9b/1f299bd1-c2c7-43b2-8ea7-a6631268e2ca",
-			"Description": "This is the windows .exe installer for those who aren't willing to go through the effort of installing Python. This is the recommended version for most players.",
-			"Version": "1.2.1",
-			"SizeInBytes": 11393509,
-			"Uploaded": "2026-12-05T03:12:40+00:00",
-			"Mods": [],
-			"DownloadError": "Could not get download URLs: This file has been quarantined and is not available for download.",
+			"DisplayName": "SDV Mod Updater 1.2.0 MacOS",
+			"FileName": "7a/65/da/7a65daaa-34b2-4f3c-bcc4-8081f53c50c5",
+			"Description": "For Mac users",
+			"Version": "1.2.0",
+			"SizeInBytes": 13480322,
+			"Uploaded": "2026-12-11T17:04:39+00:00",
+			"Mods": [
+				{
+					"Id": null,
+					"DisplayName": "194738",
+					"Type": "Invalid",
+					"ManifestParseError": "ManifestMissing",
+					"ManifestParseErrorText": "it contains files, but none of them are manifest.json."
+				}
+			],
 			"OtherFields": {
-				"Uid": 5596342580613,
+				"Uid": 5596342581426,
 				"CategoryId": 1,
-				"Primary": true
+				"Primary": false
 			}
 		},
 		{
-			"Id": 193928,
+			"Id": 194739,
 			"Type": "Optional",
-			"DisplayName": "SDV Mod Updater 1.2.1  Python Script",
-			"FileName": "9f/59/1f/9f591f42-4552-4edb-80a3-36e72ee179bb",
-			"Description": "This is the version that requires Python for those who are interested in using Python directly. It contains a .bat file. Instructions are included in the Readme.txt",
+			"DisplayName": "SDV Mod Updater 1.2.0 - Linux",
+			"FileName": "d4/1c/a4/d41ca411-8c9b-42c2-8514-130a11f2ef7e",
+			"Description": "For Linux users",
+			"Version": "1.2.0",
+			"SizeInBytes": 19284946,
+			"Uploaded": "2026-12-11T17:06:27+00:00",
+			"Mods": [
+				{
+					"Id": null,
+					"DisplayName": "194739",
+					"Type": "Invalid",
+					"ManifestParseError": "ManifestMissing",
+					"ManifestParseErrorText": "it contains files, but none of them are manifest.json."
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342581427,
+				"CategoryId": 3,
+				"Primary": false
+			}
+		},
+		{
+			"Id": 194742,
+			"Type": "Main",
+			"DisplayName": "SDV.Mod.Updater.Setup.1.2.1",
+			"FileName": "67/4c/9e/674c9e4c-d38f-4eb7-94be-44df4cc4e3f1",
+			"Description": "For Windows users - since it's flagged, here's my github link for it. https://github.com/Phantomneko-code/sdv-mod-updater",
 			"Version": "1.2.1",
-			"SizeInBytes": 17079,
-			"Uploaded": "2026-12-05T03:15:30+00:00",
+			"SizeInBytes": 12627347,
+			"Uploaded": "2026-12-11T18:18:06+00:00",
 			"Mods": [],
 			"DownloadError": "Could not get download URLs: This file has been quarantined and is not available for download.",
 			"OtherFields": {
-				"Uid": 5596342580616,
-				"CategoryId": 3,
+				"Uid": 5596342581430,
+				"CategoryId": 1,
 				"Primary": false
 			}
 		}
