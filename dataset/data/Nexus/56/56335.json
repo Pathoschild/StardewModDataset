@@ -1,33 +1,136 @@
 {
 	"Site": "Nexus",
 	"Id": 56335,
-	"Name": "Timberline Falls (CN 2026.12.5)",
+	"Name": "Timberline Falls (CN 2026.12.12)",
 	"Author": "SisyphusQvQ",
 	"Description": "https://www.nexusmods.com/stardewvalley/mods/54220 这个是原MOD\n<br />原MOD作者是 [url=https://www.nexusmods.com/stardewvalley/users/13610770]Huskyn1nja[/url]\u00A0。",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56335",
-	"Version": "2",
-	"Updated": "2026-12-04T05:09:29+00:00",
+	"Version": "3",
+	"Updated": "2026-12-12T05:24:07+00:00",
 	"Downloads": [
 		{
-			"Id": 193749,
+			"Id": 194776,
 			"Type": "Main",
 			"DisplayName": "Timberline Falls CN",
-			"FileName": "92/11/16/92111600-ea88-4f8a-a21e-30d33ba419cc",
+			"FileName": "e4/bb/4a/e4bb4a8c-0056-452b-a74c-4f6bf892a63c",
 			"Description": "",
-			"Version": "2",
-			"SizeInBytes": 312763,
-			"Uploaded": "2026-12-04T05:09:29+00:00",
+			"Version": "3",
+			"SizeInBytes": 20806924,
+			"Uploaded": "2026-12-12T05:24:07+00:00",
 			"Mods": [
 				{
-					"Id": null,
-					"DisplayName": "193749",
-					"Type": "Invalid",
-					"ManifestParseError": "ManifestMissing",
-					"ManifestParseErrorText": "it contains files, but none of them are manifest.json."
+					"Id": "Huskyn1nja.TimberFallsCode",
+					"DisplayName": "Timberline Falls C#",
+					"Type": "Smapi",
+					"RelativePath": "Timberline Falls\\[C#] TimberlineFalls",
+					"Manifest": {
+						"Name": "Timberline Falls C#",
+						"Description": "C# component for Timberline Falls.",
+						"Author": "Huskyn1nja",
+						"Version": "1.4.2",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "TimberlineFalls.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "Pathoschild.ContentPatcher",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "spacechase0.SpaceCore",
+								"IsRequired": true
+							}
+						],
+						"UpdateKeys": [
+							"Nexus:54220"
+						],
+						"UniqueId": "Huskyn1nja.TimberFallsCode"
+					}
+				},
+				{
+					"Id": "Huskyn1nja.TimberFalls",
+					"DisplayName": "Timberline Falls",
+					"Type": "ContentPack",
+					"RelativePath": "Timberline Falls\\[CP] Timberline Falls",
+					"Manifest": {
+						"Name": "Timberline Falls",
+						"Description": "An expansion for a town north of Pelican Town.",
+						"Author": "Huskyn1nja",
+						"Version": "1.4.2",
+						"MinimumApiVersion": "4.0.0",
+						"ContentPackFor": {
+							"UniqueId": "Pathoschild.ContentPatcher"
+						},
+						"Dependencies": [
+							{
+								"UniqueId": "Huskyn1nja.TimberFallsCode",
+								"MinimumVersion": "1.4.2",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "DaisyNiko.Tilesheets",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "Esca.FarmTypeManager",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "mushymato.mmap",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "Esca.EMP",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "Spiderbuttons.CustomScheduleKeys",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "DLX.Bundles",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "selph.ExtraMachineConfig",
+								"IsRequired": true
+							}
+						],
+						"UpdateKeys": [
+							"Nexus:54220"
+						],
+						"UniqueId": "Huskyn1nja.TimberFalls"
+					}
+				},
+				{
+					"Id": "Huskyn1nja.TimberFallsFTM",
+					"DisplayName": "Timberline Falls FTM",
+					"Type": "ContentPack",
+					"RelativePath": "Timberline Falls\\[FTM] TimberlineFalls",
+					"Manifest": {
+						"Name": "Timberline Falls FTM",
+						"Description": "Farm Type Manager spawns for Timberline Falls.",
+						"Author": "Huskyn1nja",
+						"Version": "1.4.2",
+						"MinimumApiVersion": "4.0.0",
+						"ContentPackFor": {
+							"UniqueId": "Esca.FarmTypeManager",
+							"MinimumVersion": "1.10.1"
+						},
+						"Dependencies": [
+							{
+								"UniqueId": "Huskyn1nja.TimberFalls",
+								"IsRequired": true
+							}
+						],
+						"UpdateKeys": [
+							"Nexus:54220"
+						],
+						"UniqueId": "Huskyn1nja.TimberFallsFTM"
+					}
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342580437,
+				"Uid": 5596342581464,
 				"CategoryId": 1,
 				"Primary": true
 			}
