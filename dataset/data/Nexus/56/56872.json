@@ -3,20 +3,20 @@
 	"Id": 56872,
 	"Name": "Functional Tea Set",
 	"Author": "aedenthorn",
-	"Description": "[u][b][size=5]Overview[/size][/b][/u]\n<br />\n<br />This mod adds functionality to a tea set placed on a table, letting players drop tea leaves in and get green tea after a set time (default 20 min).\n<br />\n<br />By default it also modifies the coffee maker behaviour to manually brew coffee when dropping in five coffee beans. You can revert coffee machine behaviour in the config.\n<br />\n<br />By default you can also buy tea sets at Pierre's for 100,000 gols, and coffee makers at the desert trader for 100 omni-geodes. These can be modified in the config (or disabled by setting their price to a negative number).\n<br />\n<br />By default, the tea set shows steam when it is brewing. You can disable this in the config.\n<br />\n<br />By default, you can also brew [url=https://stardewvalleywiki.com/Stardrop_Tea]Stardrop Tea[/url] if you have [url=https://stardewvalleywiki.com/Qi_Seasoning]Qi Seasoning[/url] in your inventory and [url=https://stardewvalleywiki.com/Triple_Shot_Espresso]Triple Shot Espresso[/url] for 15 coffee beans, by holding down a mod key (default [b]LeftShift[/b]).\n<br />\n<br />The mod also makes Stardrop Tea edible, giving speed, max stamina, and luck buffs by default. You can change these values in the config, or disable this by setting edibility to -300.\n<br />\n<br />[u][b][size=5]Technical[/size][/b][/u]\n<br />\n<br />Requires SMAPI.\n<br />\n<br />Implements a\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url]\u00A0interface to change config settings in-game. To change colors, you will need [url=https://www.nexusmods.com/stardewvalley/mods/10505]GMCM Options[/url] as well.\n<br />\n<br />Translations should use config variable names as the keys, adding .Desc to the end of the key for hover descriptions.\n<br />\n<br />Code is at [url=https://github.com/aedenthorn/StardewValleyMods]https://github.com/aedenthorn/StardewValleyMods[/url].\n<br />\n<br />A list of all my mods for Stardew Valley is available at [url=https://www.nexusmods.com/stardewvalley/articles/895]https://www.nexusmods.com/stardewvalley/articles/895[/url].\n<br />\n<br />afe66342-1d42-4254-a611-3221af784a36",
+	"Description": "[u][b][size=5]Overview[/size][/b][/u]\n<br />\n<br />This mod adds functionality to a tea set placed on a table and to the vanilla coffee machine.\n<br />\n<br />\n<br />[u][b][size=5]Tea Set[/size][/b][/u]\n<br />\n<br />Added tea set functionality includes:\n<br />\n<br />[list]\n<br />[*]Letting players drop tea leaves in to get green tea after a set time (default 30 min).[/*]\n<br />[*]Brewing tea automatically in the morning (can disable in the config).[/*]\n<br />[*]Buying tea sets at Pierre's for 100,000 gols[/*]\n<br />[*]Showing steam while brewing (can disable in the config).[/*]\n<br />[*]Brewing\u00A0[url=https://stardewvalleywiki.com/Stardrop_Tea]Stardrop Tea[/url] if you have [url=https://stardewvalleywiki.com/Qi_Seasoning]Qi Seasoning[/url] in your inventory by holding down a mod key (default [b]LeftShift[/b]). This takes 3x the time of green tea by default.[/*]\n<br />[/list]The mod also makes Stardrop Tea edible, giving speed, max stamina, and luck buffs by default. You can change these values in the config, or disable this by setting edibility to -300.\n<br />\n<br />\n<br />[u][b][size=5]Coffee Maker[/size][/b][/u]\n<br />\n<br />Added coffee maker functionality includes:\u00A0\n<br />\n<br />[list]\n<br />[*]Manually brewing coffee by dropping in 5 coffee beans (takes 30 min by default).[/*]\n<br />[*]Optionally disabling automatic daily coffee brewing (auto brewing is enabled by default).[/*]\n<br />[*]Buying coffee makers at the desert trader for 100 omni-geodes.[/*]\n<br />[*]Brewing\u00A0[url=https://stardewvalleywiki.com/Triple_Shot_Espresso]Triple Shot Espresso[/url] for 15 coffee bean by holding down a mod key (default [b]LeftShift[/b]). This takes 3x the time of ordinary coffee by default.[/*]\n<br />[/list]\n<br />[u][b][size=5]Config[/size][/b][/u]\n<br />\n<br />Most of the mod can be customized by editing the config file or using GMCM.\n<br />\n<br />\n<br />[u][b][size=5]Extension[/size][/b][/u]\n<br />\n<br />This mod allows brewing anything using the Tea Set placed on a table using Content Patcher. For example, the following adds Match Drink from [url=https://www.nexusmods.com/stardewvalley/mods/26113]Simple Tea Expansion[/url]:\n<br />\n<br />[code]{\n<br />\u00A0 \u00A0 \"Format\": \"2.9.0\",\n<br />\u00A0 \u00A0 \"Changes\": [\n<br />\u00A0 \u00A0 \u00A0 \u00A0 {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Action\": \"EditData\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Target\": \"Data/Machines\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"TargetField\": [\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"(O)341\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"OutputRules\"\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 ],\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Entries\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"bb.moreTea_MachaDrink\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Id\": \"bb.moreTea_MachaDrink\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Triggers\": [\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Id\": \"ItemPlacedInMachine\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Trigger\": \"ItemPlacedInMachine\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"RequiredItemId\": \"bb.moreTea_MatchaPowder\"\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 ],\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"OutputItem\": [\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Id\": \"(O)bb.moreTea_MatchaDrink\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"ItemId\": \"(O)bb.moreTea_MatchaDrink\"\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 ],\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"MinutesUntilReady\": 30\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 ]\n<br />}[/code]\n<br />\n<br />[u][b][size=5]Technical[/size][/b][/u]\n<br />\n<br />Requires SMAPI.\n<br />\n<br />Implements a\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url]\u00A0interface to change config settings in-game. To change colors, you will need [url=https://www.nexusmods.com/stardewvalley/mods/10505]GMCM Options[/url] as well.\n<br />\n<br />Translations should use config variable names as the keys, adding .Desc to the end of the key for hover descriptions.\n<br />\n<br />Code is at [url=https://github.com/aedenthorn/StardewValleyMods]https://github.com/aedenthorn/StardewValleyMods[/url].\n<br />\n<br />A list of all my mods for Stardew Valley is available at [url=https://www.nexusmods.com/stardewvalley/articles/895]https://www.nexusmods.com/stardewvalley/articles/895[/url].\n<br />\n<br />afe66342-1d42-4254-a611-3221af784a36",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56872",
-	"Version": "0.2.0",
-	"Updated": "2026-12-13T00:38:47+00:00",
+	"Version": "0.3.1",
+	"Updated": "2026-12-13T05:38:34+00:00",
 	"Downloads": [
 		{
-			"Id": 194918,
+			"Id": 194975,
 			"Type": "Main",
 			"DisplayName": "FunctionalTeaSet",
-			"FileName": "79/1a/b0/791ab027-d424-43cc-a393-47a7c9a9ee51",
-			"Description": "Changes:<br /><br />Added Triple Shot Espresso<br />Added Stardrop Tea",
-			"Version": "0.2.0",
-			"SizeInBytes": 25061,
-			"Uploaded": "2026-12-13T00:38:47+00:00",
+			"FileName": "19/8e/09/198e09f2-6558-45ab-94b6-4800029f48f4",
+			"Description": "Changes:<br /><br />Added Triple Shot Espresso<br />Added Stardrop Tea<br />Added auto tea and auto coffee options",
+			"Version": "0.3.1",
+			"SizeInBytes": 25354,
+			"Uploaded": "2026-12-13T05:38:34+00:00",
 			"Mods": [
 				{
 					"Id": "aedenthorn.FunctionalTeaSet",
@@ -27,7 +27,7 @@
 						"Name": "Functional Tea Set",
 						"Description": "Functional Tea Set.",
 						"Author": "aedenthorn",
-						"Version": "0.2.0",
+						"Version": "0.3.1",
 						"MinimumApiVersion": "4.0.0",
 						"EntryDll": "FunctionalTeaSet.dll",
 						"Dependencies": [],
@@ -39,7 +39,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342581606,
+				"Uid": 5596342581663,
 				"CategoryId": 1,
 				"Primary": true
 			}
