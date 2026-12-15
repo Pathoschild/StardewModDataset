@@ -1,0 +1,55 @@
+{
+	"Site": "Nexus",
+	"Id": 57055,
+	"Name": "Anything Ponds Redux",
+	"Author": "BILI23wzxw1229",
+	"AuthorLabel": "MouseyPounds and BILI23wzxw1229 ",
+	"Description": "[size=4][b]Description[/b][/size]\n<br />This is an unofficial Stardew Valley 1.6 compatibility update for the original\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/4702]Anything Ponds[/url] mod by [url=https://www.nexusmods.com/profile/MouseyPounds?gameId=1303]MouseyPounds[/url].\n<br />\n<br />Original mod:\n<br />https://www.nexusmods.com/stardewvalley/mods/4702\n<br />\n<br />All original authorship and copyright belong to MouseyPounds. This update ports the mod to Stardew Valley 1.6 / SMAPI 4.0 and adds a few compatibility and configuration improvements.\n<br />\n<br />[size=4][b]Features[/b][/size]\n<br />Updated for Stardew Valley 1.6 and SMAPI 4.0+.\n<br />\n<br />· Adds fish pond definitions for:\n<br />\u00A0 · Green Algae\n<br />\u00A0 · White Algae\n<br />\u00A0 · Seaweed\n<br />\n<br />· Empty fish ponds can automatically become algae/seaweed ponds after a configurable number of days.\n<br />\n<br />· Allows items with the context tag Put_Fish_Pond_item to be placed into fish ponds through the normal fish pond add flow.\n<br />\n<br />· Includes a generic fallback fish pond definition for items that are not explicitly excluded.\n<br />\n<br />· Optional\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu (GMCM)[/url] support.\n<br />\n<br />· Retains the original mod’s configurable algae/seaweed pond behavior.\n<br />\n<br />[b][size=4]How tagged items work[/size][/b]\n<br />This mod only takes over fish pond insertion for items that have the context tag:\n<br />[code]Put_Fish_Pond_item[/code]Items without this tag are left to vanilla fish pond logic.\n<br />\n<br />For a custom item to be accepted and displayed correctly in a fish pond, you generally need:\n<br />\n<br />1. The item has the [b]Put_Fish_Pond_item[/b] context tag.\n<br />2. A matching Data/FishPondData entry exists with RequiredTags containing [b]Put_Fish_Pond_item[/b].\n<br />\n<br />You can add both through [url=https://www.nexusmods.com/stardewvalley/mods/1915]Content Patcher[/url]. Example:\n<br />[code]{\n<br />Action\": \"EditData\",\n<br />\"Target\": \"Data/Objects\",\n<br />\"TargetField\": [ \"YourItemId\", \"ContextTags\" ],\n<br />\"Entries\": {\n<br />\"Put_Fish_Pond_item\": \"Put_Fish_Pond_item\"\n<br />}\n<br />}[/code]\n<br />[code]{\n<br />\"Action\": \"EditData\",\n<br />\"Target\": \"Data/FishPondData\",\n<br />\"Entries\": {\n<br />\"YourModItemID\": {\n<br />\"RequiredTags\": [ \"YourModItemID_item\" ],\n<br />\"SpawnTime\": 2,\n<br />\"MaxPopulation\": 10,\n<br />\"ProducedItems\": []\n<br />}\n<br />}\n<br />}[/code]\n<br />Without a matching [b]FishPondData[/b] entry, the item may be inserted but may not display or produce correctly.\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />Stardew Valley 1.6+\n<br />·\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/2400]SMAPI[/url] 4.0.0+\n<br />· Optional:\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu (GMCM)[/url] for in-game configuration\n<br />· Optional:\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/1915]Content Patcher[/url] for adding custom tags and [b]FishPondData[/b] entries\n<br />\n<br />[size=4][b]Installation[/b][/size]\n<br />[color=#d4d4d8]1. Install [url=https://www.nexusmods.com/stardewvalley/mods/2400]SMAPI[/url].[/color]\n<br />[color=#d4d4d8]2. Download and extract this mod into your Stardew Valley/Mods folder.[/color]\n<br />[color=#d4d4d8]3. Launch the game through SMAPI.[/color]\n<br />[color=#d4d4d8]4. Optional: install\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu (GMCM)[/url] to edit settings in-game.[/color]\n<br />[color=#d4d4d8]5. Optional:\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/1915]Content Patcher[/url] for adding custom tags and [b]FishPondData[/b] entries[/color]\n<br />\n<br />[b][size=4]Configuration[/size][/b]\n<br />The following options are available in config.json and through GMCM:\n<br />\n<br />[color=#ffff00][b]Enable_Algae_and_Seaweed_Pond_Definitions[/b][/color]\n<br />Enable fish pond definitions for green algae, white algae and seaweed.\n<br />\n<br />[color=#ffff00][b]Allow_Empty_Ponds_to_Become_Algae_or_Seaweed[/b][/color]\n<br />Allow empty fish ponds to automatically become algae/seaweed ponds.\n<br />\n<br />[color=#ffff00][b]Number_of_Days_for_Empty_Pond_to_become_Algae_or_Seaweed[/b][/color]\n<br />Number of days an empty pond must remain empty before it auto-fills.\n<br />\n<br />[b][size=4]Known limitations[/size][/b]\n<br />This is an [color=#0000ff][b]unofficial[/b][/color] compatibility update, not the original mod.\n<br />\n<br />Custom tagged items still require a matching [b]FishPondData[/b] entry to display and produce correctly.\n<br />\n<br />Multiplayer has not been extensively tested. Empty-pond tracking is intended to run on the host player.\n<br />\n<br />[b][color=#ff0000]Backup[/color][/b] your save before using any unofficial update.\n<br />\n<br />[b][size=4]Credits[/size][/b]\n<br />\n<br />· Original mod:\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/4702]Anything Ponds[/url] by\u00A0[url=https://www.nexusmods.com/profile/MouseyPounds?gameId=1303]MouseyPounds[/url]\n<br />· Original mod page:\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/4702]https://www.nexusmods.com/stardewvalley/mods/4702[/url]\n<br />· [b][color=#0000ff]Unofficial[/color][/b] 1.6 update: BILI23wzxw1229\n<br />· Original copyright and [b][color=#ffff00]MIT[/color][/b] license notices are retained in the LICENSE file.\n<br />\n<br />[b][size=4]License[/size][/b]\n<br />This project is based on\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/4702]Anything Ponds[/url] by\u00A0[url=https://www.nexusmods.com/profile/MouseyPounds?gameId=1303]MouseyPounds[/url] and is distributed under the MIT License. The original copyright notice and license text are included in the LICENSE file.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57055",
+	"Version": "1.0.0",
+	"Updated": "2026-12-14T14:39:27+00:00",
+	"Downloads": [
+		{
+			"Id": 195172,
+			"Type": "Main",
+			"DisplayName": "AnythingPondsRedux",
+			"FileName": "ec/70/8d/ec708d30-4cd4-491a-8827-02cc5961ab3b",
+			"Description": "",
+			"Version": "1.0.0",
+			"SizeInBytes": 12835,
+			"Uploaded": "2026-12-14T14:39:27+00:00",
+			"Mods": [
+				{
+					"Id": "BILI23wzxw1229.AnythingPonds",
+					"DisplayName": "Anything Ponds Redux",
+					"Type": "Smapi",
+					"RelativePath": "AnythingPondsRedux",
+					"Manifest": {
+						"Name": "Anything Ponds Redux",
+						"Description": "A way to add ponds for algae, seaweed, and even stranger things.",
+						"Author": "BILI23wzxw & MouseyPounds",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "AnythingPonds.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:57055"
+						],
+						"UniqueId": "BILI23wzxw1229.AnythingPonds"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342581860,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443743,
+		"UploaderId": 235520603,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}

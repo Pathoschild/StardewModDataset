@@ -1,0 +1,87 @@
+{
+	"Site": "Nexus",
+	"Id": 57084,
+	"Name": "Wenyan Valley - Classical Chinese Localization",
+	"Author": "wuxiaoxian520",
+	"Description": "\n<br />[size=6][b]Wenyan Valley[/b][/size]\n<br />[size=4]Classical Chinese (文言文) for every line in Stardew Valley 1.6[/size]\n<br />\n<br />[b]What this is ｜ 这是什么[/b]\n<br />A SMAPI mod that rewrites 8,302 vanilla strings — every menu, item, tool, crop, animal, dish, weapon, and all 3,023 lines of NPC and marriage dialogue — into Classical Chinese. The opening cutscene is included: Grandpa's last words and the letter he leaves you are rewritten as well. On your first visit to any save, the Governor mails you a decree explaining the change.\n<br />\n<br />本模组把星露谷 1.6 的全部官方文本（8302 条：菜单、物品、工具、作物、牲畜、料理、武器、全部 NPC 与婚后对话）改写为文言文，开场动画中祖父的遗言与遗嘱一并重写。每个存档第一次进入时，州长会往你的邮箱寄一封颁令，说明此事缘由。\n<br />\n<br />[line]\n<br />\n<br />[b]Requirements ｜ 前置[/b]\n<br />[list]\n<br />[*]Stardew Valley 1.6.15+ ｜ 星露谷 1.6.15 及以上[/*]\n<br />[*]SMAPI 4.0.0+ ｜ SMAPI 4.0.0 及以上[/*]\n<br />[*][b]Game language must be 简体中文[/b] — the mod only edits zh-CN assets and does nothing in any other language. ｜ [b]游戏语言须为简体中文[/b]，本模组只改写 zh-CN 资源，其他语言下完全不起作用[/*]\n<br />[*]Content Patcher is [b]not[/b] required ｜ 不需要 Content Patcher[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[b]Installation ｜ 安装[/b]\n<br />[list=1]\n<br />[*]Install SMAPI. ｜ 先装好 SMAPI。[/*]\n<br />[*]Delete any older [font=Courier New]WenyanValley[/font] folder in your Mods directory. ｜ 删掉 Mods 里原有的 WenyanValley 文件夹。[/*]\n<br />[*]Unzip and drop the [font=Courier New]WenyanValley[/font] folder into Mods. ｜ 解压后把 WenyanValley 文件夹整体放进 Mods。[/*]\n<br />[*]Fully quit and relaunch the game — returning to the title screen is not enough. ｜ 完全退出游戏再重开，回标题画面不算。[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[b]Configuration ｜ 配置[/b]\n<br />Install [url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url] to change settings in-game, or edit [font=Courier New]Mods/WenyanValley/config.json[/font]:\n<br />装了通用模组配置菜单可直接在游戏里改，也可以改 config.json：\n<br />\n<br />[code]\n<br />{\n<br />\u00A0 \"TextLanguage\": \"文言文\",\n<br />\u00A0 \"SendLetter\": true\n<br />}[/code]\n<br />[list]\n<br />[*][b]TextLanguage[/b] — [font=Courier New]文言文[/font] for Classical Chinese, [font=Courier New]简体中文[/font] for vanilla. Reload the save after changing. ｜ 文言文为文言版，简体中文即原版；改后重新读档。[/*]\n<br />[*][b]SendLetter[/b] — whether the Governor sends the decree on a new save. ｜ 是否在新档进档时收州长颁令信。[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[b]Compatibility ｜ 兼容性[/b]\n<br />[list]\n<br />[*]Rewrites apply at late asset-edit priority, so they override Content Patcher packs editing the same zh-CN assets (SVE, Immersive Farm and similar). ｜ 改写以 Late 优先级应用，能压过同样改 zh-CN 资源的 CP 内容包（SVE、Immersive Farm 等）。[/*]\n<br />[*]Other mods' own text is [b]not[/b] translated — only vanilla strings. SVE keeps its normal Chinese unless you install a separate patch. ｜ 其他模组自带的文本不译，只译官方文本；SVE 需另装补丁才有文言。[/*]\n<br />[*]UI sprites and textures are untouched. ｜ 不改任何贴图与图标。[/*]\n<br />[*]Only one save flag is written, used to send the decree once per save. ｜ 存档里只写一个标记，用于保证每档只寄一次信。[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[b]Credits ｜ 致谢[/b]\n<br />All original text, characters and world belong to ConcernedApe. This mod contains only a text substitution table and redistributes no game files. Built on SMAPI by Pathoschild.\n<br />\n<br />全部原文、角色与世界观版权属 ConcernedApe。本模组仅含改写后的文本表，不含任何游戏文件。底层依赖 Pathoschild 的 SMAPI。\n<br />\n<br />[line]\n<br />\n<br />[b]Changelog ｜ 更新日志[/b]\n<br />[b]1.0.0[/b] — first public release ｜ 首个正式版\n<br />[list]\n<br />[*]8,302 vanilla strings translated into Classical Chinese ｜ 8302 条官方文本译为文言[/*]\n<br />[*]Opening cutscene translated, including Grandpa's letter ｜ 开场动画含遗嘱一并翻译[/*]\n<br />[*]Intro delivered as a mailbox decree from the Governor ｜ 进档改为收州长颁令信[/*]\n<br />[*]Quotation marks replaced with glyphs the Chinese font can render ｜ 引号改用字体能正常显示的字形[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />Found a mistranslation, a blank quote, or a line that still reads modern? Post it in the comments with the in-game location and it will be fixed in the next update.\n<br />发现错译、空白引号，或仍有现代口吻的句子？请在评论区注明出现位置，下个版本即修。",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57084",
+	"Version": "1",
+	"Updated": "2026-12-15T01:24:14+00:00",
+	"Downloads": [
+		{
+			"Id": 195238,
+			"Type": "Optional",
+			"DisplayName": "Wenyan Valley SVE PatchClassical Chinese",
+			"FileName": "55/57/d6/5557d6c3-ac8a-4761-984f-08f586e8be3a",
+			"Description": "Optional file for Stardew Valley Expanded. Back up your i18n/zh.json first — SVE updates will overwrite it and you will need to reapply.",
+			"Version": "1",
+			"SizeInBytes": 374706,
+			"Uploaded": "2026-12-15T01:05:44+00:00",
+			"Mods": [
+				{
+					"Id": null,
+					"DisplayName": "文言谷_SVE文言补丁\\Stardew Valley Expanded Code\\i18n",
+					"Type": "Invalid",
+					"RelativePath": "文言谷_SVE文言补丁\\Stardew Valley Expanded Code\\i18n",
+					"ManifestParseError": "ManifestMissing",
+					"ManifestParseErrorText": "it contains files, but none of them are manifest.json."
+				},
+				{
+					"Id": null,
+					"DisplayName": "文言谷_SVE文言补丁\\[CP] Stardew Valley Expanded\\i18n",
+					"Type": "Invalid",
+					"RelativePath": "文言谷_SVE文言补丁\\[CP] Stardew Valley Expanded\\i18n",
+					"ManifestParseError": "ManifestMissing",
+					"ManifestParseErrorText": "it contains files, but none of them are manifest.json."
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342581926,
+				"CategoryId": 3,
+				"Primary": false
+			}
+		},
+		{
+			"Id": 195240,
+			"Type": "Main",
+			"DisplayName": "WenyanValley",
+			"FileName": "56/27/bf/5627bf65-c604-4832-af7b-56b81cb72596",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 226845,
+			"Uploaded": "2026-12-15T01:24:14+00:00",
+			"Mods": [
+				{
+					"Id": "MoYu.WenyanValley.Mod",
+					"DisplayName": "Wenyan Valley",
+					"Type": "Smapi",
+					"RelativePath": "WenyanValley",
+					"Manifest": {
+						"Name": "Wenyan Valley",
+						"Description": "Classical Chinese (文言文) localization for Stardew Valley 1.6 — 8302 strings and the opening cutscene. SMAPI only. 将界面、器物、营造、牲畜、衣装、武器与NPC对话尽译为文言，译文编入程序，不依赖 Content Patcher。",
+						"Author": "wuxiaoxian520",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "WenyanValley.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:57084"
+						],
+						"UniqueId": "MoYu.WenyanValley.Mod"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342581928,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443772,
+		"UploaderId": 308536209,
+		"CategoryId": 2,
+		"Adult": false
+	}
+}
