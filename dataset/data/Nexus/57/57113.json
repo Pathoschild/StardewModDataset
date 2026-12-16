@@ -1,0 +1,52 @@
+{
+	"Site": "Nexus",
+	"Id": 57113,
+	"Name": "Galaxy sword - GALAXY BURST SLASH",
+	"Author": "meihu12138",
+	"Description": "[b]Galaxy Burst Slash[/b]\n<br />[b]A Galaxy Sword ultimate skill for Stardew Valley 1.6[/b]\n<br />\n<br />Hold the Galaxy Sword and press [b]Space[/b]. The farmer raises the sword as a rotating spiral galaxy opens in front of them. The sword comes down, the galaxy detonates, and everything in a 10x10 area in front of the player is hit by a 9999-damage Galaxy Burst Slash.\n<br />\n<br />This is an intentionally overpowered endgame skill mod, not a balanced combat overhaul.\n<br />\n<br />[b]Features[/b]\n<br />[list]\n<br />[*][b]Galaxy Sword only[/b] — works when the Galaxy Sword, item ID (W)4, is the equipped tool.[/*]\n<br />[*][b]Space to cast[/b] — press Space once. No right-click or Ctrl+click.[/*]\n<br />[*][b]Full cast animation[/b] — raise sword, rotating galaxy, sword swing, galaxy explosion, shockwave, stardust, and embers.[/*]\n<br />[*][b]10x10 hit area[/b] — a 10-tile square in the direction the player is facing.[/*]\n<br />[*][b]9999 damage[/b] — monsters in the area take 9999 damage, with vanilla hit feedback, knockback, damage numbers, death, and loot.[/*]\n<br />[*][b]Ignores line of sight[/b] — monsters behind stones or walls inside the area still take damage.[/*]\n<br />[*][b]Breaks wild resources[/b] — stones, ore, boulders, weeds, twigs, grass, mature trees, forage, hardwood stumps, hollow logs, quarry boulders, meteorites, mine boulders, and mine barrels/crates.[/*]\n<br />[*][b]Normal loot[/b] — resource and container drops use vanilla pickaxe/axe/scythe/container logic instead of a custom loot table.[/*]\n<br />[*][b]Protects player property[/b] — crops, chests, furniture, crafting equipment, and other player-placed objects are skipped.[/*]\n<br />[*][b]Configurable[/b] — stamina cost, cooldown, damage, resource breaking, and HUD messages.[/*]\n<br />[/list]\n<br />[b]Animation and effect[/b]\n<br />The skill uses a 16-frame pixel-art galaxy animation at 12 FPS:\n<br />[list]\n<br />[*]Frames 0–6: the galaxy appears, grows, and slowly rotates.[/*]\n<br />[*]Frame 7: the core flares as the sword is brought down.[/*]\n<br />[*]Frames 8–15: the galaxy explodes into a white-hot core, expanding shock rings, and star particles.[/*]\n<br />[/list]\n<br />The galaxy is rendered to cover approximately 640 pixels, matching the 10x10 gameplay area. The animation sheet is embedded in the DLL as a fallback, but it is also included as an editable PNG asset.\n<br />\n<br />[b]Requirements[/b]\n<br />[list]\n<br />[*]Stardew Valley 1.6.x[/*]\n<br />[*]SMAPI 4.0 or later[/*]\n<br />[*]No Content Patcher or other framework required[/*]\n<br />[*]No other mods required[/*]\n<br />[/list]\n<br />Built and tested against Stardew Valley 1.6.15 and SMAPI 4.5.2.\n<br />\n<br />[b]Installation[/b]\n<br />[list=1]\n<br />[*]Install SMAPI 4.0+.[/*]\n<br />[*]Download and unzip this mod.[/*]\n<br />[*]Place the entire GalaxyBurstSlash folder in Stardew Valley/Mods.[/*]\n<br />[*]Launch the game through SMAPI.[/*]\n<br />[/list]\n<br />[code]\n<br />Mods/\n<br />\u00A0 GalaxyBurstSlash/\n<br />\u00A0 \u00A0 GalaxyBurstSlash.dll\n<br />\u00A0 \u00A0 manifest.json\n<br />\u00A0 \u00A0 config.json\n<br />\u00A0 \u00A0 README.md\n<br />\u00A0 \u00A0 assets/\n<br />\u00A0 \u00A0 \u00A0 galaxy_explosion_sheet.png\n<br />\u00A0 \u00A0 \u00A0 star.png\n<br />\u00A0 \u00A0 \u00A0 glow.png\n<br />\u00A0 \u00A0 \u00A0 explosion.png\n<br />\u00A0 \u00A0 \u00A0 galaxy_slash.png[/code]\n<br />[b]How to cast[/b]\n<br />[list=1]\n<br />[*]Equip the Galaxy Sword.[/*]\n<br />[*]Face the monsters or resources you want to hit.[/*]\n<br />[*]Press Space.[/*]\n<br />[*]Wait for the raise, galaxy rotation, sword swing, and explosion.[/*]\n<br />[/list]\n<br />The skill costs 75 stamina, has a 3-second cooldown, and deals 9999 damage by default. It is meant to be a flashy ultimate, not a low-cost normal attack.\n<br />\n<br />[b]Configuration[/b]\n<br />Open config.json in the mod folder:\n<br />\n<br />[code]\n<br />{\n<br />\u00A0 \"StaminaCost\": 75,\n<br />\u00A0 \"CooldownTicks\": 180,\n<br />\u00A0 \"Damage\": 9999,\n<br />\u00A0 \"BreakResources\": true,\n<br />\u00A0 \"ShowHudMessages\": true\n<br />}[/code]\n<br />[list]\n<br />[*][b]StaminaCost[/b] — stamina consumed per cast, clamped to 1–1000.[/*]\n<br />[*][b]CooldownTicks[/b] — 60 ticks is about one second; 180 is about three seconds.[/*]\n<br />[*][b]Damage[/b] — skill damage, default 9999.[/*]\n<br />[*][b]BreakResources[/b] — set to false to damage only monsters.[/*]\n<br />[*][b]ShowHudMessages[/b] — show low-stamina and cooldown messages.[/*]\n<br />[/list]\n<br />Restart the game, or run reload in the SMAPI console and re-enter the save, after changing the config.\n<br />\n<br />[b]What gets broken[/b]\n<br />The skill breaks only wild resources:\n<br />[list]\n<br />[*]Stones, ore, and boulders[/*]\n<br />[*]Weeds and twigs[/*]\n<br />[*]Grass[/*]\n<br />[*]Mature trees[/*]\n<br />[*]Ground forage[/*]\n<br />[*]Hardwood stumps and hollow logs[/*]\n<br />[*]Quarry boulders and meteorites[/*]\n<br />[*]Mine boulders[/*]\n<br />[*]Mine barrels and crates (BreakableContainer)[/*]\n<br />[/list]\n<br />Drops use the game's normal resource logic. Mine barrels and crates call the vanilla releaseContents method, so their random contents drop normally.\n<br />\n<br />[b]What stays safe[/b]\n<br />The skill does not damage:\n<br />[list]\n<br />[*]Crops and HoeDirt crops[/*]\n<br />[*]Chests[/*]\n<br />[*]Furniture[/*]\n<br />[*]Crafting equipment, signs, and other big craftables[/*]\n<br />[*]Player-placed objects[/*]\n<br />[*]Fruit trees[/*]\n<br />[*]Tea bushes and berry bushes[/*]\n<br />[*]Giant crops[/*]\n<br />[*]Green rain bushes[/*]\n<br />[/list]\n<br />[b]Known limitations[/b]\n<br />[list]\n<br />[*]Only the Galaxy Sword is supported. Other weapons do not trigger the skill.[/*]\n<br />[*]The 10x10 area is a square in front of the player, not a full-screen attack.[/*]\n<br />[*]The game has no reliable way to distinguish wild mature trees/grass from player-planted mature trees/grass, so mature planted trees and grass in the area can also be cut down. Set BreakResources to false if you want to protect everything.[/*]\n<br />[*]Multiplayer is not a primary tested scenario. Test in a single-player save first.[/*]\n<br />[*]If another mod changes the Galaxy Sword's item ID or replaces crafting/fishing behavior, compatibility may vary.[/*]\n<br />[*]The skill is intentionally overpowered. 9999 damage is not balanced against normal monsters.[/*]\n<br />[/list]\n<br />[b]Troubleshooting[/b]\n<br />Check the SMAPI console or:\n<br />[code]\n<br />%APPDATA%/StardewValley/ErrorLogs/SMAPI-latest.txt[/code]\n<br />If the skill does not trigger:\n<br />[list]\n<br />[*]Confirm the Galaxy Sword is the equipped tool, not another sword.[/*]\n<br />[*]Confirm no menu, chest, shop, or event is open.[/*]\n<br />[*]Confirm enough stamina is available and the skill is not on cooldown.[/*]\n<br />[*]Confirm config.json is valid JSON.[/*]\n<br />[/list]\n<br />If the galaxy animation does not appear, look for these lines in the SMAPI log:\n<br />[code]\n<br />星系动画帧：0（state=Windup, phase=...）\n<br />加载技能特效素材失败[/code]\n<br />[b]Changelog[/b]\n<br />[b]1.7.0[/b]\n<br />[list]\n<br />[*]Galaxy effect enlarged to cover the full 10x10 area (about 634 pixels).[/*]\n<br />[*]Full 16-frame / 12 FPS animation timing (about 1.33 seconds total).[/*]\n<br />[*]Longer galaxy rotation phase, brighter rendering, extra starfield.[/*]\n<br />[*]Mine barrels and crates (BreakableContainer) can be destroyed with normal drops.[/*]\n<br />[*]Monster damage ignores line-of-sight blockers inside the area.[/*]\n<br />[*]Player chests, crops, furniture, and placed objects remain protected.[/*]\n<br />[/list]\n<br />[b]Credits[/b]\n<br />[list]\n<br />[*]Skill, effect composition, and C# implementation: DeepSeek.[/*]\n<br />[*]Pixel-art galaxy animation: included custom Piskel-compatible animation.[/*]\n<br />[*]Vanilla sounds and game assets: Stardew Valley / ConcernedApe.[/*]\n<br />[/list]\n<br />[b]Feedback[/b]\n<br />If you find a bug, please include:\n<br />[list]\n<br />[*]Your Stardew Valley and SMAPI versions[/*]\n<br />[*]The SMAPI log[/*]\n<br />[*]What weapon you were holding and which direction you faced[/*]\n<br />[*]A screenshot or short video of the issue[/*]\n<br />[/list]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57113",
+	"Version": "1",
+	"Updated": "2026-12-15T13:32:44+00:00",
+	"Downloads": [
+		{
+			"Id": 195318,
+			"Type": "Main",
+			"DisplayName": "GalaxyBurstSlash 1.7.0",
+			"FileName": "92/bf/0b/92bf0be1-4b54-4bec-9f4d-61dfed86b8b4",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 151496,
+			"Uploaded": "2026-12-15T13:32:44+00:00",
+			"Mods": [
+				{
+					"Id": "DeepSeek.GalaxyBurstSlash",
+					"DisplayName": "Galaxy Burst Slash",
+					"Type": "Smapi",
+					"RelativePath": "GalaxyBurstSlash",
+					"Manifest": {
+						"Name": "Galaxy Burst Slash",
+						"Description": "为银河剑添加专属技能“银河爆裂斩”：空格释放，举剑蓄力、星系覆盖10x10范围并完整播放16帧动画、挥剑后爆炸，造成9999伤害；可打碎野生资源和矿洞木桶/木箱，且不会伤害玩家收纳箱和放置物。",
+						"Author": "DeepSeek",
+						"Version": "1.7.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "GalaxyBurstSlash.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "DeepSeek.GalaxyBurstSlash"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342582006,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443801,
+		"UploaderId": 302025249,
+		"CategoryId": 25,
+		"Adult": false
+	}
+}
