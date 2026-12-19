@@ -1,33 +1,33 @@
 {
 	"Site": "Nexus",
 	"Id": 57210,
-	"Name": "Unmarried Spouse Rooms",
+	"Name": "Non-romanceable Spouse Rooms",
 	"Author": "huanyueye0203",
-	"Description": "[b]描述[/b]\n<br />Unmarried Spouse Rooms 为星露谷中 17 位不可婚村民各添加了一间专属的 6x9 配偶房间，另附 1 间通用回退配偶房（GenericSpouseRoom），任何尚未拥有配偶房的角色都可以使用它。每间房都按角色风格布置，墙壁和家具带有碰撞；部分房间还设有可互动的商店或服务柜台。[img]https://staticdelivery.nexusmods.com/mods/1303/images/57210/57210-1797500664-450945645.png[/img]\n<br />17 间 NPC 专属房：皮埃尔 Pierre、威利 Willy、克林特 Clint、莫里斯 Morris、玛妮 Marnie、刘易斯 Lewis、乔治 George、德米特里厄斯 Demetrius、艾弗琳 Evelyn、莱纳斯 Linus、马龙 Marlon、桑迪 Sandy、乔迪 Jodi、格斯 Gus、潘姆 Pam、肯特 Kent、冈瑟 Gunther。\n<br />通用房：GenericSpouseRoom。\n<br />下载包含四个模组文件夹：\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b][CP] Unmarried Spouse Rooms[/b] —— Content Patcher 内容包：全部 18 张配偶房地图、房间互动触发器与商店价格修改。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]Unmarried Spouse Rooms Marlon Recovery[/b] —— SMAPI 辅助模组：启用马龙前台的免费找回失物柜台。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]Generic Spouse Room Assign[/b] —— SMAPI 辅助模组：角色没有配偶房时在运行时回退到通用房。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]Clint Geode Cracking[/b] —— SMAPI 辅助模组：启用克林特房间里的免费砸晶石铁砧。\n<br />后三个文件夹是专为本包编写的 SMAPI C# 辅助模组。Content Patcher 内容包本身即可加载房间，但特殊互动需要对应辅助模组才能生效。\n<br />\n<br />[b]安装说明\n<br />\n<br />[/b]·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 安装 [b]SMAPI 4.5.1+[/b] 与 [b]Content Patcher 2.x[/b]。要和这些 NPC 结婚（以及多配偶玩法），还需安装 PolyamorySweet 或其他让不可婚 NPC 可婚的模组。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 下载并解压 [i]Unmarried_Spouse_Rooms_v1.0.0.zip[/i]。解压后的文件夹里包含上述四个模组文件夹和 README。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 把四个文件夹全部复制到 Stardew Valley/Mods，或复制到 Stardew Valley/Mods/PolyamorySweet。文件夹保持原样，不要再套一层文件夹。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 通过 SMAPI 启动游戏。\n<br />不要只复制 [CP] Unmarried Spouse Rooms。Unmarried Spouse Rooms Marlon Recovery 与 Clint Geode Cracking 是马龙前台互动和克林特铁砧互动所必需的；不装它们游戏仍能运行，但这两个互动点击后不会有反应。Generic Spouse Room Assign 是自动通用房回退所必需的。\n<br />\n<br />[b]主要功能\n<br />[/b]\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]18 间配偶房[/b]：17 间 NPC 房 + 1 间通用回退房，每间 6x9 格。墙壁、墙裙与家具均设有碰撞（Passable=F），可行走地板保持畅通。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]半价商店（仅农舍内）[/b]：在农舍内使用指定柜台打开商店时，对应商店半价。所有半价修改通过 Data/Shops 的 EditData 添加（Multiply 0.5 价格修正 + 条件 PLAYER_LOCATION_NAME Current FarmHouse）；回到城镇原商店购买仍是原价。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]互动触发器[/b]（坐标以每张 6x9 房间左上角为 (0,0)，格式为（列,行））：\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]皮埃尔 Pierre[/b] —— 收银台/柜台（(3,8)），OpenShop SeedShop：种子店半价（仅农舍内）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]威利 Willy[/b] —— 水族箱（(1,6)、(2,6)），OpenShop FishShop：鱼店半价（仅农舍内）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]玛妮 Marnie[/b] —— 收银机（(3,7)），OpenShop AnimalShop：动物店半价（仅农舍内）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]桑迪 Sandy[/b] —— 紫色前台（(0,7)-(1,8)），OpenShop Sandy：桑迪商店半价（仅农舍内）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]格斯 Gus[/b] —— 收银机（(2,7)、(2,8)），OpenShop Saloon：星之果实酒吧半价（仅农舍内）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]莫里斯 Morris[/b] —— 办公桌（(0,5)-(0,8)），OpenShop Joja：Joja 商店原价（不参与半价）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]马龙 Marlon[/b] —— 前台（(3,7)-(5,8)），MarlonLostItems：免费找回失物（需 Marlon Recovery 辅助模组）。只有在你上一次死亡确实丢失了物品时才会触发；没有丢失物品时不会发生任何事。该商店使用原版丢失物品列表与找回逻辑，找回后物品会从丢失列表中移除。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]克林特 Clint[/b] —— 铁砧（(3,7)-(4,7)），WhaleClintGeode：免费砸晶石（需 Clint Geode Cracking 辅助模组），调用原版 GeodeMenu 并把本次费用设为 0；原版铁匠铺仍正常收 25 金币。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]通用配偶房回退[/b]：Generic Spouse Room Assign 用 Harmony Transpiler 在 FarmHouse.showSpouseRoom() 与 FarmHouse.loadSpouseRoom() 处打补丁：若角色的 SpouseRoom 为 null，或 MapAsset 为空，就自动使用 GenericSpouseRoom（源矩形 (0,0,6,9)）。本包或其他模组已分配的房间不受影响，不覆盖已有房间；回退辅助模组不修改共享的 Data/Characters 数据；任意数量没有配偶房的角色都可共用通用房，重复加载互不影响。\n<br />其余 10 间房没有互动节点：刘易斯 Lewis、乔治 George、德米特里厄斯 Demetrius、艾弗琳 Evelyn、莱纳斯 Linus、乔迪 Jodi、潘姆 Pam、肯特 Kent、冈瑟 Gunther 与通用房 GenericSpouseRoom。\n<br />备注：assets/data/Shops.json 仍保留一条 Blacksmith 半价条目以保持兼容，但优化后，目前没有房间节点会打开 Blacksmith 商店；克林特的铁砧使用免费砸晶石动作。原版冒险家公会的找回失物商店不受修改。卸载时从 Mods（或 Mods/PolyamorySweet）删除这四个模组文件夹即可。\n<br />\n<br />[b]前置要求[/b]\n<br />\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]Stardew Valley 1.6+[/b]\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]SMAPI 4.5.1+[/b] —— [url=https://smapi.io/]smapi.io[/url]\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]Content Patcher 2.x[/b] —— 房间地图、触发器与商店修改必需。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]PolyamorySweet[/b] 或其他让不可婚 NPC 可婚的模组 —— 真正和这些 NPC 结婚以及多配偶玩法需要。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]可选：Stardew Valley Expanded[/b] —— 只有冈瑟 Gunther 的房间需要。该房间挂接在 SVE 的内部角色键 GuntherSilvian 上；未安装 SVE 时这一间房不会挂上，其余 16 间 NPC 房和通用房不受影响。\n<br />三个 SMAPI 辅助模组均已包含在下载中，无需另外下载。\n<br />\n<br />[b]致谢\n<br />[/b]\n<br />感谢 ConcernedApe 制作的 Stardew Valley；感谢 Pathoschild 制作的 [url=https://smapi.io/]SMAPI[/url] 与 [url=https://www.nexusmods.com/stardewvalley/mods/1915]Content Patcher[/url]；感谢 PolyamorySweet 团队；感谢 FlashShifter 制作的 [url=https://www.nexusmods.com/stardewvalley/mods/3753]Stardew Valley Expanded[/url]。正是他们的工具与模组让这个包得以实现。\n<br />房间地图使用 Stardew Valley 自带的室内图块集和家具素材制作。模组作者：幻玥烨。",
+	"Description": "[b]描述[/b]\n<br />Non-romanceable Spouse Rooms 为星露谷中 17 位不可婚村民各添加了一间专属的 6x9 配偶房间，另附 1 间通用回退配偶房（GenericSpouseRoom），任何尚未拥有配偶房的角色都可以使用它。每间房都按角色风格布置，墙壁和家具带有碰撞；部分房间还设有可互动的商店或服务柜台。[img]https://staticdelivery.nexusmods.com/mods/1303/images/57210/57210-1797500664-450945645.png[/img]\n<br />17 间 NPC 专属房：皮埃尔 Pierre、威利 Willy、克林特 Clint、莫里斯 Morris、玛妮 Marnie、刘易斯 Lewis、乔治 George、德米特里厄斯 Demetrius、艾弗琳 Evelyn、莱纳斯 Linus、马龙 Marlon、桑迪 Sandy、乔迪 Jodi、格斯 Gus、潘姆 Pam、肯特 Kent、冈瑟 Gunther。\n<br />通用房：GenericSpouseRoom。\n<br />下载包含四个模组文件夹：\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b][CP] Unmarried Spouse Rooms[/b] —— Content Patcher 内容包：全部 18 张配偶房地图、房间互动触发器与商店价格修改。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]Unmarried Spouse Rooms Marlon Recovery[/b] —— SMAPI 辅助模组：启用马龙前台的免费找回失物柜台。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]Generic Spouse Room Assign[/b] —— SMAPI 辅助模组：角色没有配偶房时在运行时回退到通用房。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]Clint Geode Cracking[/b] —— SMAPI 辅助模组：启用克林特房间里的免费砸晶石铁砧。\n<br />后三个文件夹是专为本包编写的 SMAPI C# 辅助模组。Content Patcher 内容包本身即可加载房间，但特殊互动需要对应辅助模组才能生效。\n<br />\n<br />[b]安装说明\n<br />\n<br />[/b]·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 安装 [b]SMAPI 4.5.1+[/b] 与 [b]Content Patcher 2.x[/b]。要和这些 NPC 结婚（以及多配偶玩法），还需安装 PolyamorySweet 或其他让不可婚 NPC 可婚的模组。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 下载并解压 [i]Unmarried_Spouse_Rooms_v1.0.0.zip[/i]。解压后的文件夹里包含上述四个模组文件夹和 README。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 把四个文件夹全部复制到 Stardew Valley/Mods，或复制到 Stardew Valley/Mods/PolyamorySweet。文件夹保持原样，不要再套一层文件夹。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 通过 SMAPI 启动游戏。\n<br />不要只复制 [CP] Unmarried Spouse Rooms。Unmarried Spouse Rooms Marlon Recovery 与 Clint Geode Cracking 是马龙前台互动和克林特铁砧互动所必需的；不装它们游戏仍能运行，但这两个互动点击后不会有反应。Generic Spouse Room Assign 是自动通用房回退所必需的。\n<br />\n<br />[b]主要功能\n<br />[/b]\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]18 间配偶房[/b]：17 间 NPC 房 + 1 间通用回退房，每间 6x9 格。墙壁、墙裙与家具均设有碰撞（Passable=F），可行走地板保持畅通。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]半价商店（仅农舍内）[/b]：在农舍内使用指定柜台打开商店时，对应商店半价。所有半价修改通过 Data/Shops 的 EditData 添加（Multiply 0.5 价格修正 + 条件 PLAYER_LOCATION_NAME Current FarmHouse）；回到城镇原商店购买仍是原价。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]互动触发器[/b]（坐标以每张 6x9 房间左上角为 (0,0)，格式为（列,行））：\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]皮埃尔 Pierre[/b] —— 收银台/柜台（(3,8)），OpenShop SeedShop：种子店半价（仅农舍内）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]威利 Willy[/b] —— 水族箱（(1,6)、(2,6)），OpenShop FishShop：鱼店半价（仅农舍内）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]玛妮 Marnie[/b] —— 收银机（(3,7)），OpenShop AnimalShop：动物店半价（仅农舍内）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]桑迪 Sandy[/b] —— 紫色前台（(0,7)-(1,8)），OpenShop Sandy：桑迪商店半价（仅农舍内）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]格斯 Gus[/b] —— 收银机（(2,7)、(2,8)），OpenShop Saloon：星之果实酒吧半价（仅农舍内）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]莫里斯 Morris[/b] —— 办公桌（(0,5)-(0,8)），OpenShop Joja：Joja 商店原价（不参与半价）。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]马龙 Marlon[/b] —— 前台（(3,7)-(5,8)），MarlonLostItems：免费找回失物（需 Marlon Recovery 辅助模组）。只有在你上一次死亡确实丢失了物品时才会触发；没有丢失物品时不会发生任何事。该商店使用原版丢失物品列表与找回逻辑，找回后物品会从丢失列表中移除。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]克林特 Clint[/b] —— 铁砧（(3,7)-(4,7)），WhaleClintGeode：免费砸晶石（需 Clint Geode Cracking 辅助模组），调用原版 GeodeMenu 并把本次费用设为 0；原版铁匠铺仍正常收 25 金币。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]通用配偶房回退[/b]：Generic Spouse Room Assign 用 Harmony Transpiler 在 FarmHouse.showSpouseRoom() 与 FarmHouse.loadSpouseRoom() 处打补丁：若角色的 SpouseRoom 为 null，或 MapAsset 为空，就自动使用 GenericSpouseRoom（源矩形 (0,0,6,9)）。本包或其他模组已分配的房间不受影响，不覆盖已有房间；回退辅助模组不修改共享的 Data/Characters 数据；任意数量没有配偶房的角色都可共用通用房，重复加载互不影响。\n<br />其余 10 间房没有互动节点：刘易斯 Lewis、乔治 George、德米特里厄斯 Demetrius、艾弗琳 Evelyn、莱纳斯 Linus、乔迪 Jodi、潘姆 Pam、肯特 Kent、冈瑟 Gunther 与通用房 GenericSpouseRoom。\n<br />备注：assets/data/Shops.json 仍保留一条 Blacksmith 半价条目以保持兼容，但优化后，目前没有房间节点会打开 Blacksmith 商店；克林特的铁砧使用免费砸晶石动作。原版冒险家公会的找回失物商店不受修改。卸载时从 Mods（或 Mods/PolyamorySweet）删除这四个模组文件夹即可。\n<br />\n<br />[b]前置要求[/b]\n<br />\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]Stardew Valley 1.6+[/b]\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]SMAPI 4.5.1+[/b] —— [url=https://smapi.io/]smapi.io[/url]\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]Content Patcher 2.x[/b] —— 房间地图、触发器与商店修改必需。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]PolyamorySweet[/b] 或其他让不可婚 NPC 可婚的模组 —— 真正和这些 NPC 结婚以及多配偶玩法需要。\n<br />·\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 [b]可选：Stardew Valley Expanded[/b] —— 只有冈瑟 Gunther 的房间需要。该房间挂接在 SVE 的内部角色键 GuntherSilvian 上；未安装 SVE 时这一间房不会挂上，其余 16 间 NPC 房和通用房不受影响。\n<br />三个 SMAPI 辅助模组均已包含在下载中，无需另外下载。\n<br />\n<br />[b]致谢\n<br />[/b]\n<br />感谢 ConcernedApe 制作的 Stardew Valley；感谢 Pathoschild 制作的 [url=https://smapi.io/]SMAPI[/url] 与 [url=https://www.nexusmods.com/stardewvalley/mods/1915]Content Patcher[/url]；感谢 PolyamorySweet 团队；感谢 FlashShifter 制作的 [url=https://www.nexusmods.com/stardewvalley/mods/3753]Stardew Valley Expanded[/url]。正是他们的工具与模组让这个包得以实现。\n<br />房间地图使用 Stardew Valley 自带的室内图块集和家具素材制作。模组作者：幻玥烨。",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57210",
-	"Version": "1.0",
-	"Updated": "2026-12-17T13:02:33+00:00",
+	"Version": "1.2",
+	"Updated": "2026-12-18T07:15:26+00:00",
 	"Downloads": [
 		{
-			"Id": 195554,
+			"Id": 195652,
 			"Type": "Main",
-			"DisplayName": "Unmarried Spouse Rooms V1.1.0",
-			"FileName": "53/12/52/53125203-e00b-4b50-bbb9-2625ef805b1d",
+			"DisplayName": "Non-Romanceable_Spouse_Rooms_v1.2.0",
+			"FileName": "00/a1/be/00a1bede-c3b5-4f60-bd04-4446372752a0",
 			"Description": "",
-			"Version": "1.1",
-			"SizeInBytes": 1694289,
-			"Uploaded": "2026-12-17T13:02:33+00:00",
+			"Version": "1.2",
+			"SizeInBytes": 1695302,
+			"Uploaded": "2026-12-18T07:15:26+00:00",
 			"Mods": [
 				{
 					"Id": "Whale.ClintGeodeCracking",
 					"DisplayName": "Clint Geode Cracking",
 					"Type": "Smapi",
-					"RelativePath": "Unmarried_Spouse_Rooms_v1.1.0\\Clint Geode Cracking",
+					"RelativePath": "Non-Romanceable_Spouse_Rooms_v1.2.0\\Clint Geode Cracking",
 					"Manifest": {
 						"Name": "Clint Geode Cracking",
 						"Description": "Adds a free geode-cracking option for the married Clint spouse room.",
 						"Author": "幻玥烨",
-						"Version": "1.1.0",
+						"Version": "1.2.0",
 						"MinimumApiVersion": "4.5.1",
 						"EntryDll": "ClintGeodeCracking.dll",
 						"Dependencies": [],
@@ -39,12 +39,12 @@
 					"Id": "Whale.GenericSpouseRoomAssign",
 					"DisplayName": "Generic Spouse Room Assign",
 					"Type": "Smapi",
-					"RelativePath": "Unmarried_Spouse_Rooms_v1.1.0\\Generic Spouse Room Assign",
+					"RelativePath": "Non-Romanceable_Spouse_Rooms_v1.2.0\\Generic Spouse Room Assign",
 					"Manifest": {
 						"Name": "Generic Spouse Room Assign",
 						"Description": "Falls back to GenericSpouseRoom at runtime when a character's SpouseRoom is missing or empty.",
 						"Author": "幻玥烨",
-						"Version": "1.1.0",
+						"Version": "1.2.0",
 						"MinimumApiVersion": "4.5.1",
 						"EntryDll": "GenericSpouseRoomAssign.dll",
 						"Dependencies": [],
@@ -54,14 +54,14 @@
 				},
 				{
 					"Id": "Whale.MarlonLostItems",
-					"DisplayName": "Unmarried Spouse Rooms Marlon Recovery",
+					"DisplayName": "Non-Romanceable Spouse Rooms Marlon Recovery",
 					"Type": "Smapi",
-					"RelativePath": "Unmarried_Spouse_Rooms_v1.1.0\\Unmarried Spouse Rooms Marlon Recovery",
+					"RelativePath": "Non-Romanceable_Spouse_Rooms_v1.2.0\\Non-Romanceable Spouse Rooms Marlon Recovery",
 					"Manifest": {
-						"Name": "Unmarried Spouse Rooms Marlon Recovery",
+						"Name": "Non-Romanceable Spouse Rooms Marlon Recovery",
 						"Description": "Opens Marlon's free lost-item recovery shop from the counter in his spouse room.",
 						"Author": "幻玥烨",
-						"Version": "1.1.0",
+						"Version": "1.2.0",
 						"MinimumApiVersion": "4.5.1",
 						"EntryDll": "UnmarriedSpouseRoomsMarlonRecovery.dll",
 						"Dependencies": [],
@@ -71,14 +71,14 @@
 				},
 				{
 					"Id": "Whale.UnmarriedSpouseRooms",
-					"DisplayName": "Unmarried Spouse Rooms",
+					"DisplayName": "Non-Romanceable Spouse Rooms",
 					"Type": "ContentPack",
-					"RelativePath": "Unmarried_Spouse_Rooms_v1.1.0\\[CP] Unmarried Spouse Rooms",
+					"RelativePath": "Non-Romanceable_Spouse_Rooms_v1.2.0\\[CP] Non-Romanceable Spouse Rooms",
 					"Manifest": {
-						"Name": "Unmarried Spouse Rooms",
+						"Name": "Non-Romanceable Spouse Rooms",
 						"Description": "Adds spouse rooms for 17 non-marriageable NPCs (Pierre, Willy, Clint, Morris, Marnie, Lewis, George, Demetrius, Evelyn, Linus, Marlon, Sandy, Jodi, Gus, Pam, Kent, Gunther) plus a generic fallback spouse room, with shop, geode-cracking, and lost-item recovery interactions.",
 						"Author": "幻玥烨",
-						"Version": "1.1.0",
+						"Version": "1.2.0",
 						"ContentPackFor": {
 							"UniqueId": "Pathoschild.ContentPatcher"
 						},
@@ -89,7 +89,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342582242,
+				"Uid": 5596342582340,
 				"CategoryId": 1,
 				"Primary": true
 			}

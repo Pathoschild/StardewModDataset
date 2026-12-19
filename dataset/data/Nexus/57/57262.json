@@ -1,0 +1,76 @@
+{
+	"Site": "Nexus",
+	"Id": 57262,
+	"Name": "Tammy (Rival NPC) _Beta",
+	"Author": "YoureName123",
+	"Description": "[size=4][b]Description[/b][/size]\n<br />A story mod about a fake \"caretaker\" who claims your grandfather's farm.\n<br />\n<br />The moment you arrive at your late grandfather's farm, a \"temporary caretaker\" named Tammy shows up and demands payment for looking after the land. Every Monday she demands a \"settlement\". If you can't pay, she fences off another piece of your farm (up to 15 zones). At the same time she turns the townspeople, and even your romance candidates, against you.\n<br />\n<br />Defend your land, your reputation and your relationships. Collect four pieces of evidence, win the townspeople's trust, and expose her at a town meeting.\n<br />\n<br />THIS IS A BETA\n<br />I have only tested it myself. Please report bugs in the Bugs tab or the Posts tab, and include your SMAPI log (https://smapi.io/log) so I can find the problem.\n<br />\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />1. Install SMAPI and Content Patcher.\n<br />2. Unzip the download and put BOTH folders, TammyCore and [CP] Tammy, into your Mods folder.\n<br />3. Start the game through SMAPI. Start a new save.\n<br />\n<br />Notes:\n<br />- Spoilers: the story is told through events, dialogue and quests.\n<br />- Please back up your saves. Removing the mod in the middle of a playthrough may leave leftover items and quests.\n<br />- Console commands starting with tammy_ are for testing only.\n<br />\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />\n<br />[color=#D4D4D8]- Weekly Monday settlements and land confiscation, with fences that appear on your farm\n<br />- Reputation system: yours and Tammy's\n<br />- Romance rival system: Tammy tries to pull your romance candidates away\n<br />- Four pieces of evidence: a ledger, an illegal crop with its delivery statement, a Joja land contract, and your grandfather's will\n<br />- A town meeting event where villagers react to what you did\n<br />- New NPCs, quests, letters and a small house to investigate[/color]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />\n<br />[color=#D4D4D8]- Stardew Valley 1.6.x and SMAPI 4.x\n<br />- Content Patcher (https://www.nexusmods.com/stardewvalley/mods/1915)\n<br />\n<br />Compatibility:\n<br />- Supported farms: Standard, Riverland, Forest, Hill-top, Wilderness, Four Corners, Beach, Meadowlands\n<br />- Languages: English and Korean (other languages show English)\n<br />- Single player only\n<br />- Not tested on Android or consoles\n<br />- NOT supported: multiplayer, big map/town mods such as Stardew Valley Expanded, Ridgeside Village and East Scarp, the Joja route, and farm maps added by other mods. In an unsupported setup the mod shows a message and returns to the title screen.[/color]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />\n<br />[color=#D4D4D8]Stardew Valley by ConcernedApe. SMAPI and Content Patcher by Pathoschild.\n<br />\n<br />AI disclosure: I planned and designed this mod, wrote all of the Korean dialogue, and tested everything in-game myself. AI wrote most of the C# code and the English translation of the dialogue. Some of the artwork was made with AI image tools.\n<br />\n<br />Permissions: All rights reserved. Please do not re-upload this mod or any part of it. Translations are welcome as separate add-ons that require this mod, with credit and a link back. See LICENSE.txt.[/color]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57262",
+	"Version": "0.9.0",
+	"Updated": "2026-12-18T09:56:20+00:00",
+	"Downloads": [
+		{
+			"Id": 195680,
+			"Type": "Main",
+			"DisplayName": "Tammy 0.9.0 Beta",
+			"FileName": "ac/e5/0d/ace50d24-7dff-4860-8307-6608cb69e705",
+			"Description": "Main file. English and Korean included. Contains both TammyCore and [CP] Tammy. Requires Content Patcher.",
+			"Version": "0.9.0",
+			"SizeInBytes": 227530,
+			"Uploaded": "2026-12-18T09:56:20+00:00",
+			"Mods": [
+				{
+					"Id": "YourName.TammyCore",
+					"DisplayName": "TammyCore",
+					"Type": "Smapi",
+					"RelativePath": "TammyCore",
+					"Manifest": {
+						"Name": "TammyCore",
+						"Description": "Core logic for the Tammy rival NPC mod: settlement, land confiscation, reputation and evidence (requires the [CP] Tammy content pack).",
+						"Author": "YoureName123",
+						"Version": "0.9.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "TammyCore.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "YourName.TammyMod",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [],
+						"UniqueId": "YourName.TammyCore"
+					}
+				},
+				{
+					"Id": "YourName.TammyMod",
+					"DisplayName": "Tammy (Rival NPC)",
+					"Type": "ContentPack",
+					"RelativePath": "[CP] Tammy",
+					"Manifest": {
+						"Name": "Tammy (Rival NPC)",
+						"Description": "Rival NPC Tammy: spring 1/8 events, Lewis's guidance, quests and letters (content pack for TammyCore).",
+						"Author": "YoureName123",
+						"Version": "0.9.0",
+						"MinimumApiVersion": "4.0.0",
+						"ContentPackFor": {
+							"UniqueId": "Pathoschild.ContentPatcher"
+						},
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "YourName.TammyMod"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342582368,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443950,
+		"UploaderId": 151623018,
+		"CategoryId": 24,
+		"Adult": false
+	}
+}
