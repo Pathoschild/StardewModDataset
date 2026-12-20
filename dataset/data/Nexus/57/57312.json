@@ -1,0 +1,54 @@
+{
+	"Site": "Nexus",
+	"Id": 57312,
+	"Name": "DynamicCsRunner",
+	"Author": "anOrdinaryBoy",
+	"Description": "[center][size=6][b]DynamicCsRunner[/b][/size]\n<br />[i]Run inline C# code or execute reusable .cs scripts live in-game via the SMAPI console.[/i][/center]\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]Overview[/b][/size]\n<br />[b]DynamicCsRunner[/b] adds a [font=Courier New]cs[/font] SMAPI console command powered by Roslyn C# scripting, letting you evaluate C# expressions, test ideas, inspect game state, and run external [font=Courier New].cs[/font] scripts on the fly without recompiling a full mod or restarting Stardew Valley.\n<br />\n<br />[list]\n<br />[*][b]Inline C# Execution:[/b] Run quick expressions or statements directly from the SMAPI console.[/*]\n<br />[*][b]External .cs Scripts &amp; Arguments:[/b] Run scripts from the mod's [font=Courier New]scripts[/font] folder, mod root, or a rooted path—and pass arguments ([font=Courier New]Args[/font]) into them.[/*]\n<br />[*][b]Automatic Script Caching:[/b] Compiled script delegates are cached by file path and UTC last-write timestamp so edits take effect automatically when a script changes.[/*]\n<br />[*][b]Pre-Loaded Stardew &amp; SMAPI Context:[/b] Includes common Stardew Valley, MonoGame/XNA, SMAPI, and .NET references and namespaces, plus a [font=Courier New]ScriptGlobals[/font] object ([font=Courier New]Mod[/font], [font=Courier New]Monitor[/font], [font=Courier New]Helper[/font], [font=Courier New]Args[/font], [font=Courier New]Player[/font], and [font=Courier New]Location[/font]).[/*]\n<br />[*][b]Cache Management &amp; Built-in Help:[/b] Includes [font=Courier New]--clear-cache[/font] and [font=Courier New]--help[/font] (which also lists available [font=Courier New].cs[/font] files in your [font=Courier New]scripts[/font] folder).[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]Update 1.1.0[/b][/size]\n<br />[list]\n<br />[*][b]Live Harmony Patching Support:[/b] Resolves [font=Courier New]0Harmony[/font] at runtime via [font=Courier New]ResolveHarmonyAssembly()[/font] when available in [font=Courier New]AppDomain[/font] or SMAPI/base directories, adding it to Roslyn [font=Courier New]ScriptOptions[/font] references and importing [font=Courier New]HarmonyLib[/font].[/*]\n<br />[*][b]Return Value &amp; Cache Behavior:[/b] Non-null return values log [font=Courier New]Result: &lt;value&gt;[/font], statements or scripts returning nothing/[font=Courier New]null[/font] log [font=Courier New]Executed successfully.[/font], and failed compilations or runtime errors clear stale script cache entries while logging diagnostics/exceptions to the SMAPI console.[/*]\n<br />[*][b]Harmony Scripting Tips:[/b] If [font=Courier New]0Harmony[/font] is unavailable in the session, a warning is logged and scripts referencing [font=Courier New]HarmonyLib[/font] fail compilation until present. Prefer typed [font=Courier New]ref[/font] parameters (such as [font=Courier New]ref LanguageCode language[/font]) over [font=Courier New]object[] __args[/font] for reliable [font=Courier New]ByRef[/font] mutations, use distinct patch IDs (and unpatch prior hooks before re-patching), and snapshot mutable collections ([font=Courier New]ToList()[/font]) with null/state guards in diagnostic scripts.[/*]\n<br />[*][b]Multiplayer &amp; Save Safety Notes:[/b] Always back up your save before testing state mutations or live patches, and test patches carefully in multiplayer to watch for patch ordering, prefix/postfix conflicts, or desync issues.[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]Installation[/b][/size]\n<br />[list=1]\n<br />[*]Install the latest version of [url=https://smapi.io/]SMAPI[/url] for Stardew Valley.[/*]\n<br />[*]Download [b]DynamicCsRunner[/b] and extract the mod folder into your [font=Courier New]Stardew Valley/Mods[/font] directory.[/*]\n<br />[*]Launch the game through SMAPI. On first load, a [font=Courier New]scripts[/font] subfolder is created automatically inside the mod folder.[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]Usage &amp; Commands[/b][/size]\n<br />All commands are run from the [b]SMAPI console[/b]:\n<br />\n<br />\n<br />[table][tr][th]Command[/th]\n<br />[th]Description[/th]\n<br />[/tr]\n<br />[tr][td][font=Courier New]cs &lt;c# code&gt;[/font][/td]\n<br />[td]Evaluate inline C# code. Use backticks ([font=Courier New]`[/font]) instead of double quotes ([font=Courier New]\"[/font]) if SMAPI strips quotes.[/td]\n<br />[/tr]\n<br />[tr][td][font=Courier New]cs --script &lt;file.cs&gt; [args...][/font][/td]\n<br />[td]Execute a [font=Courier New].cs[/font] script file (checks [font=Courier New]scripts/[/font], mod root, or a rooted path) with optional string arguments.[/td]\n<br />[/tr]\n<br />[tr][td][font=Courier New]cs --clear-cache[/font][/td]\n<br />[td]Clear all cached compiled scripts.[/td]\n<br />[/tr]\n<br />[tr][td][font=Courier New]cs --help[/font][/td]\n<br />[td]Display command help and list [font=Courier New].cs[/font] scripts found in the [font=Courier New]scripts[/font] folder.[/td]\n<br />[/tr]\n<br />[/table]\n<br />[size=3][b]Examples[/b][/size]\n<br />[code]\n<br />cs Player.Name\n<br />cs Game1.chatBox.addMessage(`Hello!`, Color.Cyan)\n<br />cs --script SupplyDrop.cs --help\n<br />cs --script BatchRunnerV2.cs my_commands.txt\n<br />cs --clear-cache[/code]\n<br />[line]\n<br />\n<br />[size=4][b]Writing .cs Scripts[/b][/size]\n<br />When running a script with [font=Courier New]cs --script[/font], your script has access to pre-imported namespaces (such as [font=Courier New]System[/font], [font=Courier New]Microsoft.Xna.Framework[/font], [font=Courier New]StardewModdingAPI[/font], and core [font=Courier New]StardewValley[/font] namespaces) as well as these global properties:\n<br />\n<br />[list]\n<br />[*][font=Courier New]Mod[/font] — The [font=Courier New]DynamicCsRunner[/font] mod instance.[/*]\n<br />[*][font=Courier New]Monitor[/font] — SMAPI monitor for logging messages.[/*]\n<br />[*][font=Courier New]Helper[/font] — SMAPI mod helper ([font=Courier New]IModHelper[/font]).[/*]\n<br />[*][font=Courier New]Args[/font] — [font=Courier New]string[][/font] of arguments passed after the script filename.[/*]\n<br />[*][font=Courier New]Player[/font] — Shortcut for [font=Courier New]Game1.player[/font].[/*]\n<br />[*][font=Courier New]Location[/font] — Shortcut for [font=Courier New]Game1.currentLocation[/font].[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]Compatibility &amp; Important Notes[/b][/size]\n<br />[list]\n<br />[*][b]Developer / Power-User Tool:[/b] Executing arbitrary C# can modify save data, spawn items, or cause crashes/errors if code throws exceptions or accesses invalid state. Back up your save before experimenting on an important farm.[/*]\n<br />[*][b]Multiplayer:[/b] Only run scripts/commands you trust, and be cautious in multiplayer sessions where modifying world or player state can affect other players or desync behavior.[/*]\n<br />[*][b]Open Source:[/b] Source code and repository are available on GitHub: [url=https://github.com/ordinaryboy19/SDV-Mods/tree/main/DynamicCsRunner]ordinaryboy19/SDV-Mods (DynamicCsRunner)[/url].[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]Credits &amp; Feedback[/b][/size]\n<br />Created by [b]ordinaryboy19[/b]. Built with [b]SMAPI[/b] and [b]Microsoft.CodeAnalysis.CSharp.Scripting[/b] (Roslyn).\n<br />If you find bugs, hit edge cases, or have ideas for new helpers or features, feel free to leave a comment or open an issue on GitHub!",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57312",
+	"Version": "1.1.0",
+	"Updated": "2026-12-19T16:26:15+00:00",
+	"Downloads": [
+		{
+			"Id": 195884,
+			"Type": "Main",
+			"DisplayName": "DynamicCsRunner 1.1.0",
+			"FileName": "8a/b7/4d/8ab74d41-5ea3-4b6c-b0c2-a6f8817f1639",
+			"Description": "",
+			"Version": "1.1.0",
+			"SizeInBytes": 4990153,
+			"Uploaded": "2026-12-19T16:26:15+00:00",
+			"Mods": [
+				{
+					"Id": "OrdinaryBoy.DynamicCsRunner",
+					"DisplayName": "Dynamic C# Runner",
+					"Type": "Smapi",
+					"RelativePath": "DynamicCsRunner",
+					"Manifest": {
+						"Name": "Dynamic C# Runner",
+						"Description": "Run inline C# snippets or .cs files from the SMAPI console.",
+						"Author": "OrdinaryBoy",
+						"Version": "1.1.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "DynamicCsRunner.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:57312"
+						],
+						"UniqueId": "OrdinaryBoy.DynamicCsRunner"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342582572,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444000,
+		"UploaderId": 169569183,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}

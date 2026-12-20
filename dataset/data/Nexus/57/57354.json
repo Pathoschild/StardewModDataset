@@ -1,0 +1,61 @@
+{
+	"Site": "Nexus",
+	"Id": 57354,
+	"Name": "Polyamory Sweet Wedding Spouse Fix",
+	"Author": "yiaocrazytow",
+	"Description": "中文说明\n<br />\n<br />这是给 Polyamory Sweet 1.6.1 的独立 SMAPI 补丁，修复多配偶存档在第二场及之后的婚礼中把旧配偶当成婚礼对象的问题：Lewis 念错名字、接吻找错人，当天读取 player.spouse 的事件（例如 RSV 的婚礼招待会）也可能显示旧配偶。\n<br />\n<br />游戏用 player.spouse 生成婚礼事件、解析 \"spouse\" 演员并执行 wedding 指令；多配偶时这个字段可能仍指向旧配偶。本补丁在婚礼队列、事件生成、演员加载、事件播放期间和日终都会校正它，并把已经过期却仍为 Engaged 的旧配偶恢复为 Married。它不修改 Polyamory Sweet 本体。\n<br />\n<br />安装：解压后把 PolyamoryWeddingSpouseFix 文件夹放进 Mods。\n<br />需求：星露谷 1.6.15、SMAPI 4.0+、Polyamory Sweet 1.6.1（PolyamorySweetWedding）。\n<br />\n<br />注意：\n<br />- 它不能追溯修复已经用错对象播完的婚礼，请读婚礼前的存档。\n<br />- 如果开启了“所有配偶参加婚礼”，其他配偶仍会作为宾客出现，日志里的 \"Adding X to event\" 不代表 X 是新人。\n<br />- 婚礼结束后主配偶会保持为刚结婚的新人；其他配偶依然是 Married。\n<br />- 单人模式为主，多人未测试。\n<br />Polyamory Sweet Wedding Spouse Fix\n<br />\n<br />An independent SMAPI/Harmony patch for Polyamory Sweet 1.6.1.\n<br />\n<br />WHY THIS MOD EXISTS\n<br />\n<br />In a polyamorous save, Stardew Valley's wedding event can be generated while player.spouse still points to an earlier spouse. The vanilla wedding code uses that field for the ceremony, the \"spouse\" actor placeholder, Lewis's dialogue and the kiss. The result is the bug reported for second and later weddings:\n<br />\n<br />- Lewis announces an old spouse's name.\n<br />- The kiss targets the wrong NPC.\n<br />- The partner whose wedding date is today is not treated as the fiance(e).\n<br />- Events later that day that read player.spouse (for example RSV's wedding reception) can also get the old spouse.\n<br />\n<br />This mod corrects the value before the wedding flow uses it and keeps checking it while the wedding event is active. It does not modify any Polyamory Sweet files.\n<br />\n<br />WHAT IT DOES\n<br />\n<br />- Before the wedding queue is built, before the wedding event is generated, and before Event.setUpCharacters resolves the \"spouse\" placeholder, sets the farmer's spouse to the NPC whose Friendship.WeddingDate is today.\n<br />- While a wedding event is active, checks the field every tick and restores it if another mod or a dialogue helper leaves an old value behind.\n<br />- After the vanilla preparation step, keeps the newly married partner's status as Married rather than Engaged.\n<br />- Repairs old \"Engaged\" friendships whose wedding date is already in the past to Married, so code that looks for \"the first Engaged spouse\" cannot pick an old spouse again.\n<br />- At the end of the day, keeps spouse on the newlywed. On the night before a wedding, points it to the upcoming partner.\n<br />\n<br />WHAT IT DOES NOT DO\n<br />\n<br />- It does not edit Polyamory Sweet files, wedding scripts, dialogue, or sprites.\n<br />- It does not remove other spouses from the wedding. If AllSpousesJoinWeddings is enabled, other spouses still join as guests, and \"Adding X to event\" still appears in the log. That line does not mean X is the bride or groom.\n<br />- It cannot retroactively fix a wedding that already played with the wrong partner. Load a save from before that wedding.\n<br />- It does not add a config menu or custom save data.\n<br />\n<br />REQUIREMENTS\n<br />\n<br />- Stardew Valley 1.6.15 (other 1.6.x versions are untested).\n<br />- SMAPI 4.0.0 or later (built and patch-tested with 4.5.2).\n<br />- Polyamory Sweet 1.6.1, with PolyamorySweetWedding installed (UniqueID: ApryllForever.PolyamorySweetWedding). PolyamorySweetLove is optional in the manifest, but 1.6.1 is the version this patch was built against.\n<br />\n<br />INSTALLATION\n<br />\n<br />1. Install SMAPI and Polyamory Sweet as usual.\n<br />2. Download and unzip this mod.\n<br />3. Put the PolyamoryWeddingSpouseFix folder into Stardew Valley/Mods.\n<br />4. Launch the game through SMAPI.\n<br />5. Back up your Saves folder before testing a pending wedding (recommended).\n<br />\n<br />The mod folder contains manifest.json and PolyamoryWeddingSpouseFix.dll. Source files are included in the download.\n<br />\n<br />HOW TO VERIFY\n<br />\n<br />Search SMAPI-latest.txt for \"Polyamory Wedding Spouse Fix\". On the wedding day you should see a line like:\n<br />\n<br />Utility.getWeddingEvent: &lt;player&gt;'s spouse was '&lt;old spouse&gt;', but the wedding partner is '&lt;fiance(e)&gt;'; switching spouse to '&lt;fiance(e)&gt;'.\n<br />\n<br />The PolyamorySweetLove line \"PSL - It is &lt;name&gt;'s wedding day\" should show the partner whose wedding date is today. Lewis should announce the correct name, the kiss should target the correct NPC, and after saving and reloading, spouse should remain the newlywed.\n<br />\n<br />KNOWN LIMITATIONS\n<br />\n<br />- Built for Polyamory Sweet 1.6.1. If the author fixes this upstream, this mod may become unnecessary or may conflict with new code. Test after updating.\n<br />- Single-player is the main target; multiplayer is untested.\n<br />- RSV's wedding reception reads the same spouse field. The value should be correct by the time the reception starts, but a complete RSV reception playthrough was not verified. Feedback with logs is welcome.\n<br />- If another mod intentionally keeps multiple NPCs Engaged at the same time, the stale-Engagement cleanup may be undesirable. Do not use this mod together with such a mod.\n<br />- No configuration file.\n<br />\n<br />REPORTING A PROBLEM\n<br />\n<br />Please include:\n<br />- The relevant lines from SMAPI-latest.txt\n<br />- Stardew Valley, SMAPI and Polyamory Sweet versions\n<br />- The wedding date and the names of the old spouse and the intended partner\n<br />\n<br />UNINSTALLATION\n<br />\n<br />Delete the PolyamoryWeddingSpouseFix folder. No custom save data is added. If a wedding already played incorrectly, restore a save from before that wedding.\n<br />\n<br />CHANGELOG\n<br />\n<br />1.0.0\n<br />- Initial release. Corrects the wedding spouse before the queue, event generation, actor setup, and while the event is active. Repairs stale Engaged friendships and preserves the new spouse's Married status.\n<br />\n<br />CREDITS\n<br />\n<br />- ApryllForever for Polyamory Sweet\n<br />- Pathoschild for SMAPI\n<br />- The Harmony authors and contributors\n<br />- Everyone who reported the wrong-spouse wedding issue\n<br />\n<br />PERMISSIONS\n<br />\n<br />Do not re-upload this mod elsewhere without permission. You may include it in mod packs with credit and a link to this page. Please ask before distributing modified versions.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57354",
+	"Version": "1",
+	"Updated": "2026-12-19T16:01:01+00:00",
+	"Downloads": [
+		{
+			"Id": 195881,
+			"Type": "Main",
+			"DisplayName": "PolyamoryWeddingSpouseFix",
+			"FileName": "03/70/7d/03707d2a-f915-47c8-b069-ac1e2ce7578e",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 38916,
+			"Uploaded": "2026-12-19T16:01:01+00:00",
+			"Mods": [
+				{
+					"Id": "Local.PolyamoryWeddingSpouseFix",
+					"DisplayName": "Polyamory Wedding Spouse Fix",
+					"Type": "Smapi",
+					"RelativePath": "PolyamoryWeddingSpouseFix",
+					"Manifest": {
+						"Name": "Polyamory Wedding Spouse Fix",
+						"Description": "Fixes Polyamory Sweet wedding events using an old spouse instead of the fiance(e) who is actually getting married today.",
+						"Author": "Local",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "PolyamoryWeddingSpouseFix.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "ApryllForever.PolyamorySweetWedding",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "ApryllForever.PolyamorySweetLove",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [],
+						"UniqueId": "Local.PolyamoryWeddingSpouseFix"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342582569,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444042,
+		"UploaderId": 206488734,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}

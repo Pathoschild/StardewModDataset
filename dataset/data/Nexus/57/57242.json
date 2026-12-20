@@ -5,18 +5,18 @@
 	"Author": "wuxiaoxian520",
 	"Description": "[center][center][b][color=#F0B840][size=6]Auto Water Crops[/size][/color][/b]\n<br />[color=#9AA0A6]自动浇水 · 星露谷物语 1.6 / SMAPI 4[/color][/center]\n<br />\n<br />[b]每天早上，把种了作物、但没被洒水器覆盖的耕地自动浇上。[/b]\n<br />空的、枯的、已经湿的、洒水器管着的一律不碰。农活里最枯燥的那一步没了，其余的规则一点没变——作物该不该长、土该不该湿，还是游戏说了算。\n<br />[color=#9AA0A6][i]Waters every planted crop each morning, skipping empty, dead, already-wet and sprinkler-covered tiles.[/i][/color]\n<br />\n<br />[hr]\n<br />\n<br />[b][color=#7BC96F]它解决什么 / Why you want this[/color][/b]\n<br />\n<br />星露谷前中期的日常就是浇水：几百块地，一个喷壶，一个早上全花在往返水塘上。洒水器能免掉这件事，但要铱锭、要布局、还占掉耕地格子。这个模组把\"浇水\"这步自动化，同时把判断权全部交回游戏本体——所以它不会让作物提前长，也不会让不该湿的土变湿。\n<br />\n<br />[hr]\n<br />\n<br />[b][color=#7BC96F]功能 / Features[/color][/b]\n<br />\n<br />[list]\n<br />\n<br />[*][b]全地图早扫。[/b]每天 [color=#7FB3E0]DayStarted[/color] 时遍历所有地点：农场、温室、姜岛农场、任何自定义农场、室内花盆，把种了活作物的干耕地浇上。\n<br />Every planted crop is watered each morning across every location.[/*]\n<br />[*][b]洒水器智能跳过。[/b]扫描前先算出本图所有洒水器的覆盖范围——[color=#7FB3E0]普通 4 格 / 优质 3×3 / 铱质 5×5[/color]，装了加压喷头还会多出一圈——被覆盖的耕地直接略过：不浇水、不消耗喷壶水、不计入今日数量，也不会打断\"洒水器 + 保湿肥\"那套节奏。\n<br />Sprinkler coverage is mapped first; covered tiles are skipped entirely, so both systems coexist instead of fighting.[/*]\n<br />[*][b]覆盖范围问游戏本体。[/b]半径读 [color=#7FB3E0]GetModifiedRadiusForSprinkler()[/color]，不写死格子数；格子按 locация 物体字典里的真实坐标算，不依赖对象自身的 tileLocation 字段。\n<br />Range comes from the game itself, positioned by the object dictionary key — no hard-coded numbers.[/*]\n<br />[*][b]订单期间不跳过。[/b]特殊订单里的\"禁止使用洒水器\"（NO_SPRINKLER）生效时洒水器整天停摆，此时模组不跳过任何格子，那一片依然有人浇。\n<br />When the NO_SPRINKLER special order rule is active, nothing is skipped.[/*]\n<br />[*][b]NoSprinklers 格子照浇。[/b]地图属性标记了 NoSprinklers 的格子原版洒水器也浇不到，所以仍由模组负责；室内花盆同理，洒水器本来就浇不到花盆。\n<br />Tiles flagged NoSprinklers are still watered, as are garden pots.[/*]\n<br />[*][b]白天轻扫。[/b]每秒看一次玩家当前所在的地图，刚锄的地、刚种下的种子约 1 秒内被浇上，不用等到第二天。\n<br />Newly tilled or planted tiles get watered within about a second.[/*]\n<br />[*][b]原生提示框。[/b]浇完在左下角（工具栏上方）弹一条游戏自带的 HUD 提示：[color=#7FB3E0]今日浇水：87 块[/color]。默认 4 秒淡出，不常驻、不叠成列，期间数字变化就刷新同一条。\n<br />A native HUD message reports today's count, then fades out on its own.[/*]\n<br />[*][b]只浇活作物。[/b]空地、空花盆、枯死作物一律不浇，这是硬规则，不是配置。\n<br />Only tiles holding a living crop are touched.[/*]\n<br />[*][b]去重计数。[/b]按\"地点 + 格子坐标\"记账，读档、进出地图、跨天都不会归零或重复累加。\n<br />Per-location, per-tile bookkeeping — reload-safe and duplicate-free.[/*]\n<br />[*][b]水稻不硬浇。[/b]水稻看的是旁边有没有水，不看土湿不湿，硬浇会让它在旱地生长，所以默认跳过。\n<br />Rice paddies are skipped by default.[/*]\n<br />[*][b]轻量实现。[/b]不注入 Harmony、不改游戏原有方法，纯事件驱动，多人下主机客机各算各的。\n<br />No Harmony patches, event-driven only, multiplayer safe.[/*]\n<br />[/list]\n<br />[hr]\n<br />\n<br />[b][color=#7BC96F]安装 / Installation[/color][/b]\n<br />\n<br />[list]\n<br />\n<br />[*]确认已安装 SMAPI 4.0 及以上（星露谷 1.6）。[/*]\n<br />[*]把 [b]AutoWaterCrops[/b] 文件夹整个放进 Mods 目录：\n<br />Windows / macOS 用游戏目录下的 Mods；安卓为 [color=#7FB3E0]手机根目录/StardewValley/Mods[/color]（Nexus 版为 Android/data/com.chucklefish.stardewvalley/files/Mods）。[/*]\n<br />[*]完全退出游戏（不是退回标题画面），重新启动。[/*]\n<br />[*]进游戏看 SMAPI 日志出现 [color=#7FB3E0]已加载｜状态：开启｜热键：F8[/color] 即成功。[/*]\n<br />[/list]\n<br />[hr]\n<br />\n<br />[b][color=#7BC96F]配置 / Configuration[/color][/b]\n<br />\n<br />推荐装 [color=#7FB3E0]Generic Mod Config Menu[/color]（作者 spacechase0）在游戏内直接改，改完立刻生效；不装也能用，改 [b]config.json[/b] 一样，重启后生效。\n<br />\n<br />[list]\n<br />\n<br />[*][b]Enabled[/b] — 总开关，false 则完全不浇水[/*]\n<br />[*][b]ShowCounter[/b] — 浇灌后是否弹提示框[/*]\n<br />[*][b]CounterSeconds[/b] — 提示停留秒数，1–15，默认 4[/*]\n<br />[*][b]ToggleKey[/b] — 电脑端游戏内热键，默认 F8，写 None 关闭[/*]\n<br />[*][b]IncludeGardenPots[/b] — 是否浇室内花盆，默认开启[/*]\n<br />[*][b]LiveWatering[/b] — 白天是否轻扫当前地图，默认开启[/*]\n<br />[*][b]SkipSprinklerTiles[/b] — 洒水器覆盖的耕地不浇，默认开启；关掉即所有耕地一律浇[/*]\n<br />[*][b]SkipPaddyCrops[/b] — 跳过水稻，默认开启[/*]\n<br />[*][b]RequireWateringCan[/b] — 背包里必须有带水的喷壶才浇，默认关闭[/*]\n<br />[*][b]UseWaterFromCan[/b] — 每浇一格从喷壶扣 1 点水（会连带开启上一项）[/*]\n<br />[*][b]VerboseLog[/b] — 日志输出明细，排查问题时开[/*]\n<br />[/list]\n<br />[hr]\n<br />\n<br />[b][color=#7BC96F]游戏内命令 / Console commands[/color][/b]\n<br />\n<br />[list]\n<br />\n<br />[*][color=#7FB3E0]awc now[/color] — 立刻浇一遍，不用等到明天[/*]\n<br />[*][color=#7FB3E0]awc on[/color] / [color=#7FB3E0]awc off[/color] — 开 / 关[/*]\n<br />[*][color=#7FB3E0]awc status[/color] — 看当前状态与今日计数[/*]\n<br />[/list]\n<br />[hr]\n<br />\n<br />[b][color=#7BC96F]怎么确认它在干活 / Verifying it works[/color][/b]\n<br />\n<br />睡到第二天早上，SMAPI 日志里应该有：\n<br />\n<br />[quote][color=#7FB3E0]自动浇水：今天已浇灌 63 块土地，24 块有洒水器不用浇（农场 51，温室 12）[/color][/quote]\n<br />后半段\"X 块有洒水器不用浇\"就是新逻辑的凭证，数字大于 0 说明它在区分格子，而不是一股脑全浇。左下角同时弹出同一个数字的原生提示框。\n<br />\n<br />[hr]\n<br />\n<br />[b][color=#7BC96F]兼容性 / Compatibility[/color][/b]\n<br />\n<br />[list]\n<br />\n<br />[*]与其它重灾区模组（SVE、里村、东村、Automate、Chests Anywhere 等）实测可共存。[/*]\n<br />[*]提示框走游戏原生 HUD 队列，和其它模组的提示自然排队，不打架。[/*]\n<br />[*]GMCM 为软依赖，没装时自动跳过菜单注册。[/*]\n<br />[*]同一份 dll 覆盖 Windows / macOS / Linux / 安卓，无需分平台版本。[/*]\n<br />[/list]\n<br />[b][color=#7BC96F]已知边界 / Known limits[/color][/b]\n<br />\n<br />[list]\n<br />\n<br />[*]只管耕地（HoeDirt）与室内花盆（IndoorPot），草、树、果树不管。[/*]\n<br />[*]洒水器判断依据是\"这个洒水器会浇到哪些格子\"，不看你有没有开自动浇水。[/*]\n<br />[*]提示框数字含义是\"今天处于湿润状态的作物格数\"，雨天浇湿的也会算进去；模组自己浇了多少，日志里单独写。[/*]\n<br />[*]结算时机：每天早上的 DayStarted、读档时、以及白天每秒轻扫当前地图。[/*]\n<br />[/list]\n<br />[hr]\n<br />\n<br />[center][color=#9AA0A6]如果它省下了你每天早上跑水塘的时间，点个 endorse 就够了。\n<br />[i]If it saves you a walk to the pond every morning, an endorsement is plenty.[/i][/color][/center]\n<br />\n<br />[b][color=#9AA0A6]Note on AI:[/color][/b] [color=#9AA0A6]the C# code was written with AI assistance and reviewed by hand. No AI-generated art, audio or text assets are included in this mod.[/color]\n<br />[/center]\n<br />",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57242",
-	"Version": "1.0.0",
-	"Updated": "2026-12-18T00:40:44+00:00",
+	"Version": "1.2.0",
+	"Updated": "2026-12-19T16:27:38+00:00",
 	"Downloads": [
 		{
-			"Id": 195619,
-			"Type": "Optional",
-			"DisplayName": "AutoWaterCrops 1.1.0",
-			"FileName": "a1/66/e4/a166e4b1-c32d-4e36-a1f1-fe5a2e5bb998",
+			"Id": 195885,
+			"Type": "Main",
+			"DisplayName": "AutoWaterCrops 1.2.0",
+			"FileName": "c0/9e/aa/c09eaa29-3e7c-4738-a4b4-c65dd64961f1",
 			"Description": "",
-			"Version": "1.1.0",
-			"SizeInBytes": 17915,
-			"Uploaded": "2026-12-18T00:40:44+00:00",
+			"Version": "1.2.0",
+			"SizeInBytes": 21466,
+			"Uploaded": "2026-12-19T16:27:38+00:00",
 			"Mods": [
 				{
 					"Id": "wuxiaoxian520.AutoWaterCrops",
@@ -27,7 +27,7 @@
 						"Name": "Auto Water Crops",
 						"Description": "每天早上自动浇灌所有已种作物的耕地（含温室、姜岛、室内花盆），洒水器覆盖的格子自动跳过，左下角显示今日数量并自动消失。Waters every planted crop each morning, skipping tiles already covered by sprinklers; shows today's count in the corner. GMCM · Windows / macOS / Android",
 						"Author": "wuxiaoxian520",
-						"Version": "1.1.0",
+						"Version": "1.2.0",
 						"MinimumApiVersion": "4.0.0",
 						"EntryDll": "AutoWaterCrops.dll",
 						"Dependencies": [],
@@ -39,8 +39,8 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342582307,
-				"CategoryId": 2,
+				"Uid": 5596342582573,
+				"CategoryId": 1,
 				"Primary": false
 			}
 		}
