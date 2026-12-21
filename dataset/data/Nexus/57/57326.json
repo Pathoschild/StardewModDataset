@@ -3,15 +3,15 @@
 	"Id": 57326,
 	"Name": "Bedtime Bell",
 	"Author": "JamBro2149",
-	"Description": "Stop passing out at 2 AM.\n<br />\n<br />Bedtime Bell shows a warning at 12:00 AM and again at 1:30 AM, with a sound, telling you how many minutes are left before you pass out. If you are not inside your house, it tells you that too.\n<br />\n<br />FEATURES\n<br />- Warning at 12:00 AM and 1:30 AM by default\n<br />- Shows how many minutes you have left\n<br />- Tells you if you are away from home\n<br />- Choose your own warning times\n<br />- Quiet during festivals and cutscenes\n<br />\n<br />SETTINGS (config.json, created after the first run)\n<br />- WarnTimes: the in-game times to warn at (default 2400 and 2530, which are 12:00 AM and 1:30 AM)\n<br />- WarnIfAwayFromHome: add a line if you are not at home (default true)\n<br />\n<br />INSTALL\n<br />1. Install SMAPI.\n<br />2. Unzip into your Mods folder.\n<br />3. Launch the game through SMAPI.\n<br />\n<br />Requires SMAPI. ",
+	"Description": "Stop passing out at 2 AM.\n<br />\n<br />Bedtime Bell shows a warning at 12:00 AM and again at 1:30 AM, with a sound, telling you how many minutes are left before you pass out. If you are not inside your house, it tells you that too.\n<br />\n<br />FEATURES\n<br />- Warning at 12:00 AM and 1:30 AM by default\n<br />- Shows how many minutes you have left\n<br />- Tells you if you are away from home\n<br />- Choose your own warning times\n<br />- Quiet during festivals and cutscenes\n<br />\n<br />SETTINGS (config.json, created after the first run)\n<br />- WarnTimes: the in-game times to warn at (default 2400 and 2530, which are 12:00 AM and 1:30 AM)\n<br />- WarnIfAwayFromHome: add a line if you are not at home (default true)\n<br />- UPDATE 1.1: New PassOutTime config setting to account for mods that extend the nighttime in order to get the popup to work correcly, for example if a mod sets nighttime to end at 6:00 AM then I would set PassOutTime in the config to 3000 so that 120mins\u00A0and 30mins before I pass out the popup will show at 4:00 AM and 5:30 AM\n<br />\n<br />INSTALL\n<br />1. Install SMAPI.\n<br />2. Unzip into your Mods folder.\n<br />3. Launch the game through SMAPI.\n<br />\n<br />Requires SMAPI. ",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57326",
-	"Version": "1",
-	"Updated": "2026-12-19T09:07:33+00:00",
+	"Version": "1.1",
+	"Updated": "2026-12-20T09:24:05+00:00",
 	"Downloads": [
 		{
 			"Id": 195827,
 			"Type": "Main",
-			"DisplayName": "BedtimeBell",
+			"DisplayName": "BedtimeBell 1.0",
 			"FileName": "09/20/28/09202841-9665-48fb-ae11-e2543347168a",
 			"Description": "",
 			"Version": "1",
@@ -38,6 +38,40 @@
 			],
 			"OtherFields": {
 				"Uid": 5596342582515,
+				"CategoryId": 1,
+				"Primary": false
+			}
+		},
+		{
+			"Id": 196005,
+			"Type": "Main",
+			"DisplayName": "BedtimeBell 1.1",
+			"FileName": "60/44/05/604405ab-74ef-4503-b939-6bb0bb0f4381",
+			"Description": "",
+			"Version": "1.1",
+			"SizeInBytes": 11770,
+			"Uploaded": "2026-12-20T09:24:05+00:00",
+			"Mods": [
+				{
+					"Id": "JamBro.BedtimeBell",
+					"DisplayName": "Bedtime Bell",
+					"Type": "Smapi",
+					"RelativePath": "BedtimeBell",
+					"Manifest": {
+						"Name": "Bedtime Bell",
+						"Description": "Warns you before you pass out at 2 AM.",
+						"Author": "JamBro",
+						"Version": "1.0.1",
+						"MinimumApiVersion": "4.1.0",
+						"EntryDll": "BedtimeBell.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "JamBro.BedtimeBell"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342582693,
 				"CategoryId": 1,
 				"Primary": true
 			}

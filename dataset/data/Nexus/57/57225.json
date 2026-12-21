@@ -1,33 +1,33 @@
 {
 	"Site": "Nexus",
 	"Id": 57225,
-	"Name": "Watering Can Fix - Wrong Tiles After Moving (Android)",
+	"Name": "Charged Tool Targeting Error Fix - Watering Can and Hoe",
 	"Author": "lakegod",
-	"Description": "[size=4][b]The highlight moves, but the water lands on the old tiles[/b][/size]\n<br />Hold to charge an upgraded watering can, then step sideways. The highlight shifts to the next row. When you let go, the original row gets watered and the highlighted row stays dry.\n<br />\n<br />[b]Watering Preview Fix[/b] uses the starting tile of the last matching highlight when you release the charge. Stardew Valley still handles water use, stamina and which crops get watered.\n<br />\n<br />[b]When the fix applies[/b]\n<br />The patch checks your tool, charge, facing direction and location. It skips stale previews and leaves single-tile watering alone. It cannot restore a cancelled charge, fix an incorrect highlight or change hoe aiming. Other targeting mods may affect the result.\n<br />\n<br />[b]Quick check[/b]\n<br />Try moving both left and right. Compare the last highlighted row with the wet soil. The preview logic passed 59 simulated tests.\n<br />\n<br />[size=4][b]Android installation[/b][/size]\n<br />Requires [b]Stardew Valley 1.6.15.3 on Android[/b]. Built against SMAPI for Android 4.3.2.5. This build stays inactive on other game versions.\n<br />\n<br />1. Close the game and extract the ZIP.\n<br />2. Copy [b]WateringPreviewFix[/b] into your SMAPI Mods folder. Keep one copy. Check that Mods/WateringPreviewFix/manifest.json sits next to WateringPreviewFix.dll.\n<br />3. Start the game through SMAPI. To uninstall, close the game and remove only this folder.\n<br />\n<br />[b]Troubleshooting[/b]\n<br />Device testing is incomplete. Please include your game and SMAPI versions, what you tapped and relevant log lines with personal information removed.\n<br />\n<br />[b]AI disclosure[/b]\n<br />OpenAI Codex generated the C# implementation, English description and cover graphic based on player feedback and test cases. The ZIP includes the source code for review.",
+	"Description": "[size=4][b]Water and till the tiles you highlighted[/b][/size]\n<br />Charge an upgraded watering can or hoe, step sideways and release. If the game aims at the old row, this mod moves the starting tile to the last valid preview. The game still handles the area, stamina, water use and which tiles can be watered or tilled.\n<br />\n<br />[b]What's new in 1.1.0[/b]\n<br />Watering Preview Fix now covers hoes too. Both tools use the same correction. Quick taps and stationary uses keep their usual behavior. The mod ignores stale previews and skips the correction if your tool, location, facing direction or charge level has changed since the preview. It can't fix a preview that already points at the wrong tiles.\n<br />\n<br />[size=4][b]Install or update[/b][/size]\n<br />Requires [b]Stardew Valley 1.6.15.3 on Android[/b]. Built against SMAPI for Android 4.3.2.5. The mod stays inactive on other game versions.\n<br />\n<br />1. Close the game and extract the ZIP.\n<br />2. Copy [b]WateringPreviewFix[/b] into your SMAPI Mods folder. If updating from 1.0.0, replace the files in the existing WateringPreviewFix folder. Keep just one copy. Check that Mods/WateringPreviewFix/manifest.json sits next to WateringPreviewFix.dll.\n<br />3. Start the game through SMAPI. To uninstall, close the game and move WateringPreviewFix out of Mods.\n<br />\n<br />[b]How to check it[/b]\n<br />Try an upgraded hoe on a clear patch of tillable ground. Hold to highlight a row, move one tile sideways and release. Compare the tilled row with the last highlight. Repeat with an upgraded watering can over dry tilled soil. Avoid obstacles and crops when testing the hoe.\n<br />\n<br />The targeting logic passed 142 simulated checks. The new build still needs in-game testing on Android. Other targeting mods may affect the result. To report an issue, include your game and SMAPI versions, tool upgrade, charge level, movement direction and relevant log lines with personal information removed.\n<br />\n<br />[b]AI disclosure[/b]\n<br />OpenAI Codex generated the C# implementation, English description and cover graphic based on player feedback and test cases. The ZIP includes the source code for review.",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57225",
-	"Version": "1.0.0",
-	"Updated": "2026-12-17T17:04:02+00:00",
+	"Version": "1.1.0",
+	"Updated": "2026-12-20T14:28:12+00:00",
 	"Downloads": [
 		{
-			"Id": 195579,
+			"Id": 196061,
 			"Type": "Main",
-			"DisplayName": "WateringPreviewFix 1.0.0 Android",
-			"FileName": "39/13/7b/39137bdc-b2c0-4d8d-acb8-8fc6bc6ba85b",
-			"Description": "",
-			"Version": "1.0.0",
-			"SizeInBytes": 6772,
-			"Uploaded": "2026-12-17T17:04:02+00:00",
+			"DisplayName": "Charged Tool Targeting Error Fix 1.1.0 Android",
+			"FileName": "80/6a/cb/806acbcd-ca3e-4aab-9168-cd37e751a585",
+			"Description": "Android 1.6.15.3 with SMAPI. Fixes off-target watering and tilling after moving while charging. Replace the existing WateringPreviewFix folder. Includes source. Simulated checks passed. In-game testing pending.",
+			"Version": "1.1.0",
+			"SizeInBytes": 7769,
+			"Uploaded": "2026-12-20T14:28:12+00:00",
 			"Mods": [
 				{
 					"Id": "LocalMods.WateringPreviewFix",
-					"DisplayName": "Watering Preview Fix",
+					"DisplayName": "Charged Tool Targeting Error Fix - Watering Can and Hoe",
 					"Type": "Smapi",
 					"RelativePath": "WateringPreviewFix",
 					"Manifest": {
-						"Name": "Watering Preview Fix",
-						"Description": "Match charged watering after movement to the last highlighted area on Android.",
+						"Name": "Charged Tool Targeting Error Fix - Watering Can and Hoe",
+						"Description": "Corrects off-target watering and tilling after moving with a charged watering can or hoe on Android.",
 						"Author": "lakegod",
-						"Version": "1.0.0",
+						"Version": "1.1.0",
 						"MinimumApiVersion": "4.3.2",
 						"EntryDll": "WateringPreviewFix.dll",
 						"Dependencies": [],
@@ -37,7 +37,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342582267,
+				"Uid": 5596342582749,
 				"CategoryId": 1,
 				"Primary": true
 			}
