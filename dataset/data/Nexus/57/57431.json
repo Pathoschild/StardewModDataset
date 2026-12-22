@@ -1,0 +1,86 @@
+{
+	"Site": "Nexus",
+	"Id": 57431,
+	"Name": "Festival Rescue",
+	"Author": "3513498834",
+	"Description": "[b]Festival Rescue[/b] is a tiny host-side SMAPI mod for one specific Stardew Valley 1.6.15 multiplayer problem: when a farmhand on Android is in a festival that ends by walking to the exit (Stardew Valley Fair, Spirit's Eve, Moonlight Jellies, Luau, Feast of the Winter Star, ...), walking to the exit does nothing on their client — and once the host has left the festival, the guest never gets warped home. Press [b]F9[/b] on the host's computer and the festival ends through the game's own code path: every guest is sent back to their own cabin porch.\n<br />\n<br />[b]What pressing F9 does[/b]\n<br />[list]\n<br />[*][b]Host is still inside the festival event:[/b] the mod calls Event.forceEndFestival — the exact method behind the \"walk to the exit → confirm\" prompt. The game sends its native endFest message to every client; each guest client runs the same routine, sets its exit point to its own farmhouse porch (Utility.getHomeOfFarmer(player).getPorchStandingSpot()) and warps home through the normal warp path. The host goes home too — the festival simply ends, exactly as if everyone had confirmed.[/*]\n<br />[*][b]Host is already at home (no active festival event):[/b] the mod sends the same native endFest message (message type 18) to every online farmhand; each guest client ends the festival locally and warps to its own cabin porch.[/*]\n<br />[/list][b]Why not just teleport the farmhand from the host?[/b]\n<br />A farmhand's client only applies a location change pushed by the host (GameServer.warpFarmer → sendLocation, force_current = false) if it has a pending local warp request (Game1.locationRequest) of its own. The guest did not start a warp, so the packet is read and silently discarded: the farmhand disappears from the host's screen, but the guest's screen never changes. The native endFest message instead makes the guest client run its normal festival-exit flow — the same code path the \"talk to Lewis\" festivals already use on Android.\n<br />\n<br />[b]Requirements[/b]\n<br />[list]\n<br />[*]Stardew Valley 1.6.15 on PC (built against 1.6.15)[/*]\n<br />[*]SMAPI 4.0.0 or newer[/*]\n<br />[*]Only the host needs this mod. Guests — including the Android farmhand — install nothing.[/*]\n<br />[/list][b]Installation[/b]\n<br />[list]\n<br />[*]Install SMAPI.[/*]\n<br />[*]Unzip into Stardew Valley/Mods so that you get Stardew Valley/Mods/FestivalRescue/ with manifest.json, FestivalRescue.dll and config.json inside.[/*]\n<br />[*]Start the game through SMAPI and host as usual.[/*]\n<br />[/list][b]Usage[/b]\n<br />[list]\n<br />[*]A guest gets stuck on the festival map.[/*]\n<br />[*]The host presses [b]F9[/b] — inside the festival or after already being back home, both work.[/*]\n<br />[*]After the fade, the host and every online guest are home; each guest lands on their own cabin porch.[/*]\n<br />[/list][b]Configuration (config.json)[/b]\n<br />[list]\n<br />[*][b]Key[/b] — the hotkey, default \"F9\". Any SMAPI key name works (for example \"F8\" or \"F10\"). There is a 3-second cooldown, and the key is ignored during the end-of-event fade, so it is safe to mash. (F12 is avoided because Steam uses it for screenshots by default.)[/*]\n<br />[/list][b]Notes and limitations[/b]\n<br />[list]\n<br />[*]Host side only. This is a rescue button, not a fix for the Android client bug itself — ask the guest to update the game once a fixed build is available.[/*]\n<br />[*]Pressing F9 while the host is inside the festival ends the festival for everyone, host included — the same result as a normal festival ending.[/*]\n<br />[*]Every online farmhand is handled at once.[/*]\n<br />[*]No game files are patched; the mod only calls existing public game methods from SMAPI's input event, so it should not conflict with other mods.[/*]\n<br />[*]Single-player is unaffected.[/*]\n<br />[/list][b]Uninstall[/b]\n<br />Delete the FestivalRescue folder from Stardew Valley/Mods. Nothing is written to your save file.\n<br />\n<br />[b]Source[/b]\n<br />Source code is included in the optional source archive (ModEntry.cs + FestivalRescue.csproj).\n<br />\n<br />[b]Credits[/b]\n<br />Author: 3513498834 · SMAPI by Pathoschild.\n<br />\n<br />[line]\n<br />\n<br />[b]节日救援 Festival Rescue[/b] 是一个房主端专用的小型 SMAPI 插件，只针对星露谷物语 1.6.15 联机里的一个具体问题：安卓端客人参加\"需要走到出口离场\"的节日（星露谷集市、万圣节、月光水母、夏威夷宴、冬日星宴……）时，走到出口没有任何反应；房主离开节日之后，客人也回不了家。在房主电脑上按 [b]F9[/b]，走游戏原生流程结束节日，所有客人各自回到自己的小屋门口。\n<br />\n<br />[b]按 F9 会发生什么[/b]\n<br />[list]\n<br />[*][b]房主还在节日事件里：[/b]调用 Event.forceEndFestival——和\"走到出口→确认结束节日\"按钮背后的方法是同一个。游戏会给所有客户端发原生 endFest 消息；客人客户端执行同一套逻辑，用 Utility.getHomeOfFarmer(player).getPorchStandingSpot() 把出口设为各自小屋门口，再走正常传送回家。房主也一起回家——等同于所有人正常确认结束节日。[/*]\n<br />[*][b]房主已经在家（没有进行中的节日事件）：[/b]给每个在线客人补发同一条原生 endFest 消息（消息类型 18），客人客户端在本机结束节日并传送回各自小屋门口。[/*]\n<br />[/list][b]为什么不能从房主端直接把人传回去？[/b]\n<br />客人客户端只有在本地有挂起的传送请求（Game1.locationRequest）时，才会应用房主推来的换图（GameServer.warpFarmer → sendLocation，force_current = false）。客人自己没有发起传送，数据包会被读完直接丢掉：房主画面上人消失了，客人画面完全没动。原生 endFest 消息是让客人客户端自己走它正常的离场流程——和安卓端\"跟镇长对话结束的节日\"用的是同一段代码。\n<br />\n<br />[b]前置需求[/b]\n<br />[list]\n<br />[*]星露谷物语 1.6.15（PC 版，基于 1.6.15 编译）[/*]\n<br />[*]SMAPI 4.0.0 或更新版本[/*]\n<br />[*]只有房主需要装；客人（包括安卓端）什么都不用装。[/*]\n<br />[/list][b]安装[/b]\n<br />[list]\n<br />[*]安装 SMAPI。[/*]\n<br />[*]解压到 Stardew Valley/Mods，得到 Stardew Valley/Mods/FestivalRescue/，里面是 manifest.json、FestivalRescue.dll、config.json。[/*]\n<br />[*]照常通过 SMAPI 启动并开房。[/*]\n<br />[/list][b]使用[/b]\n<br />[list]\n<br />[*]客人卡在节日地图里。[/*]\n<br />[*]房主按 [b]F9[/b]——人在节日里、或者已经回到家，都可以。[/*]\n<br />[*]淡出之后房主和所有在线客人都回到家，客人落在自己小屋门口。[/*]\n<br />[/list][b]配置（config.json）[/b]\n<br />[list]\n<br />[*][b]Key[/b]——按键，默认 \"F9\"，SMAPI 按键名都行（如 \"F8\"、\"F10\"）。有 3 秒冷却，事件结束淡出期间按键无效，连按不会出问题。没用 F12 是因为 Steam 默认拿它截图。[/*]\n<br />[/list][b]注意与限制[/b]\n<br />[list]\n<br />[*]仅房主端。这是一个\"救援键\"，不是安卓端 bug 本身的修复——官方出修复版后让客人更新游戏即可。[/*]\n<br />[*]房主还在节日里时按 F9 会结束整个节日（房主自己也回家），效果等同于正常结束节日。[/*]\n<br />[*]所有在线客人会一起处理。[/*]\n<br />[*]不修改游戏文件，只是在 SMAPI 的按键事件里调用游戏现成的公开方法，理论上不和其它 mod 冲突。[/*]\n<br />[*]单人模式不受影响。[/*]\n<br />[/list][b]卸载[/b]\n<br />删掉 Stardew Valley/Mods 下的 FestivalRescue 文件夹即可，不会写入存档。\n<br />\n<br />[b]源码[/b]\n<br />源码在可选下载的 source 压缩包里（ModEntry.cs + FestivalRescue.csproj）。\n<br />\n<br />[b]致谢[/b]\n<br />作者：3513498834 · SMAPI by Pathoschild。",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57431",
+	"Version": "1.1.0",
+	"Updated": "2026-12-21T04:38:10+00:00",
+	"Downloads": [
+		{
+			"Id": 196142,
+			"Type": "Optional",
+			"DisplayName": "Festival Rescue 1.1.0 - Source",
+			"FileName": "82/ba/49/82ba497f-227f-4db4-8170-2ac146b47d4f",
+			"Description": "C# source (ModEntry.cs + FestivalRescue.csproj) for reference and reuse - credit appreciated.",
+			"Version": "1.1.0",
+			"SizeInBytes": 6166,
+			"Uploaded": "2026-12-21T03:27:22+00:00",
+			"Mods": [
+				{
+					"Id": "Local.FestivalRescue",
+					"DisplayName": "Festival Rescue",
+					"Type": "Smapi",
+					"RelativePath": "FestivalRescue_1.1.0_source",
+					"Manifest": {
+						"Name": "Festival Rescue",
+						"Description": "Host-side rescue key for farmhands stuck in festivals. Press F9 on the host to end the festival through the game's normal flow so every guest goes home to their own cabin porch.",
+						"Author": "3513498834",
+						"Version": "1.1.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "FestivalRescue.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "Local.FestivalRescue"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342582830,
+				"CategoryId": 3,
+				"Primary": false
+			}
+		},
+		{
+			"Id": 196150,
+			"Type": "Main",
+			"DisplayName": "Festival Rescue 1.1.0",
+			"FileName": "64/34/46/6434467d-d491-4a33-9643-347df9290da4",
+			"Description": "",
+			"Version": "1.1.0",
+			"SizeInBytes": 6935,
+			"Uploaded": "2026-12-21T04:38:10+00:00",
+			"Mods": [
+				{
+					"Id": "Local.FestivalRescue",
+					"DisplayName": "Festival Rescue",
+					"Type": "Smapi",
+					"RelativePath": "FestivalRescue_1.1.0",
+					"Manifest": {
+						"Name": "Festival Rescue",
+						"Description": "Host-side rescue key for farmhands stuck in festivals. Press F9 on the host to end the festival through the game's normal flow so every guest goes home to their own cabin porch.",
+						"Author": "3513498834",
+						"Version": "1.1.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "FestivalRescue.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "Local.FestivalRescue"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342582838,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444119,
+		"UploaderId": 155385043,
+		"CategoryId": 2,
+		"Adult": false
+	}
+}
