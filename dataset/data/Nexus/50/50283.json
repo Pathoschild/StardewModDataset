@@ -3,19 +3,20 @@
 	"Id": 50283,
 	"Name": "Eat  When Low Health",
 	"Author": "Aufhcegak",
-	"Description": "Auto Eat Low Health\n<br />[url=https://github.com/Aufhcegak/AutoEatLowHealth#auto-eat-low-health][/url]\n<br />血量低于阈值时自动弹出进食询问,选择期间无敌。可设置优先吃的食物与无敌帧开关,联机可用。\n<br />[heading]功能[/heading]\n<br />[url=https://github.com/Aufhcegak/AutoEatLowHealth#%E5%8A%9F%E8%83%BD][/url]\n<br />[list]\n<br />[*]低血触发:受到伤害后血量低于阈值(默认 40%)→ 弹窗询问[/*]\n<br />[*]必死保命:必死一击(裸伤害 ≥ 当前血)直接拦截,进入保护[/*]\n<br />[*]连续自动吃:选\"吃!\"/对话中触发/弹窗 3 秒无回应 → 连续吃到血回阈值上或食物吃完[/*]\n<br />[*]弹窗询问:吃!(按优先级) / 我要吃别的... / 不吃[/*]\n<br />[*]自选菜单:打开期间全程无敌,关掉才结束[/*]\n<br />[*]三层兜底:受击前缀(必死) + 受击后缀(低血) + 每帧心跳[/*]\n<br />[*]联机同步:保护用游戏内 buff(NetField 同步),进食无敌用原版 isEating(NetEvent 同步),房主访客一致[/*]\n<br />[*]冷却:两次触发最小间隔(默认 5 秒,防围殴轰炸)[/*]\n<br />[/list]",
+	"Description": "[b]下矿前排好食物顺序。血量低时，提示框会告诉你接下来吃什么、还有几秒，你也能临时换一份。[/b]\n<br />\n<br />Choose your food order before heading underground. At low health, see what you will eat next and how much time is left.\n<br />\n<br />[b]先吃哪一样[/b]\n<br />点背包旁的按钮打开「进食顺序」。在下方选食物加入，在上方点一下移出，右键把它往前挪一格。某种食物吃完后会跳过它。\n<br />\n<br />[b]血量见底时[/b]\n<br />低于设定血量时会出现询问和倒计时。可以选别的食物，或等倒计时结束自动吃。点重置会恢复背包顺序，食物都留在原处。触发阈值和保护选项可以在配置中调整。\n<br />\n<br />[b]Set your food order[/b]\n<br />Use the button beside your inventory. Click a food below to add it, click above to remove it, or right-click to move it up one place. The list skips foods you have run out of.\n<br />\n<br />[b]When health runs low[/b]\n<br />The prompt shows a countdown. Choose a different food or let the timer finish. Reset clears the custom order and leaves all food in your bag. Adjust the threshold and protection options in the configuration.\n<br />\n<br />[b]Windows · 1.2.7[/b]\n<br />低血量提示会显示第一份可用的食物。背包里没有合适的食物时也会告诉你。\n<br />The prompt identifies the first available food and lets you know when nothing suitable is in your bag.\n<br />\n<br />[b]安装与更新 / Installation[/b]\n<br />Stardew Valley 1.6 · [url=https://www.nexusmods.com/stardewvalley/mods/2400]SMAPI 4.0.0+[/url]\n<br />退出游戏并备份存档。把压缩包里的 AutoEatLowHealth 文件夹放进 Mods，更新时保留自己的配置。联机请一起更新。\n<br />Close the game and back up your save. Place the AutoEatLowHealth folder in Mods and keep your own configuration. Use matching versions in co-op.\n<br />\n<br />[url=https://github.com/Aufhcegak/AutoEatLowHealth]GitHub · AutoEatLowHealth[/url]",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/50283",
-	"Version": "1.2.6",
-	"Updated": "2026-12-13T03:50:49+00:00",
+	"Version": "1.2.7",
+	"Updated": "2026-12-22T05:09:10+00:00",
 	"Downloads": [
 		{
-			"Id": 194962,
+			"Id": 196326,
 			"Type": "Main",
-			"DisplayName": "AutoEatLowHealth 1.2.6",
-			"FileName": "d8/91/2f/d8912f0e-0ac2-44da-8de4-acf112f3e4b0",
-			"Version": "1.2.6",
-			"SizeInBytes": 37538,
-			"Uploaded": "2026-12-13T03:50:49+00:00",
+			"DisplayName": "Auto Eat Low Health 1.2.7 - PC",
+			"FileName": "f7/cd/3f/f7cd3f01-0975-42ec-a9f6-cbc9fd5e084c",
+			"Description": "Windows · SMAPI 4.x<br />选择进食顺序，查看下一份食物和倒计时。<br />Set your food order and see the next food and countdown.",
+			"Version": "1.2.7",
+			"SizeInBytes": 34803,
+			"Uploaded": "2026-12-22T05:09:10+00:00",
 			"Mods": [
 				{
 					"Id": "Claude.AutoEatLowHealth",
@@ -26,7 +27,7 @@
 						"Name": "Auto Eat Low Health",
 						"Description": "血量低于阈值时自动弹出进食询问,选择期间无敌。可设置优先吃的食物与无敌帧开关,联机可用。",
 						"Author": "Claude",
-						"Version": "1.2.6",
+						"Version": "1.2.7",
 						"MinimumApiVersion": "4.0.0",
 						"EntryDll": "AutoEatLowHealth.dll",
 						"Dependencies": [],
@@ -36,7 +37,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342581650,
+				"Uid": 5596342583014,
 				"CategoryId": 1,
 				"Primary": true
 			}

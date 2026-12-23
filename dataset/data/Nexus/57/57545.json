@@ -1,0 +1,42 @@
+{
+	"Site": "Nexus",
+	"Id": 57545,
+	"Name": "Stardew CP Key Check",
+	"Author": "ArgosOcCa",
+	"Description": "Content Patcher 2.9.1 has a reported issue where two keys differing only in ASCII letter case can collapse inside a single EditData Entries object. Stardew CP Key Check reports both original keys, the target and zero-based patch index from explicitly supplied JSON files. It accepts ordinary JSON comments and trailing commas.\n<br />\n<br />Extract the utility outside your game. Use Python 3.11+ (standard library only). Run:\n<br />python cp_key_check.py content.json\n<br />python cp_key_check.py examples/collision.json\n<br />\n<br />The included synthetic example gives one finding (patch 0, keys demo/O Example and demo/o Example); removing one key from a test copy gives no findings. Exit 0: no in-scope findings; 1: a potential collision; 2: at least one file not checked. Output is JSON. Do not treat 0 as general compatibility.\n<br />\n<br />Supply relevant included files explicitly. The checker does not follow Include, read external FromFile data, evaluate tokens or conditions, detect exact duplicate or non-ASCII key conflicts, or validate game runtime. It does not repair files. Review each finding and test the actual patch in game.\n<br />\n<br />Evidence: 16/16 unit tests on Windows and Linux; four public source files checked separately (17 Entries objects, zero findings, four injected controls detected). No game tests; no third-party source files included. Source: Content Patcher issue #1197, https://github.com/Pathoschild/StardewMods/issues/1197\n<br />\n<br />Generative AI produced the original utility, tests, translations and description. Not affiliated with Stardew Valley or Content Patcher. EN/RU/DE/ES/ZH guides included; CLI JSON field names English.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57545",
+	"Version": "0.1.0",
+	"Updated": "2026-12-22T23:57:26+00:00",
+	"Downloads": [
+		{
+			"Id": 196475,
+			"Type": "Main",
+			"DisplayName": "Stardew CP Key Check 0.1.0",
+			"FileName": "0f/92/5f/0f925f4d-89ca-4d8c-9636-7c9e83971436",
+			"Description": "",
+			"Version": "0.1.0",
+			"SizeInBytes": 7715,
+			"Uploaded": "2026-12-22T23:57:26+00:00",
+			"Mods": [
+				{
+					"Id": null,
+					"DisplayName": "196475",
+					"Type": "Invalid",
+					"ManifestParseError": "ManifestMissing",
+					"ManifestParseErrorText": "it contains files, but none of them are manifest.json."
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342583163,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444233,
+		"UploaderId": 165784973,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}

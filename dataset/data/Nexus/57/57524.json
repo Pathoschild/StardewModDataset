@@ -1,0 +1,60 @@
+{
+	"Site": "Nexus",
+	"Id": 57524,
+	"Name": "Stardew Valley Guard",
+	"Author": "XNhanh",
+	"Description": "[size=4][color=#ff4d4d][b]⚠ Back up your save first.[/b][/color][/size]\n<br />[color=#ffb347][b]Once you turn a reaction on, this mod changes the shared save.[/b][/color] It can take money back, remove items from chests, reset or wither crops, and with experimental options it can slow machines, stop crops growing, make animals unhappy or collect debt. Detection can be wrong, especially alongside other mods that change money, items or speed, so an honest player could lose progress.\n<br />Start in [b]report-only mode[/b] (the default) for a few sessions and check the log before turning reactions on. Experimental features are more likely to flag honest players.\n<br />If the mod got it wrong, open the Log tab and press [b]Undo[/b], or run [b]svguard undo[/b] in the SMAPI console. Some things can't be restored, such as a crop that was already harvested.\n<br />\n<br />[size=4][b]Description[/b][/size]\n<br />A SMAPI mod for multiplayer Stardew Valley 1.6. It runs on the host, notices when a farmhand is using cheats (CJB Cheats Menu and similar), tells you why, and can optionally undo part of what the cheat did to the shared farm.\n<br />\n<br />Source code and issues: [url=https://github.com/xnhanh/svguard]github.com/xnhanh/svguard[/url] (GPL-3.0)\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[list=1]\n<br />[*]Install [url=https://smapi.io]SMAPI[/url] 4.x if you haven't.[/*]\n<br />[*]Unzip the file into the game's Mods folder, so you get Mods/StardewValleyGuard.[/*]\n<br />[*]Start the game through SMAPI and host a multiplayer farm. Only the host needs the mod.[/*]\n<br />[/list][size=4][b]Main features[/b][/size]\n<br />[list]\n<br />[*]Checks every farmhand twice a second and keeps a suspicion score, with the reason for each point.[/*]\n<br />[*]Notices money, items and Qi Gems from nowhere, speed and teleporting, infinite energy, sudden villager friendship, skill mismatches, and crops growing mid-day.[/*]\n<br />[*]Event log in the settings menu (press ~) with an Undo button.[/*]\n<br />[*]Optional reactions, all off by default: take cheated money back, take cheated items out of chests, reset or wither cheated crops. It never kicks anyone by itself.[/*]\n<br />[/list][size=4][b]Good to know[/b][/size]\n<br />[list]\n<br />[*]Tested in a real game with one host and one farmhand using CJB Cheats Menu: money cheats and taking the money back, speed, energy, friendship, mid-day crop growth, kicking, svguard doctor.[/*]\n<br />[*]Everything else has only been checked by automated tests. The 7 extra detection rules (backpack, house upgrade, instant buildings, auto-watering, tool upgrades, professions, Iridium) are off by default, and the experimental features sit in their own section with a warning.[/*]\n<br />[*]The menu, event log and messages are in English or Vietnamese (Basics → Language: Auto, English or Vietnamese). The svguard doctor and svguard report output and the detailed log files are still Vietnamese only.[/*]\n<br />[*]Use separate wallets if you can. With a shared wallet the per-player money rules switch off.[/*]\n<br />[*]This is a hobby project I work on in my spare time, so updates come whenever I can. Bug reports are welcome: run svguard report and open an issue on GitHub.[/*]\n<br />[/list][size=4][b]Requirements[/b][/size]\n<br />Stardew Valley 1.6 and SMAPI 4.x. No other mods needed.\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />The idea of comparing what the host can see, scoring suspicion and checking SMAPI mod lists was inspired by [url=https://www.nexusmods.com/stardewvalley/mods/51372]Stardew Anti-Cheat[/url] by Olwtelet. Thank you to the author. The code in this project was written independently and is not based on that mod's code.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57524",
+	"Version": "0.1.1",
+	"Updated": "2026-12-22T17:31:52+00:00",
+	"Downloads": [
+		{
+			"Id": 196439,
+			"Type": "Main",
+			"DisplayName": "Stardew Valley Guard",
+			"FileName": "68/ce/89/68ce89bd-3f7a-4f3c-b6d1-a82eb1a44454",
+			"Description": "",
+			"Version": "0.1.1",
+			"SizeInBytes": 216474,
+			"Uploaded": "2026-12-22T17:31:52+00:00",
+			"Mods": [
+				{
+					"Id": "Nhanh.StardewValleyGuard",
+					"DisplayName": "Stardew Valley Guard",
+					"Type": "Smapi",
+					"RelativePath": "StardewValleyGuard",
+					"Manifest": {
+						"Name": "Stardew Valley Guard",
+						"Description": "Host-side anti-cheat for Stardew Valley multiplayer: detects common cheats (e.g. CJB Cheats Menu) and neutralizes their gains in the shared world. All reactions are off by default; it never kicks automatically.",
+						"Author": "Nhanh",
+						"Version": "0.1.1",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "StardewValleyGuard.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "spacechase0.GenericModConfigMenu",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [
+							"GitHub:xnhanh/svguard",
+							"Nexus:57524"
+						],
+						"UniqueId": "Nhanh.StardewValleyGuard"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342583127,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444212,
+		"UploaderId": 295353807,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}
