@@ -1,0 +1,52 @@
+{
+	"Site": "Nexus",
+	"Id": 57600,
+	"Name": "Gangnam Sway",
+	"Author": "AsukaRotelune",
+	"Description": "Description\n<br />把星露谷变成大型《江南 Style》蹦迪现场：按 O 播放/暂停自制 8-bit / Electro 致敬 BGM，农夫、NPC、动物、树、草、房屋、箱子、熔炉/机器、家具、地图、HUD 和时间全部夸张地左右贴地摇摆；按 R 停止并恢复游戏原声。\n<br />⚠️ 内容警告\n<br />本 mod 含非常强烈的左右晃动/倾斜（农夫约 ±52°，整个屏幕的物体、HUD 和时间都在摇）。容易晕动、光敏、或不喜欢强烈晃动的玩家请慎用。按 O 可立即暂停；把 config.json 的 SwayIntensity 调到 0.2–0.4 可大幅减弱；HudSway=false / WorldSway=false 可分别关闭 HUD/世界摇摆。\n<br />操作\n<br />O：开始播放 / 暂停（世界和人物回正）/ 从暂停处继续\n<br />R：停止播放、回正，并恢复当前地点游戏原声\n<br />配置\n<br />首次运行会生成 config.json（包内已带默认值），修改后重进游戏：\n<br />ToggleKey: O\n<br />StopKey: R\n<br />ShowHudMessages: true\n<br />BeatsPerMinute: 132.0\n<br />SwayIntensity: 1.0\n<br />WorldSway: true\n<br />HudSway: true\n<br />SwayIntensity：总幅度；0 = 只放音乐不摇；默认 1.0；上限 2.5；嫌晕建议 0.2–0.4。\n<br />WorldSway：false = 只摇农夫，地面轻震与物体不摇。\n<br />HudSway：false = HUD/菜单保持竖直。\n<br />BeatsPerMinute：当前曲目 132；换歌后按 BPM 调整。\n<br />已知限制\n<br />不摇：地面 Back 层、Flooring 地板路径、墙纸、HUD 左下角消息、鼠标指针；运动模糊/景深未实现。\n<br />地图烘焙的 NPC 房屋/树按图层整体摇（同层同相位），不是每栋独立。\n<br />打开菜单/背包/商店时世界物体暂停（游戏会冻结世界帧），菜单本身仍摇；剧情/事件/对话中继续摇。\n<br />测试环境：Stardew Valley 1.6.15、SMAPI 4.5.2、Windows 11；其他 1.6.x/SMAPI 4.x 和多人游戏未逐一测试。\n<br />如果某个具体可放置物品/草地不动，请反馈物品名/地点和 SMAPI 日志。\n<br />Installation instructions\n<br />安装 SMAPI 4.0+（游戏 1.6.x）。下载地址：https://smapi.io/\n<br />关闭游戏。\n<br />解压下载包，把里面的 GangnamSway 文件夹整个复制到 Stardew Valley&#92;Mods&#92;（最终路径类似 ...&#92;Stardew Valley&#92;Mods&#92;GangnamSway&#92;manifest.json）。\n<br />用 SMAPI 启动游戏，载入存档，进入可操作的主画面后按 O。\n<br />想调整幅度：退出游戏后编辑 Mods&#92;GangnamSway&#92;config.json，再进游戏；或直接在游戏内按 O 暂停。\n<br />Main features\n<br />极端“贴地”摇摆：所有物体绕自身底部支点大幅左右摆，脚/底边贴地；农夫 0.90 rad（约 ±52°）+ 横移 38 px、无 Y 弹跳；NPC 0.55 rad；树/家具 0.22；石头 0.24；箱子 0.20；熔炉/大件 0.24；草 0.18；作物 0.15；房屋 0.09；HUD 0.06 rad + 26 px。\n<br />农夫：行走、砍树、挖矿、挥工具、钓鱼、使用物品时继续摇；过剧情/对话时也摇（剧情会隐藏真实玩家并绘制临时 actor，两者都处理）。\n<br />NPC、宠物、农场动物全部摇。\n<br />树、果树、高草/野草（Grass）、灌木、大石头/树桩、作物/树苗全部摇。\n<br />所有可放置物品：箱子、熔炉、小桶、腌菜罐、蜂房、稻草人、围栏、机器等大件；家具、床、鱼缸、壁炉、桌上的物品。\n<br />农场建筑/主屋；Town 的 NPC 房屋（Buildings/Buildings2 层）、前景树（Front/AlwaysFront）、地图树/树冠（Back2/Back3 层）。\n<br />HUD 也摇：快捷栏、右上角日期/时间、金钱、体力条、状态图标；背包/物品栏/商店等菜单整体倾斜。\n<br />地面只做 ±8 px 轻震，保持竖直，不做整体倾斜。\n<br />打开菜单时世界暂停但菜单仍摇；剧情/事件/对话、砍树挖矿时继续摇。\n<br />可配置：O/R 按键、BPM、总幅度、世界摇摆、HUD 摇摆、是否显示提示消息。\n<br />公开版使用自制 8-bit / Electro 致敬 BGM（87.27 s，132 BPM，Ogg Vorbis，约 -14.5 LUFS），不是 PSY 官方录音。\n<br />Requirements\n<br />Stardew Valley 1.6.x（开发/测试版本：1.6.15）。\n<br />SMAPI 4.0+（测试版本：4.5.2）；SMAPI 自带 Harmony，无需另外安装。\n<br />Windows 11（开发/测试环境）；macOS/Linux 未测试。\n<br />单人游戏；多人游戏未测试（每个客户端需各自安装，未验证同步/兼容）。\n<br />不要求其他 mod；与其他改变地图/渲染的 mod 可能冲突，未做全面兼容性测试。\n<br />Audio, copyright &amp; permissions\n<br />公开版内置 assets/gangnam_style.ogg 是自制 8-bit / Electro 致敬编曲（87.27 s，132 BPM，B 小调，Ogg Vorbis 44.1 kHz 立体声，约 -14.5 LUFS，无削波），不是 PSY 官方录音；由合成源码从零生成，未使用官方录音或第三方采样。\n<br />曲式、旋律、和声与唱词短语借鉴《Gangnam Style》；原曲版权归 PSY / Yoo Gun-hyung / 出版方等权利人所有。本 mod 与 PSY、ConcernedApe、Nexus Mods 均无关联，未获授权或背书。\n<br />本页面/公开下载不包含、不分发 PSY 官方录音；请勿将官方原曲重新打包上传。\n<br />公开版（自制致敬 BGM）可免费用于个人游戏、视频/直播；请注明作者 Fuyu 与 mod 名 GangnamSway，不要商用。\n<br />转载、整合、二次修改请先联系作者并注明来源；不要移除版权/致谢段落。\n<br />Stardew Valley 版权归 ConcernedApe 所有。\n<br />Troubleshooting\n<br />按 O 没反应：确认用 SMAPI 启动、在存档主画面、不在聊天输入；日志应有 GangnamSway ready。\n<br />没声音：检查游戏“音乐音量”，并确认 assets&#92;gangnam_style.ogg 能被 ffmpeg 解码；也可先听 gangnam_style_preview.mp3。\n<br />物体不摇：确认 WorldSway=true、SwayIntensity&gt;0；日志应有 Installed 21 object/HUD sway patches 与 World sway active；出现 Could not patch 会记警告。\n<br />HUD/时间/物品栏不摇：确认 HudSway=true；日志应有 Installed 21；出现 Could not capture 警告请发日志。\n<br />某物品/草地不摇：确认它是可放置物/草/树/建筑；Back 地面层、Flooring、墙纸、HUD 消息、鼠标不摇。带物品名/地点反馈。\n<br />人物不摇：床上/骑乘/游泳/坐椅子时跳过；或 SwayIntensity=0。\n<br />画面边缘露黑/太晕：调低 SwayIntensity；或 HudSway=false、WorldSway=false。\n<br />反馈请附：游戏版本、SMAPI 版本、问题地点/物品、SMAPI 日志最后 50 行。\n<br />Shout outs\n<br />作者：Fuyu。\n<br />灵感来源：B 站整活视频「终结族弹跳 + 车载音乐」与「喝酒后自动播放邦友的酒」。\n<br />感谢：SMAPI、Harmony、Stardew Valley 1.6 的所有开发者与 mod 社区。\n<br />特别感谢 PSY 与《Gangnam Style》带来的快乐；本 mod 为粉丝自制致敬，非官方、未获授权或背书。\n<br />Version\n<br />1.0.0 — 首次公开版：21 个渲染补丁；极端“贴地”幅度；所有可放置物品/草/树/建筑/地图 NPC 房屋/剧情摇摆；自制致敬 BGM。",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57600",
+	"Version": "1",
+	"Updated": "2026-12-23T19:22:31+00:00",
+	"Downloads": [
+		{
+			"Id": 196625,
+			"Type": "Main",
+			"DisplayName": "GangnamSway 1.0.0 Nexus",
+			"FileName": "ca/02/77/ca02777f-6d72-4757-bd73-067440227c37",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 5871757,
+			"Uploaded": "2026-12-23T19:22:31+00:00",
+			"Mods": [
+				{
+					"Id": "fuyu.GangnamSway",
+					"DisplayName": "GangnamSway (江南摇摆)",
+					"Type": "Smapi",
+					"RelativePath": "GangnamSway",
+					"Manifest": {
+						"Name": "GangnamSway (江南摇摆)",
+						"Description": "按 O 播放/暂停《江南Style》致敬BGM：地面轻震，农夫(±52°)/NPC(±32°)/树/草/房屋(含地图NPC房屋/树图层)/石头/箱子/熔炉/所有大件机器/作物/家具极端夸张摇摆，物品栏与时间也摇；砍树挖矿和过剧情时也摇。按 R 停止并恢复原声。",
+						"Author": "Fuyu",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "GangnamSway.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "fuyu.GangnamSway"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342583313,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444288,
+		"UploaderId": 284147348,
+		"CategoryId": 25,
+		"Adult": false
+	}
+}
