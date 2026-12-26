@@ -3,20 +3,20 @@
 	"Id": 50606,
 	"Name": "Genius Watch",
 	"Author": "Aufhcegak",
-	"Description": "[b]Windows · 1.0.3 · English / 简体中文[/b]\n<br />手表、制作配方、定位提示和设置已开放翻译。\n<br />Give a watch to a villager to see their map marker. The item, recipe, messages and settings now support translation.\n<br />\n<br />简体中文读取 i18n/zh.json，其他语言没有译文时显示英文。\n<br />English is in i18n/default.json and Simplified Chinese is in i18n/zh.json. To translate the mod, copy default.json to your language file (for example, fr.json) and edit the values. Keep the keys and placeholders unchanged.\n<br />\n<br />▪\u00A0制作：采集 6 级后次日学会配方（铱锭 2 + 精炼石英 5 + 铁锭 3），等级可在 GMCM 调整。\n<br />▪\u00A0送礼：走原版送礼流程（喜好/品质/生日 8 倍/每周 2 次等规则全部适用）。\n<br />▪\u00A0地图标记：M 键开地图，已送手表的村民位置显示手表小图标；室内显示在建筑门口附近。\n<br />▪\u00A0再送一次同一村民 → 收回标记；名单存玩家 modData，联机各记各的。",
+	"Description": "[b]Windows · 1.0.6 · English / 简体中文[/b]\n<br />同一天返回标题再读档时，手表会重新定位当前村民。与村民同名的宠物或马匹不会再顶替地图上的村民标记。\n<br />Map markers now refresh after a same-day reload. Pets and horses that share a name with a villager no longer take over that villager’s marker.\n<br />\n<br />手表、制作配方、定位提示和设置已开放翻译。\n<br />Give a watch to a villager to see their map marker. The item, recipe, messages and settings now support translation.\n<br />\n<br />简体中文读取 i18n/zh.json，其他语言没有译文时显示英文。\n<br />English is in i18n/default.json and Simplified Chinese is in i18n/zh.json. To translate the mod, copy default.json to your language file (for example, fr.json) and edit the values. Keep the keys and placeholders unchanged.\n<br />\n<br />▪\u00A0制作：采集 6 级后次日学会配方（铱锭 2 + 精炼石英 5 + 铁锭 3），等级可在 GMCM 调整。\n<br />▪\u00A0送礼：走原版送礼流程（喜好/品质/生日 8 倍/每周 2 次等规则全部适用）。\n<br />▪\u00A0地图标记：M 键开地图，已送手表的村民位置显示手表小图标；室内显示在建筑门口附近。\n<br />▪\u00A0再送一次同一村民 → 收回标记；名单存玩家 modData，联机各记各的。",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/50606",
-	"Version": "1.0.3",
-	"Updated": "2026-12-23T04:29:07+00:00",
+	"Version": "1.0.6",
+	"Updated": "2026-12-25T08:08:07+00:00",
 	"Downloads": [
 		{
-			"Id": 196517,
+			"Id": 196921,
 			"Type": "Main",
-			"DisplayName": "Genius Watch 1.0.3 - PC",
-			"FileName": "01/55/ee/0155ee8c-b7a5-41e1-bbab-8c30b173eca6",
-			"Description": "Windows · English / 简体中文 · i18n<br />Give a watch to a villager to see their map marker. The item, recipe, messages and settings now support translation.",
-			"Version": "1.0.3",
-			"SizeInBytes": 26579,
-			"Uploaded": "2026-12-23T04:29:07+00:00",
+			"DisplayName": "Genius Watch 1.0.6 - PC",
+			"FileName": "2c/99/b5/2c99b526-1af5-49c0-a70a-52fc43530182",
+			"Description": "Windows PC · 修复同日读档定位不刷新及同名动物干扰。<br />Fixes stale map markers after reloading and confusion between villagers and pets with matching names.",
+			"Version": "1.0.6",
+			"SizeInBytes": 28899,
+			"Uploaded": "2026-12-25T08:08:07+00:00",
 			"Mods": [
 				{
 					"Id": "xiepe.GeniusWatch",
@@ -27,10 +27,15 @@
 						"Name": "Genius Watch",
 						"Description": "可制作的小天才电话手表:送给村民后打开地图就能实时看到他的位置,再送一只收回标记。配方采集6级(铱锭2+精炼石英5+铁锭3)。",
 						"Author": "xiepe",
-						"Version": "1.0.3",
+						"Version": "1.0.6",
 						"MinimumApiVersion": "4.0.0",
 						"EntryDll": "GeniusWatch.dll",
-						"Dependencies": [],
+						"Dependencies": [
+							{
+								"UniqueId": "spacechase0.GenericModConfigMenu",
+								"IsRequired": false
+							}
+						],
 						"UpdateKeys": [
 							"Nexus:50606"
 						],
@@ -39,7 +44,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342583205,
+				"Uid": 5596342583609,
 				"CategoryId": 1,
 				"Primary": true
 			}

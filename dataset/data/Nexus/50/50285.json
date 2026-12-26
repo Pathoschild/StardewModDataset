@@ -3,10 +3,10 @@
 	"Id": 50285,
 	"Name": "Bidirectional Hopper",
 	"Author": "Aufhcegak",
-	"Description": "[b]Windows · 1.1.2 · English / 简体中文[/b]\n<br />双向漏斗的设置和状态提示已开放翻译。\n<br />Use the hopper to feed machines and collect their output. Settings and status messages now support translation.\n<br />\n<br />简体中文读取 i18n/zh.json，其他语言没有译文时显示英文。\n<br />English is in i18n/default.json and Simplified Chinese is in i18n/zh.json. To translate the mod, copy default.json to your language file (for example, fr.json) and edit the values. Keep the keys and placeholders unchanged.\n<br />\n<br />[list]\n<br />[*][b]向上加料[/b]（原版功能）：从上方漏斗向下方机器投料[/*]\n<br />[*][b]向下送料[/b]：把上方漏斗内的物品送到下方任意容器[/*]\n<br />[*][b]收取产物[/b]：机器加工完成的瞬间，自动把产物收进漏斗[/*]\n<br />[*][b]即时触发[/b]：只在机器完成、玩家交互、或每天早上时执行，不做全局轮询，性能友好[/*]\n<br />[/list]",
+	"Description": "[b]Windows · 1.1.5 · English / 简体中文[/b]\n<br />漏斗会留下尚未孵化的史莱姆蛋。修正碎木机收货状态、部分合堆后的产量统计和转移时的物品归属。\n<br />Hoppers now leave eggs in slime incubators. Fixed wood chipper collection, harvest counts after partial stack merges and item ownership during transfers.\n<br />\n<br />双向漏斗的设置和状态提示已开放翻译。\n<br />Use the hopper to feed machines and collect their output. Settings and status messages now support translation.\n<br />\n<br />简体中文读取 i18n/zh.json，其他语言没有译文时显示英文。\n<br />English is in i18n/default.json and Simplified Chinese is in i18n/zh.json. To translate the mod, copy default.json to your language file (for example, fr.json) and edit the values. Keep the keys and placeholders unchanged.\n<br />\n<br />[list]\n<br />[*][b]向上加料[/b]（原版功能）：从上方漏斗向下方机器投料[/*]\n<br />[*][b]向下送料[/b]：把上方漏斗内的物品送到下方任意容器[/*]\n<br />[*][b]收取产物[/b]：机器加工完成的瞬间，自动把产物收进漏斗[/*]\n<br />[*][b]即时触发[/b]：只在机器完成、玩家交互、或每天早上时执行，不做全局轮询，性能友好[/*]\n<br />[/list]",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/50285",
-	"Version": "1.1.2",
-	"Updated": "2026-12-23T04:28:50+00:00",
+	"Version": "1.1.5",
+	"Updated": "2026-12-25T08:06:40+00:00",
 	"Downloads": [
 		{
 			"Id": 185696,
@@ -44,14 +44,14 @@
 			}
 		},
 		{
-			"Id": 196515,
+			"Id": 196916,
 			"Type": "Main",
-			"DisplayName": "Bidirectional Hopper 1.1.2 - PC",
-			"FileName": "f2/ca/00/f2ca00b4-8e22-4e02-9f73-638662d9772b",
-			"Description": "Windows · English / 简体中文 · i18n<br />Use the hopper to feed machines and collect their output. Settings and status messages now support translation.",
-			"Version": "1.1.2",
-			"SizeInBytes": 29047,
-			"Uploaded": "2026-12-23T04:28:50+00:00",
+			"DisplayName": "Bidirectional Hopper 1.1.5 - PC",
+			"FileName": "08/62/a1/0862a1ce-19da-497c-a742-a446b02e825d",
+			"Description": "Windows PC · 保留孵化中的蛋，修正碎木机和合堆统计。<br />Protects incubating eggs and fixes wood chipper collection and stack counts.",
+			"Version": "1.1.5",
+			"SizeInBytes": 30912,
+			"Uploaded": "2026-12-25T08:06:40+00:00",
 			"Mods": [
 				{
 					"Id": "Claude.BidirectionalHopper",
@@ -62,10 +62,15 @@
 						"Name": "Bidirectional Hopper",
 						"Description": "改造原版自动加料器（Hopper）：除了向上加料，还会把上方漏斗内的物品送到下方任意容器，并把下方机器加工完成的产物收回漏斗。",
 						"Author": "Claude",
-						"Version": "1.1.2",
+						"Version": "1.1.5",
 						"MinimumApiVersion": "4.0.0",
 						"EntryDll": "BidirectionalHopper.dll",
-						"Dependencies": [],
+						"Dependencies": [
+							{
+								"UniqueId": "spacechase0.GenericModConfigMenu",
+								"IsRequired": false
+							}
+						],
 						"UpdateKeys": [
 							"Nexus:50285"
 						],
@@ -74,7 +79,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342583203,
+				"Uid": 5596342583604,
 				"CategoryId": 1,
 				"Primary": true
 			}
