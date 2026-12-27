@@ -3,10 +3,10 @@
 	"Id": 50285,
 	"Name": "Bidirectional Hopper",
 	"Author": "Aufhcegak",
-	"Description": "[b]Windows · 1.1.5 · English / 简体中文[/b]\n<br />漏斗会留下尚未孵化的史莱姆蛋。修正碎木机收货状态、部分合堆后的产量统计和转移时的物品归属。\n<br />Hoppers now leave eggs in slime incubators. Fixed wood chipper collection, harvest counts after partial stack merges and item ownership during transfers.\n<br />\n<br />双向漏斗的设置和状态提示已开放翻译。\n<br />Use the hopper to feed machines and collect their output. Settings and status messages now support translation.\n<br />\n<br />简体中文读取 i18n/zh.json，其他语言没有译文时显示英文。\n<br />English is in i18n/default.json and Simplified Chinese is in i18n/zh.json. To translate the mod, copy default.json to your language file (for example, fr.json) and edit the values. Keep the keys and placeholders unchanged.\n<br />\n<br />[list]\n<br />[*][b]向上加料[/b]（原版功能）：从上方漏斗向下方机器投料[/*]\n<br />[*][b]向下送料[/b]：把上方漏斗内的物品送到下方任意容器[/*]\n<br />[*][b]收取产物[/b]：机器加工完成的瞬间，自动把产物收进漏斗[/*]\n<br />[*][b]即时触发[/b]：只在机器完成、玩家交互、或每天早上时执行，不做全局轮询，性能友好[/*]\n<br />[/list]",
+	"Description": "[b]Windows · 1.1.6 · English / 简体中文[/b]\n<br />漏斗可处理 SVE 黄油搅拌器和绕线机的投料与收取。中断后按原槽位还原原料，避免混批和重复扣料。同时使用小屋主控电脑时，请将电脑一起更新至 1.5.13 或更新版本。\n<br />Feed and collect from SVE Butter Churners and Yarn Spoolers. Interrupted transfers restore the original input slot and keep different batches separate. If you also use Shed Console Computer, update it to 1.5.13 or later so the two mods take turns on the same machine.\n<br />\n<br />同一份 Windows 包可在原版和安装 SVE 的游戏中使用。SVE 为可选扩展，需另行安装。\n<br />The same Windows download works with or without Stardew Valley Expanded. SVE is optional and available separately.\n<br />\n<br />[b]上一版 / Previous update · 1.1.5[/b]\n<br />漏斗会留下尚未孵化的史莱姆蛋。修正碎木机收货状态、部分合堆后的产量统计和转移时的物品归属。\n<br />Hoppers now leave eggs in slime incubators. Fixed wood chipper collection, harvest counts after partial stack merges and item ownership during transfers.\n<br />\n<br />双向漏斗的设置和状态提示已开放翻译。\n<br />Use the hopper to feed machines and collect their output. Settings and status messages now support translation.\n<br />\n<br />简体中文读取 i18n/zh.json，其他语言没有译文时显示英文。\n<br />English is in i18n/default.json and Simplified Chinese is in i18n/zh.json. To translate the mod, copy default.json to your language file (for example, fr.json) and edit the values. Keep the keys and placeholders unchanged.\n<br />\n<br />[list]\n<br />[*][b]向上加料[/b]（原版功能）：从上方漏斗向下方机器投料[/*]\n<br />[*][b]向下送料[/b]：把上方漏斗内的物品送到下方任意容器[/*]\n<br />[*][b]收取产物[/b]：机器加工完成的瞬间，自动把产物收进漏斗[/*]\n<br />[*][b]即时触发[/b]：只在机器完成、玩家交互、或每天早上时执行，不做全局轮询，性能友好[/*]\n<br />[/list]",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/50285",
-	"Version": "1.1.5",
-	"Updated": "2026-12-25T08:06:40+00:00",
+	"Version": "1.1.6",
+	"Updated": "2026-12-26T06:02:23+00:00",
 	"Downloads": [
 		{
 			"Id": 185696,
@@ -44,14 +44,14 @@
 			}
 		},
 		{
-			"Id": 196916,
+			"Id": 197134,
 			"Type": "Main",
-			"DisplayName": "Bidirectional Hopper 1.1.5 - PC",
-			"FileName": "08/62/a1/0862a1ce-19da-497c-a742-a446b02e825d",
-			"Description": "Windows PC · 保留孵化中的蛋，修正碎木机和合堆统计。<br />Protects incubating eggs and fixes wood chipper collection and stack counts.",
-			"Version": "1.1.5",
-			"SizeInBytes": 30912,
-			"Uploaded": "2026-12-25T08:06:40+00:00",
+			"DisplayName": "Bidirectional Hopper 1.1.6 - PC",
+			"FileName": "b4/64/72/b4647218-4168-43c0-b31b-020e21eb9a17",
+			"Description": "Windows PC · SVE 可选 / SVE optional<br />修复重复扣料和混批。与小屋电脑同用时请同步升级。<br />Fixes duplicate deductions and mixed batches. Update Shed Console Computer too if installed.",
+			"Version": "1.1.6",
+			"SizeInBytes": 32844,
+			"Uploaded": "2026-12-26T06:02:23+00:00",
 			"Mods": [
 				{
 					"Id": "Claude.BidirectionalHopper",
@@ -62,7 +62,7 @@
 						"Name": "Bidirectional Hopper",
 						"Description": "改造原版自动加料器（Hopper）：除了向上加料，还会把上方漏斗内的物品送到下方任意容器，并把下方机器加工完成的产物收回漏斗。",
 						"Author": "Claude",
-						"Version": "1.1.5",
+						"Version": "1.1.6",
 						"MinimumApiVersion": "4.0.0",
 						"EntryDll": "BidirectionalHopper.dll",
 						"Dependencies": [
@@ -79,7 +79,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342583604,
+				"Uid": 5596342583822,
 				"CategoryId": 1,
 				"Primary": true
 			}
