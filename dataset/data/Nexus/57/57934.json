@@ -1,0 +1,53 @@
+{
+	"Site": "Nexus",
+	"Id": 57934,
+	"Name": "SmartMasteryPerfectionTracker",
+	"Author": "MisterMeexX",
+	"Description": "[size=5][b]Smart 1.6 Mastery &amp; Perfection Checklist + Auto-Tracker[/b][/size]\n<br />\n<br />[i]A clean, conflict-free SMAPI 4.x live tracker for Stardew Valley 1.6+ — Vanilla, SVE, Ridgeside Village &amp; Content Mods[/i]\n<br />\n<br />[size=4][b]Overview[/b][/size]\n<br />\n<br />\n<br />\n<br />Smart 1.6 Mastery &amp; Perfection Checklist + Auto-Tracker dynamically reads Stardew Valley 1.6's live game tables (Game1, DataLoader, ItemRegistry) to track every single Perfection requirement and 1.6 Mastery goal in real time — with zero hardcoded item lists, zero Harmony patches, and zero writes to your save file.\n<br />Whether you play pure Vanilla or heavily modded saves with Stardew Valley Expanded (SVE), Ridgeside Village, East Scarp, or custom crop/fish/recipe packs, every missing item, unlearned recipe, custom fish, and modded NPC is automatically discovered and displayed in your game's language.\n<br />\n<br />\n<br />[size=4][b]Key Features[/b][/size]\n<br />[list]\n<br />[]Full Dynamic Perfection &amp; 1.6 Mastery Scanner: Tracks all 11 live categories directly from official 1.6 data tables (Shipping, Cooking, Crafting, Fishing, Museum, Monster Slayer Goals, Friendship, Golden Walnuts, Obelisks, Golden Clock, 1.6 Mastery Pillars &amp; 1.6 Skill/Power Books).[]Smart Storage &amp; Ingredient Auto-Scanner: Automatically checks your Player Inventory, Farmhouse Fridge &amp; Mini-Fridges, Ginger Island Farmhouse Fridge &amp; Mini-Fridges, and Chests adjacent to Workbenches (deduplicated so shared chests are never double-counted). Immediately see which missing recipes you have ingredients for right now — including category ingredients like Any Egg, Any Milk, or Any Fish.[]Killer Filter — \"Available Today\": One click (or Y on controller) filters your checklist to show ONLY missing goals you can accomplish right now based on the current season, current weather (Sun, Rain, Storm, 1.6 Green Rain), current time of day, unlocked regions, and ingredients currently in your fridges/chests.[]Compact HUD Pin Tracker (Up to 5 Goals): Pin up to 5 priority goals directly from the checklist to a clean, Stardew-styled mini-tracker anchored to your preferred screen corner. Updates automatically as you finish goals and can be toggled anytime (Shift + F8 by default).[]Full Controller, Steam Deck &amp; Scalable UI Support: Built natively on Stardew's IClickableMenu and Game1.uiViewport with full component snapping, smooth right-stick scrolling, Steam Deck (1280x800) to 4K dynamic scaling, and custom OverlayScale / TrackerHudScale sliders in config.json &amp; GMCM.[]All 12 Official Stardew Valley Languages: Complete SMAPI i18n translations for English, German (Deutsch), Spanish (Español), Portuguese (Português), Russian (Русский), Simplified Chinese (中文), Japanese (日本語), Korean (한국어), French (Français), Italian (Italiano), Turkish (Türkçe), and Hungarian (Magyar) — plus localized item, fish, recipe, and NPC names pulled directly from ItemRegistry and NPC.displayName.[/list][size=4][b]Controls &amp; Hotkeys[/b][/size]\n<br />\n<br />[list]\n<br />[]F8 / R3 (Right Stick Click) / LB + RB: Open / Close Checklist Overlay (configurable)[]Shift + F8 / LT + R3: Toggle HUD Pin Tracker[]LB / RB: Switch Category Tabs[]LT / RT: Page Up / Page Down[]D-Pad / Left Stick / Right Stick: Navigate Rows, Overview Cards &amp; Smooth Scroll[]A: Pin / Unpin Goal, Jump to Category, or Open On-Screen Keyboard in Search[]X: Toggle \"Missing Only\"[]Y: Toggle \"Available Today\"\n<br />[*][b]B:[/b] Close Overlay[/*]\n<br />[/list][size=4][b]Strict Compatibility, Spoiler-Safe &amp; Anti-Crash Architecture[/b][/size]\n<br />\n<br />[list]\n<br />[]Joja &amp; Fizz Perfection Waiver Guard: Detects Joja Community Development status and counts purchased 1.6 Fizz Perfection Waivers (+1% each) alongside Utility.percentGameComplete() so your Perfection score always matches the game.[]Spoiler-Safe Mode (HideLockedEndgameTabs = true): Enabled by default (configurable in config.json &amp; GMCM). Keeps Ginger Island and 1.6 Mastery Cave details safely hidden behind spoiler-free unlock hints until you unlock them on your save.[]Exclude Non-Perfection Mod Items: Respects ExcludeFromShippingCollection, ExcludeFromFishingCollection, and official 1.6 metadata so debug or unobtainable items from content mods never pollute your checklist.[]Multiplayer &amp; Split-Screen Safe: Guards every hook with Context.IsWorldReady, isolates per-player state with PerScreen, separates Host/World shared progress (Obelisks, Golden Clock, Golden Walnuts, Fizz Waivers) from local farmhand progress, and prevents HUD overlap in Split-Screen.[]Null-Safe ItemRegistry Guard: Uses ItemRegistry.GetDataOrErrorItem exclusively for all sprites and names so broken or sprite-less mod items can never cause a crash.[]100% Save-Safe &amp; Zero FPS Impact: Never writes anything into your save file (safe to install or remove at any time). Uses event-driven dirty-flag caching instead of per-frame scanning for 0 FPS overhead.\n<br />[*][b]Optional Generic Mod Config Menu (GMCM) Support:[/b] Configure hotkeys, Spoiler-Safe Mode, UI scales, HUD corner/offsets, and filter defaults directly in-game (translated in all 12 languages).[/*]\n<br />[/list][size=4][b]Requirements[/b][/size]\n<br />\n<br />[list]\n<br />[]Stardew Valley 1.6.0+ (tested against 1.6.15)[]SMAPI 4.0.0+\n<br />[*]Optional: Generic Mod Config Menu (for in-game settings)[/*]\n<br />[/list][size=4][b]Installation[/b][/size]\n<br />[list=1]\n<br />[]Install the latest version of SMAPI 4.x.[]Download and unzip SmartMasteryPerfectionTracker into your Stardew Valley/Mods folder.\n<br />[*]Launch the game via SMAPI and press F8 (or R3 on controller) once your save is loaded![/*]\n<br />[/list][size=4][b]Compatibility &amp; FAQ[/b][/size]\n<br />\n<br />\n<br />[b]Q: Does this work with Stardew Valley Expanded, Ridgeside Village, East Scarp, and Cornucopia?[/b]\n<br />A: Yes! Everything is read dynamically from 1.6's DataLoader and ItemRegistry tables, with zero Harmony patches and full support for ExcludeFromShippingCollection, ExcludeFromFishingCollection, and CharacterData.PerfectionScore.\n<br />[b]Q: Is it safe to add or remove mid-playthrough?[/b]\n<br />A: 100% yes. This mod never writes custom data to your save file. Pinned goals are stored solely inside the mod's own local folder.\n<br />[b]Q: Why are the Island &amp; 1.6 Mastery tabs hidden on my early-game farm?[/b]\n<br />A: Spoiler-Safe Mode (HideLockedEndgameTabs) is enabled by default so endgame content isn't spoiled. They unlock automatically as you progress, or you can toggle Spoiler-Safe Mode off anytime in config.json or Generic Mod Config Menu.\n<br />\n<br />\n<br />[size=4][b]Enjoying the Mod?[/b][/size]\n<br />\n<br />If Smart 1.6 Mastery &amp; Perfection Checklist + Auto-Tracker helps you on your journey to 100% True Perfection, please consider coming back after 15 minutes to click the Endorse button — it takes just one click and helps other farmers discover the mod. Thank you and happy farming!\n<br />[center][/center]\n<br />",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57934",
+	"Version": "1",
+	"Updated": "2026-12-27T18:59:42+00:00",
+	"Downloads": [
+		{
+			"Id": 197450,
+			"Type": "Main",
+			"DisplayName": "SmartMasteryPerfectionTracker 1.0.0",
+			"FileName": "1a/05/4c/1a054c39-eb1b-4fa8-ae6d-c7b8c08ff7b9",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 133263,
+			"Uploaded": "2026-12-27T18:59:42+00:00",
+			"Mods": [
+				{
+					"Id": "SmartModSuite.SmartMasteryPerfectionTracker",
+					"DisplayName": "Smart 1.6 Mastery & Perfection Checklist + Auto-Tracker",
+					"Type": "Smapi",
+					"RelativePath": "SmartMasteryPerfectionTracker",
+					"Manifest": {
+						"Name": "Smart 1.6 Mastery & Perfection Checklist + Auto-Tracker",
+						"Description": "Dynamic Perfection & 1.6 Mastery tracker with Available Today filter, fridge/workbench ingredient scanner, HUD Pin Tracker, Spoiler-Safe mode, full controller support, and 12 official languages.",
+						"Author": "SmartModSuite",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"MinimumGameVersion": "1.6.0",
+						"EntryDll": "SmartMasteryPerfectionTracker.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "SmartModSuite.SmartMasteryPerfectionTracker"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584138,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444622,
+		"UploaderId": 47406838,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}

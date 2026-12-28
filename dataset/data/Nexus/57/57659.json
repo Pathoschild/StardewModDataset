@@ -4,20 +4,20 @@
 	"Name": "MapSuite",
 	"Author": "muchlach",
 	"AuthorLabel": "BGC",
-	"Description": "[b]MapSuite[/b] is an all-in-one interactive map and minimap overhaul for Stardew Valley 1.6.\n<br />\n<br />[b]Key Features:[/b]\n<br />[list]\n<br />[*][b]Zoomable &amp; Pannable World Map:[/b] Smooth scroll-wheel zoom (1.0x–3.5x) and click-and-drag panning across vanilla and modded maps (including Stardew Valley Expanded &amp; NPC Map Locations).[/*]\n<br />[*][b]Locked Category Map Labels:[/b] Crisp Stardew parchment labels with pixel-art category icons (Home, Shop, Nature, Landmark) that stay locked to their buildings at every zoom level.[/*]\n<br />[*][b]Unified Location Info Panel:[/b] Attached flush to the map edge with hybrid hover preview and persistent click-to-select — displays opening hours, live villagers present, and active quests, with an expand/collapse [-] toggle.[/*]\n<br />[*][b]NPC Hover &amp; Selected States:[/b] Hovering any villager shows a golden halo and name tag; clicking locks a sky-blue selection ring that persists even after closing and reopening the map.[/*]\n<br />[*][b]Live Outdoor &amp; Resizable Interior Minimap:[/b] Automatically switches between a scrolling outdoor minimap and a live top-down interior floorplan (showing furniture, objects, players, and NPCs). Drag to reposition, drag the corner grip to resize, or click to open a smooth animated centered popup window.[/*]\n<br />[*][b]Singleplayer &amp; Co-op (P1–P8) Player Pointers:[/b] Crisp circular portrait rings on both the World Map and live minimap — Gold ring for Player 1 and distinct color-coded numbered badges (P1–P8: Gold, Blue, Red, Green, Purple, Orange, Pink, White) for every co-op player, plus full tracking across modded areas like Aurora Vineyard and Stardew Valley Expanded.[/*]\n<br />[*][b]Active &amp; Completed Quest Markers:[/b] Bobbing gold exclamation (!) and green checkmark (✓) markers pinpoint active and ready-to-turn-in quests on both the World Map and minimap.[/*]\n<br />[*][b]Expandable Map Guide &amp; Pinpoints:[/b] Press [b]G[/b] for the Map Guide legend, [b]Middle-Click[/b] or [b]P[/b] to pinpoint any location or NPC, and configure everything in [b]Generic Mod Config Menu[/b] (including Auto-Zoom on Open Map, zoom levels, and keybinds).[/*]\n<br />[/list][b]Default Keybinds:[/b]\n<br />[list]\n<br />[*][b]Scroll Wheel / + / -[/b] — Zoom World Map[/*]\n<br />[*][b]Drag[/b] — Pan Map[/*]\n<br />[*][b]Middle-Click / P[/b] — Set or clear pinpoint[/*]\n<br />[*][b]C[/b] — Center on player[/*]\n<br />[*][b]L[/b] — Toggle map labels[/*]\n<br />[*][b]G[/b] — Toggle Map Guide[/*]\n<br />[*][b]R[/b] — Reset zoom[/*]\n<br />[*][b]F7[/b] — Toggle HUD minimap[/*]\n<br />[/list]",
+	"Description": "MapSuite is an interactive World Map and Minimap overhaul for Stardew Valley 1.6 (SMAPI). It dynamically detects your current location, adapts to any vanilla or custom expansion map layout, and keeps your map labels, NPCs, Active Quests, pinpoints, and player markers accurately synchronized at every zoom level.\n<br />\n<br />[b][size=4]Key Features[/size][/b]\n<br />[list]\n<br />[*][b]Universal Map Detection:[/b] Automatically detects your current location, map dimensions, boundaries, and coordinate system without manual configuration.[/*]\n<br />[*][b]Live Caves, Mines &amp; Unmapped Expansions in Main Map:[/b] Opening the map inside Caves, the Mines, Skull Cavern, Volcano Dungeon, Sewers, or standalone expansions without a WorldMap region renders the actual live map with full zooming, dragging, player position, NPCs, and exit labels instead of defaulting to Pelican Town.[/*]\n<br />[*][b]Indoor-Only Extra Minimap:[/b] Fixed left-side Extra Minimap displays live top-down interior floorplans for actual indoor buildings (houses, shops, clinics, saloons, inns, sheds, barns) and cleanly shows Outdoors / Cave / Mine status when outside buildings.[/*]\n<br />[*][b]Smooth In-Frame Zoom &amp; Drag:[/b] Zoom and pan smoothly inside every map's wooden frame with strict clipping, keeping all UI panels (Extra Minimap, Map Guide, Extra List, Legend, and Close button) locked in place.[/*]\n<br />[*][b]Crisp Pixel-Art Map Icons:[/b] High-visibility 18x18 pixel-art icons for Home, Shop, Nature, Landmark, You Are Here, Co-op Players, Pinpoint, Active Quest, Quest Complete, and House/Building across map labels and the Map Guide.[/*]\n<br />[*][b]Smart Active Quest Markers:[/b] Quest markers stay locked to their real map coordinates and automatically group co-located targets into a clean marker with a count badge, splitting back into individual markers as you zoom in.[/*]\n<br />[*][b]Interactive Hover &amp; Click Selection:[/b] Hover or click any location label or NPC to view details, villagers present, and active quests in the docked Extra List panel.[/*]\n<br />[*][b]Multiplayer Ready:[/b] Color-coded P1–P8 circular player rings on both the World Map and Minimap.[/*]\n<br />[/list]\n<br />[b][size=4]Supported Map Mod Expansions[/size][/b]\n<br />MapSuite automatically detects and adapts to vanilla maps and installed expansion mods, including:\n<br />[list]\n<br />[*][b]Stardew Valley (Vanilla)[/b] — Pelican Town, Farm, Cindersap Forest, Mountain, Beach, Desert, Ginger Island, Caves, Mines, Skull Cavern, and Volcano Dungeon[/*]\n<br />[*][b]Stardew Valley Expanded (SVE)[/b][/*]\n<br />[*][b]East Scarp (Remastered)[/b][/*]\n<br />[*][b]Ridgeside Village[/b][/*]\n<br />[*][b]Sunberry Village[/b][/*]\n<br />[*][b]Red Panda Bazaar[/b][/*]\n<br />[*][b]Sword &amp; Sorcery[/b][/*]\n<br />[*][b]Timberline Falls[/b][/*]\n<br />[*][b]Cape Stardew[/b][/*]\n<br />[*][b]Central Station[/b][/*]\n<br />[*][b]To The Moon[/b][/*]\n<br />[*][b]Ginger Island Extra Locations (Redux)[/b][/*]\n<br />[*][b]Additional Custom Map Expansions[/b] — Automatically detected via Stardew Valley 1.6 Data/WorldMap and live location map data[/*]\n<br />[/list]\n<br />[b][size=4]Installation[/size][/b]\n<br />[list=1]\n<br />[*]Install [b]SMAPI 4.0.0+[/b] for Stardew Valley 1.6.[/*]\n<br />[*]Extract the [b]MapSuite[/b] folder into your\n<br />[code]Stardew Valley/Mods[/code]directory.[/*]\n<br />[*]Launch the game through SMAPI.[/*]\n<br />[/list]",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57659",
-	"Version": "2.2.0",
-	"Updated": "2026-12-25T20:25:26+00:00",
+	"Version": "2.3.0",
+	"Updated": "2026-12-27T11:10:31+00:00",
 	"Downloads": [
 		{
-			"Id": 197063,
+			"Id": 197395,
 			"Type": "Main",
 			"DisplayName": "MapSuite",
-			"FileName": "84/6a/14/846a1488-8a92-4537-b315-f1242ae3e96c",
-			"Description": "MapSuite v2.2.0 for Stardew Valley 1.6. Fixes duplicate farm labels, removes extra vanilla player head behind P1 ring, locks minimap quest markers to true world locations, removes off-map ghost NPCs, and refines click-to-select vs hover highlighting.",
-			"Version": "2.2.0",
-			"SizeInBytes": 44537,
-			"Uploaded": "2026-12-25T20:25:26+00:00",
+			"FileName": "f9/32/ec/f932ecb1-06f3-4f55-ac83-2916a4aa5ff1",
+			"Description": "Universal map detection for vanilla &amp; custom map expansions, live Main Map for Caves/Mines/Skull Cavern/unmapped expansions, indoor-only Extra Minimap, crisp 18x18 pixel-art map icons, clustered Active Quest markers, and smooth in-frame zoom &amp; drag.",
+			"Version": "2.3.0",
+			"SizeInBytes": 54102,
+			"Uploaded": "2026-12-27T11:10:31+00:00",
 			"Mods": [
 				{
 					"Id": "muchlach.MapSuite",
@@ -26,9 +26,9 @@
 					"RelativePath": "MapSuite",
 					"Manifest": {
 						"Name": "MapSuite",
-						"Description": "Interactive Stardew Valley map & minimap suite: zoomable/pannable World Map, locked category labels, live outdoor & resizable interior floorplan minimap, hybrid hover/click location info panel, NPC states, quest markers, and Map Guide.",
+						"Description": "Interactive Stardew Valley map & minimap suite: universal map detection across vanilla & custom expansions, zoomable/pannable World Map, live Caves/Mines/Skull Cavern maps, indoor-only Extra Minimap, crisp pixel-art icons, clustered Active Quest markers, NPC tracking, and Map Guide.",
 						"Author": "muchlach",
-						"Version": "2.2.0",
+						"Version": "2.3.0",
 						"MinimumApiVersion": "4.0.0",
 						"EntryDll": "MapLabels.dll",
 						"Dependencies": [],
@@ -40,7 +40,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342583751,
+				"Uid": 5596342584083,
 				"CategoryId": 1,
 				"Primary": true
 			}

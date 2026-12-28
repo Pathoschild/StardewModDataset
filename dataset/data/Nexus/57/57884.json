@@ -1,0 +1,59 @@
+{
+	"Site": "Nexus",
+	"Id": 57884,
+	"Name": "Farm Preview Save Migrator",
+	"Author": "juyfvn74996",
+	"Description": "[b]Farm Preview Save Migrator[/b] is a companion mod for [url=https://www.nexusmods.com/stardewvalley/mods/49993]Farm Preview[/url].\n<br />\n<br />When Farm Preview converts replacement farm packs into standalone custom farms, existing saves still record a vanilla farm layout (0-7). They load the vanilla map instead and placed objects, crops and buildings become misaligned. This mod detects those saves, lists the converted farms that originally matched your save, scores how well your placed objects fit each candidate map, and switches the farm type after you confirm — with an automatic save backup.\n<br />\n<br />[b]中文简介[/b]：Farm Preview 把替换农场包转换成独立农场后，老存档里仍记录着原版农场布局，打开后地图会恢复成原版并出现大量错位。本模组会列出原本对应该存档的转换农场、给出冲突评分，确认后按与 SMAPI set_farm_type 相同的方式切换农场类型，并在迁移前自动备份存档。\n<br />\n<br />[line]\n<br />\n<br />[b]Features[/b]\n<br />[list]\n<br />[*]Finds only the Farm Preview custom farms whose original layout matches the save (0-7).[/*]\n<br />[*]Compatibility scoring: projects your existing objects, terrain features and buildings onto each candidate map and marks the best one.[/*]\n<br />[*]Native-looking confirmation menu (English / Chinese, follows game language).[/*]\n<br />[*]Automatic backup to [i]Mods/FarmPreviewSaveMigrator/backups/[/i] before migration.[/*]\n<br />[*]Configurable via Generic Mod Config Menu: hotkey, auto-prompt, auto-migrate, backup, scoring, language.[/*]\n<br />[*]Console commands: fp_migrate_status / fp_migrate / fp_migrate_prompt.[/*]\n<br />[/list]\n<br />[b]How to use[/b]\n<br />[list=1]\n<br />[*]Install [url=https://www.nexusmods.com/stardewvalley/mods/49993]Farm Preview[/url] and keep its \"convert replacement packs to custom farms\" option enabled.[/*]\n<br />[*]Load the old save. The migration menu opens automatically (press F8 to open/close it manually).[/*]\n<br />[*]Pick the recommended farm and click [b]Migrate[/b].[/*]\n<br />[*]Sleep once to save, then restart and verify.[/*]\n<br />[/list]\n<br />[b]Chinese / 使用方法[/b]\n<br />[list=1]\n<br />[*]先安装 Farm Preview，保持替换农场转换开启。[/*]\n<br />[*]载入出现错位的老存档，菜单会自动弹出（按 F8 可手动开关）。[/*]\n<br />[*]选择推荐的农场，点「迁移到此农场」。[/*]\n<br />[*]睡一觉保存后重启确认。[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[b]Requirements[/b]\n<br />[list]\n<br />[*]Stardew Valley 1.6+[/*]\n<br />[*]SMAPI 4.0+[/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/49993]Farm Preview[/url] (required)[/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url] (optional, for in-game settings)[/*]\n<br />[/list]\n<br />[b]Notes[/b]\n<br />[list]\n<br />[*]Only the map changes; placed objects stay at their coordinates and are not moved.[/*]\n<br />[*]Keep the replacement pack's option setting (config.json) the same as when the save was created, otherwise the generated map details may differ.[/*]\n<br />[*]Content Patcher edits to data (e.g. Data/Events) are not part of the converted custom farm, so some custom events may differ.[/*]\n<br />[/list]\n<br />[b]Credits[/b]\n<br />[list]\n<br />[*]Farm Preview by MooncakeFU / Codex[/*]\n<br />[*]SMAPI by Pathoschild[/*]\n<br />[*]Generic Mod Config Menu by spacechase0[/*]\n<br />[/list]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57884",
+	"Version": "1.08",
+	"Updated": "2026-12-27T04:30:44+00:00",
+	"Downloads": [
+		{
+			"Id": 197356,
+			"Type": "Main",
+			"DisplayName": "FarmPreviewSaveMigrator",
+			"FileName": "f9/f3/4c/f9f34c77-2cfc-4f03-9914-d1319a9c5b5c",
+			"Description": "",
+			"Version": "1.09",
+			"SizeInBytes": 25955,
+			"Uploaded": "2026-12-27T04:30:44+00:00",
+			"Mods": [
+				{
+					"Id": "WorkBuddy.FarmPreviewSaveMigrator",
+					"DisplayName": "Farm Preview Save Migrator",
+					"Type": "Smapi",
+					"RelativePath": "FarmPreviewSaveMigrator",
+					"Manifest": {
+						"Name": "Farm Preview Save Migrator",
+						"Description": "Migrates existing saves that used replacement farm packs to the standalone farm types created by Farm Preview. 将仍使用原版农场布局的老存档迁移到 Farm Preview 转换出的独立农场类型。",
+						"Author": "juyfvn74996",
+						"Version": "1.0.9",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "FarmPreviewSaveMigrator.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "Codex.FarmPreview",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [
+							"Nexus:57884"
+						],
+						"UniqueId": "WorkBuddy.FarmPreviewSaveMigrator"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584044,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444572,
+		"UploaderId": 214317678,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}

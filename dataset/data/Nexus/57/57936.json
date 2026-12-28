@@ -1,0 +1,54 @@
+{
+	"Site": "Nexus",
+	"Id": 57936,
+	"Name": "Start SMAPI Minimized - Automatically hide the console",
+	"Author": "tinnetju",
+	"Description": "[size=4][b]Description[/b][/size]\n<br />Start modded Stardew Valley from the couch. The SMAPI console minimizes itself, so the game gets the focus and your controller works right away.\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[list=1]\n<br />[*]Install SMAPI.[/*]\n<br />[*]Unzip this mod into your Stardew Valley/Mods folder, or install it with a mod manager.[/*]\n<br />[*]Start the game as you always do.[/*]\n<br />[/list]\n<br />[size=4][b]Main features[/b][/size]\n<br />[list]\n<br />[*]Minimizes the SMAPI console to your taskbar. The log file is written as usual.[/*]\n<br />[*]Gives the focus to the game if the console had it.[/*]\n<br />[*]Brings the console back if the game closes with an error, so you can read what went wrong.[/*]\n<br />[*]Works with Windows Terminal and with the classic console.[/*]\n<br />[*]You choose how long the console stays visible.[/*]\n<br />[/list]\n<br />[b]Choose when it minimizes[/b]\n<br />By default the console stays visible for 5 seconds after the mod is loaded.\n<br />Change [i]DelaySeconds[/i] in config.json (after loading the mod at least once), or use Generic Mod Config Menu:\n<br />[list]\n<br />[*][b]5[/b] (default): the console minimizes 5 seconds after the mod is loaded (recommended).[/*]\n<br />[*][b]0[/b]: the console minimizes as soon as possible. With a (very large) mod list this can make the game crash at startup. If that happens, go back to 5 or higher.[/*]\n<br />[*]Any other number of seconds works too.[/*]\n<br />[/list]I tested this with a very large mod list. With 0 the game sometimes crashed at startup, 1-5 it never did. If it crashes for you with 5, please let me know and I will adjust the default.\n<br />\n<br />[b]Why do I still see the console for a moment with 0?[/b]\n<br />A mod can only do something once SMAPI has loaded it. SMAPI opens its console first and then loads your mods, so the console is always visible for the first few seconds. How long depends on your PC and your number of mods.\n<br />\n<br />[b]How is this different from the alternatives, using a launcher or a script?[/b]\n<br />This is a normal mod that runs inside SMAPI. The alternatives (I could find on Nexus) use a launcher that starts SMAPI with a hidden window, so you have to change how you start the game OR use a script that hides it which only works for specific OS's or software versions (and is even potentially identified as a virus, warned by the mods itself). You keep starting the game the same way, the console stays in your taskbar and\u00A0it comes back by itself if the game closes with an error.\n<br />\n<br />[b]How does it work?[/b]\n<br />SMAPI runs inside Windows Terminal. A program that asks for its own console window there gets a hidden stand-in. This mod looks up the real Windows Terminal window and minimizes that one. If you use the classic console, it simply minimizes that window.\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[list]\n<br />[*]Windows (7/10/11 and up I assume)[/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/2400]SMAPI[/url] 4.0.0 or later[/*]\n<br />[*]Optional: [url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url], to change the setting in the game[/*]\n<br />[/list]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57936",
+	"Version": "1.0.1",
+	"Updated": "2026-12-27T23:00:45+00:00",
+	"Downloads": [
+		{
+			"Id": 197481,
+			"Type": "Main",
+			"DisplayName": "HideSmapiConsole 1.0.1",
+			"FileName": "56/8b/89/568b890b-e786-434f-a051-acafea62a1a8",
+			"Description": "",
+			"Version": "1.0.1",
+			"SizeInBytes": 5128,
+			"Uploaded": "2026-12-27T23:00:45+00:00",
+			"Mods": [
+				{
+					"Id": "tinnetju.HideSmapiConsole",
+					"DisplayName": "Start SMAPI Console Minimized",
+					"Type": "Smapi",
+					"RelativePath": "HideSmapiConsole",
+					"Manifest": {
+						"Name": "Start SMAPI Console Minimized",
+						"Description": "Minimizes the SMAPI console at startup, so Stardew Valley gets the focus. Brings it back if the game crashes.",
+						"Author": "tinnetju",
+						"Version": "1.0.1",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "HideSmapiConsole.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:57936"
+						],
+						"UniqueId": "tinnetju.HideSmapiConsole"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584169,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444624,
+		"UploaderId": 5031888,
+		"CategoryId": 2,
+		"Adult": false
+	}
+}
