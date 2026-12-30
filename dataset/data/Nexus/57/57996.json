@@ -1,0 +1,54 @@
+{
+	"Site": "Nexus",
+	"Id": 57996,
+	"Name": "Uncrafting Mod",
+	"Author": "Malteusa",
+	"Description": "[b][size=4]Description[/size][/b]\n<br />Adds an Uncrafting Menu that can uncraft (almost) any craftable item.\n<br />\n<br />[size=1][i][font=Comic Sans MS]A \"[url=https://stardewvalleywiki.com/Deconstructor]Deconstructor[/url]\"...?\n<br />What's that ?[/font]\n<br />[/i][/size]\u00A0\n<br />Crafted too many chests? More paths, fences or torches than you need?\n<br />One too many Crystalariums from the Skull Caverns?\n<br />Or you ever wanted to:\n<br />[i]Un-Smoke a fish?[/i]\n<br />[i]Un-Bake a cake?[/i]\n<br />[i]Un-Ferment wine?[/i]\n<br />[i]Age-Regress roe?[/i]\n<br />[font=Courier New][i]Deconstruct the very atoms of the universe?[/i][/font]\n<br />[size=1][Note: Deconstructing atoms of the universe is currently not in the mod][/size]\n<br />\n<br />[quote][left][size=4][font=Arial][b]Remember! Stardew Valley and every other mod for it absolutely was [/b][/font][/size][size=4][font=Arial Black][b][u]not[/u][/b][/font][/size][size=4][font=Arial][b] balanced around the player being able to uncraft items! [/b][/font][/size]\n<br />[/left]\n<br />\n<br />\n<br />[left][size=4][font=Arial][b]There will obviously be balancing issues! Be smart and don't bother the (other mod's) devs about it![/b][/font][/size]\n<br />[/left]\n<br />[center][b][size=2][font=Arial]You control the buttons you press![/font][/size][/b][/center]\n<br />[/quote]\n<br />[size=4][b]How this mod works:[/b][/size]\n<br />Adds a uncrafting menu opened using a keybind. (Default: U)\n<br />Which shows the menu below:\n<br />[spoiler][img]https://staticdelivery.nexusmods.com/mods/1303/images/57996/57996-1798543678-1406132709.png[/img][/spoiler]\n<br />\n<br />[b]Place any item with a recipe in the input slot to preview its ingredients or materials on the right side.[/b]\n<br />\n<br />Click the [b]Uncraft[/b] button to get the materials/ingredients back.\n<br />[list]\n<br />[*][b]Batch uncrafting:[/b]\u00A0When putting multiple items, a button will show up in the side with\u00A01x, 10x, and 'All'. When uncrafting stacks. If an output exceeds its max stack size, an overflow list is shown below the materials, and any extra stacks that don't fit in your inventory drop out onto the world.[/*]\n<br />[*][b]Multi-output recipes:[/b] Items that craft in bulk require the exact batch amount in the input slot to uncraft.[/*]\n<br />[*][b]Multiple recipes:[/b] If an item has more than one recipe, use the arrows (◁ / ▷) to pick which recipe to uncraft into.[/*]\n<br />[*][b]Seasonal Wild Seeds:[/b] Recipes using Wild Seeds (Any) such as Tea Saplings return the current season's wild seeds.[/*]\n<br />[/list][b][size=4]Supports:[/size][/b]\n<br />[list]\n<br />[*][b]Crafting Recipes[/b][/*]\n<br />[*][b]Cooking Recipes[/b][/*]\n<br />[*][b]Machine Recipes[/b] (Supports\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/22256]Extra Machine Config[/url]\u00A0recipes and flavored artisan goods like Wine, Juice, Jelly, Pickles, Aged Roe, Dried Fruits and modded flavored goods)[/*]\n<br />[*][b]Building Recipes[/b] (Such as the Mill and modded processing buildings. Ignores secondary byproducts however)[/*]\n<br />[/list][b][size=4]Does NOT support:[/size][/b]\n<br />[list]\n<br />[*]Random or dynamic machine outputs ([url=https://stardewvalleywiki.com/Geode_Crusher]Geode Crusher[/url]\u00A0and other similar machines)[/*]\n<br />[*]Honey (from Bee Houses), plain Roe (from Fish Ponds), and Targeted Bait (from Bait Makers)[/*]\n<br />[*]Custom C# / Harmony-only machines or crafting frameworks (basically any mod that stores it's recipes inside a .dll)[/*]\n<br />[*]Secondary byproducts from buildings (such as\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/24842]Cornucopia[/url] Molasses or [url=https://www.nexusmods.com/stardewvalley/mods/26443]Chicken Feed[/url] from Mill)[/*]\n<br />[*]Checking whether an item was originally crafted vs. bought or looted (any matching item can be uncrafted)[/*]\n<br />[*]Items that do not inherit or store the material/'flavor' of the previous ingredient (such as Prismatic Jeweled Eggs from [url=https://www.nexusmods.com/stardewvalley/mods/46186]Appleseed's Lathe[/url]. They can still be uncrafted but will output the generic Jeweled Egg)[/*]\n<br />[*]Remembering exact context-tag ingredients when 'flavor' isn't stored on the item (either returns a vanilla item,\u00A0the lowest priced item or both according to the configs. Qi Fruit and Beans are blacklisted)[/*]\n<br />[/list][b][size=4]Configuration[/size][/b]\n<br />(Configurable via the\u00A0config.json or in-game with [url=www.nexusmods.com/games/stardewvalley/mods/57996/edit/general]Generic Mod Config Menu[/url])\n<br />[list]\n<br />[*][b]Open Menu Key[/b] (Default: U): Keybind to open or close the uncrafting menu.[/*]\n<br />[*][b]Allow Cooking\u00A0Recipes[/b] (Default: true): Enables uncrafting cooked food recipes.[/*]\n<br />[*][b]Allow Machine Recipes[/b] (Default: true): Enables uncrafting machine, building/mill, and 'flavored' outputs. (Such as Wine, Juice, Smoked fish or Aged Roe)[/*]\n<br />[*][b]Allow Non-Empty Containers[/b] (Default: false): Allows uncrafting tools, machine or storage that still hold items. (stored items will be lost)[/*]\n<br />[*][b]Prefer Vanilla Context-Tag Items[/b] (Default: true): Will try to use vanilla items when for outputs with flexible recipes.[/*]\n<br />[*][b]Cheapest Context-Tag Item[/b] (Default: false): Basically, in recipes with flexible recipes will result in the cheapest item being used for output. (i.e, Any recipe using Fruits (Any) will result in Salmonberries since it's the cheapest fruit)[/*]\n<br />[*][b]Keep Quality[/b] (Default: false): Maintains the quality of the input for the output materials. So, a Gold Quality Wine will uncraft into Gold Quality Fruit. (This applies for ALL it's materials. This may result in items with higher quality than that can be obtained legitimately)\u00A0\n<br />[/*]\n<br />[/list][b][size=4]Requirements[/size][/b]\n<br />[list]\n<br />[*][b][url=https://smapi.io/]SMAPI[/url][/b] 4.0.0+ (Stardew Valley 1.6+)[/*]\n<br />[*][b][url=www.nexusmods.com/games/stardewvalley/mods/57996/edit/general]Generic Mod Config Menu (GMCM)[/url][/b] (Optional, To change configs in-game)[/*]\n<br />[/list][b][size=4]Translations[/size][/b]\n<br />Supports i18n and has the following localizations:\n<br />[size=2](Machine Translated, apologies for any mistakes if there are any,\u00A0please point it out in the comments)[/size]\n<br />[list]\n<br />[*]English (Default)[/*]\n<br />[*]Simplified Chinese[/*]\n<br />[*]Japanese[/*]\n<br />[*]Korean[/*]\n<br />[*]French[/*]\n<br />[*]German[/*]\n<br />[*]Polish[/*]\n<br />[*]Spanish (Spain)[/*]\n<br />[*]Portuguese[/*]\n<br />[*]Portuguese (Brazil)[/*]\n<br />[*]Turkish[/*]\n<br />[*]Russian[/*]\n<br />[*]Vietnamese[/*]\n<br />[/list]\n<br />[b][size=4]Mods shown in screenshots:[/size][/b]\n<br />[url=https://www.nexusmods.com/stardewvalley/mods/46186]Appleseed's Lathe[/url]\n<br />[url=https://www.nexusmods.com/stardewvalley/mods/19508]Cornucopia - More Crops[/url]\n<br />[url=https://www.nexusmods.com/stardewvalley/mods/24842]Cornucopia - Artisan Machines[/url]\n<br />[url=https://www.nexusmods.com/stardewvalley/mods/31759]Distillery Building[/url]\n<br />[url=https://www.nexusmods.com/stardewvalley/mods/39216]Cloths and Colors[/url]\n<br />[url=https://www.nexusmods.com/stardewvalley/mods/1538]Animal Husbandry[/url]\n<br />\n<br />[b][size=4]Credits[/size][/b]\n<br />[b]Concerned Ape[/b] for [url=https://www.stardewvalley.net/][b]Stardew Valley[/b][/url]\n<br />[b]Pathoschild[/b] for[b] [url=https://smapi.io/]SMAPI[/url]\n<br />kdau [/b]for[b]\u00A0[url=https://www.kdau.com/scrollish]Stardew Scroll Generator\u00A0[/url]\u00A0[/b]\n<br />\n<br />[size=4][url=https://github.com/Malteusa/Stardew-Mods/tree/main/UncraftingMod][b]Source Code[/b][/url][/size]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57996",
+	"Version": "1.0.0",
+	"Updated": "2026-12-29T14:03:11+00:00",
+	"Downloads": [
+		{
+			"Id": 197749,
+			"Type": "Main",
+			"DisplayName": "Uncrafting Mod",
+			"FileName": "1e/f4/6f/1ef46f2f-e721-4ae2-a499-5ef8e50c35b6",
+			"Description": "Initial Release",
+			"Version": "1.0.0",
+			"SizeInBytes": 62658,
+			"Uploaded": "2026-12-29T14:03:11+00:00",
+			"Mods": [
+				{
+					"Id": "malts.UncraftingMod",
+					"DisplayName": "Uncrafting Mod",
+					"Type": "Smapi",
+					"RelativePath": "UncraftingMod",
+					"Manifest": {
+						"Name": "Uncrafting Mod",
+						"Description": "Uncraft almost anything! A Deconstructor...? What's that?",
+						"Author": "malts",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "UncraftingMod.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:57996"
+						],
+						"UniqueId": "malts.UncraftingMod"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584437,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444684,
+		"UploaderId": 71371688,
+		"CategoryId": 22,
+		"Adult": false
+	}
+}
