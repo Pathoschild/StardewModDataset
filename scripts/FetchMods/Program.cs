@@ -81,6 +81,7 @@ internal static class Program
 			// fetch export
 			ConsoleHelper.WriteLine("  Fetching new or updated mods...");
 			ExportResult export = await client.GetAllModsAsync();
+			ConsoleHelper.WriteLine($"  Export last updated {export.LastModified:u}.");
 			TimeSpan exportAge = DateTimeOffset.UtcNow - export.LastModified;
 			if (exportAge.TotalHours > settings.MaxExportAgeInHours)
 				ConsoleHelper.WriteWarningLine($"The data from the {client.SiteKey} export API is more than {settings.MaxExportAgeInHours} hours old (updated {Math.Round(exportAge.TotalHours, 2)} hours ago).");
