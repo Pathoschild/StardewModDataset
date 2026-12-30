@@ -22,5 +22,12 @@ When run, the app will automatically:
 1. Edit `appsettings.jsonc` as needed (e.g. to set which index and stats files are updated).
 2. Launch the project to update the index and stats files.
 
+You can optionally set command-line arguments to change the behavior:
+
+argument               | effect
+---------------------- | ------
+`--help`               | Show the command-line arguments, and do nothing else.
+`--stats <true/false>` | Whether to add a row to each `dataset/stats` file. If set, this overrides the settings in `appsettings.jsonc`.
+
 ## See also
 * [Main README](../../docs/README.md)

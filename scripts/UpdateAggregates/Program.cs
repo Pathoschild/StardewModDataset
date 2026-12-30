@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.CommandLine;
 using System.IO;
 using System.Linq;
 using System.Threading.Tasks;
@@ -17,13 +18,39 @@ internal static class Program
 	** Public methods
 	*********/
 	/// <summary>Run the tool.</summary>
-	public static async Task Main()
+	/// <param name="args">The command-line arguments.</param>
+	/// <returns>Returns the exit code.</returns>
+	public static async Task<int> Main(string[] args)
+	{
+		// set up command
+		var stats = new Option<bool?>("--stats") { Description = "Whether to add a row to each `dataset/stats` file. If set, this overrides the settings in `appsettings.jsonc`." };
+		RootCommand rootCommand = new("Updates the files in `dataset/indexes` and `dataset/stats` based on the mod data and downloads.")
+		{
+			stats
+		};
+
+		// set handler
+		rootCommand.SetAction(parseResult =>
+			UpdateAsync(updateStats: parseResult.GetValue(stats))
+		);
+
+		// handle
+		return await rootCommand.Parse(args).InvokeAsync();
+	}
+
+
+	/*********
+	** Private methods
+	*********/
+	/// <summary>Update the aggregate files.</summary>
+	/// <param name="updateStats">Whether to add a row to each <c>dataset/stats</c> file. If set, this overrides the settings in <c>appsettings.jsonc</c>.</param>
+	private static async Task UpdateAsync(bool? updateStats)
 	{
 		ConsoleHelper.WriteLine("Building aggregates...");
 
 		// init
 		Settings settings = ConfigHelper.LoadAppSettings<Settings>();
-		IAggregateBuilder[] builders = GetAggregateBuilders(settings).ToArray();
+		IAggregateBuilder[] builders = GetAggregateBuilders(settings, updateStats).ToArray();
 
 		// get sites to scan
 		(ModSite Site, DirectoryInfo[] BucketDirs)[] sites = FileHelper
@@ -94,13 +121,10 @@ internal static class Program
 		ConsoleHelper.WriteLine();
 	}
 
-
-	/*********
-	** Private methods
-	*********/
 	/// <summary>Get the aggregate builders to apply based on the settings.</summary>
 	/// <param name="settings">The settings to apply.</param>
-	private static IEnumerable<IAggregateBuilder> GetAggregateBuilders(Settings settings)
+	/// <param name="updateStats">Whether to add a row to each <c>dataset/stats</c> file. If set, this overrides the settings in <c>appsettings.jsonc</c>.</param>
+	private static IEnumerable<IAggregateBuilder> GetAggregateBuilders(Settings settings, bool? updateStats)
 	{
 		bool hasDownloadsDir = Directory.Exists(FileHelper.DownloadsPath);
 
@@ -119,7 +143,7 @@ internal static class Program
 		/****
 		** Stats
 		****/
-		if (settings.UpdateContentPatcherFormatVersions)
+		if (updateStats ?? settings.UpdateContentPatcherFormatVersions)
 		{
 			if (hasDownloadsDir)
 				yield return new ContentPatcherFormatVersionsStatBuilder();
@@ -127,7 +151,7 @@ internal static class Program
 				ConsoleHelper.WriteWarningLine($"  NOTE: disabled {nameof(settings.UpdateContentPatcherFormatVersions)} because it requires the '{Path.GetFileName(FileHelper.DownloadsPath)}' folder, which wasn't found.");
 		}
 
-		if (settings.UpdateModsByType)
+		if (updateStats ?? settings.UpdateModsByType)
 			yield return new ModsByTypeStatBuilder();
 	}
 }
