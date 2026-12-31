@@ -1,0 +1,35 @@
+{
+	"Site": "Nexus",
+	"Id": 58214,
+	"Name": "Game Recorder (Self-developed version) - No FFmpeg Required",
+	"Author": "PastLast",
+	"Description": "[size=5][b]说明[/b][/size]\n<br />录制与截图全部在游戏内完成：直接读取游戏自己的 Direct3D 后台缓冲，所以窗口化、无边框、独占全屏、DPI 缩放、别的窗口挡在前面，都不影响录出来的画面。\n<br />本版本[b]不需要任何外部程序[/b]：编码用 Windows 自带的 Media Foundation（H.264 + AAC），录一遍直接出 mp4。\n<br />\n<br />与 Requires FFmpeg 版是同一个模组的两种打包，[b]二选一安装[/b]（同时装会重复加载）。\n<br />\n<br />[size=5][b]安装[/b][/size]\n<br />[list]\n<br />[*]SMAPI 4.0.0 或更新版本（游戏 1.6+）\n<br />[*]把 zip 里的 StardewRecorder 文件夹整个放进 Mods&#92;\n<br />[*]建议装 Generic Mod Config Menu，设置都能在游戏里点\n<br />[*]启动游戏，SMAPI 控制台出现本模组即安装成功\n<br />[/list]\n<br />[size=5][b]按键[/b][/size]\n<br />[list]\n<br />[*][b]Alt+H[/b]：开始 / 停止录制（可改，支持 Ctrl+Shift+R 这类组合）\n<br />[*][b]Ctrl+H[/b]：打开设置页\n<br />[*][b]Ctrl+F12[/b]：调游戏自带的截图（也可改键）\n<br />[/list]\n<br />录制时右上角显示电影级时间码 REC 时:分:秒:帧，这条只显示在屏幕上，不会被录进视频。停止即成品，默认放在 Mods&#92;StardewRecorder&#92;录像&#92;，文件名 星露谷_年月日_时分秒_录制.mp4。\n<br />\n<br />[size=5][b]设置页[/b][/size]\n<br />[list]\n<br />[*]录制热键 / 截图热键：点一下再按想要的组合键（Esc 取消）\n<br />[*]编码后端：默认 Media Foundation（系统自带）\n<br />[*]帧率、画质数值（越小越清晰、文件越大）、码率上限\n<br />[*]录制声音、录音设备\n<br />[*]录像目录：粘贴路径、浏览选择、打开文件夹\n<br />[/list]\n<br />[size=5][b]控制台命令[/b][/size]\n<br />rec start / rec stop / rec status / rec reload / rec path [目录] / rec open / rec menu / rec devices / rec shot / rec shots\n<br />\n<br />[size=5][b]说明[/b][/size]\n<br />[list]\n<br />[*]切全屏或改窗口尺寸时，自动把上一段收尾、再按新画幅接着录，不会写坏文件\n<br />[*]画面和声音同一遍写进 mp4（H.264 + AAC 48kHz 立体声），不需要二次转码\n<br />[*]系统要求：Windows 10 / 11 自带 Media Foundation H.264 编码器；极少数精简版（N 版）需先装「媒体功能包」\n<br />[*]运行日志只写在 Mods&#92;StardewRecorder&#92;日志&#92;录制.log，不占用 SMAPI 控制台\n<br />[*]卸载：停掉游戏，删掉 Mods&#92;StardewRecorder 文件夹\n<br />[/list]\n<br />[size=5][b]English[/b][/size]\n<br />[b]How it records[/b]\n<br />Stardew Valley renders into its own Direct3D back buffer. The mod reads that buffer directly, so windowed, borderless, exclusive fullscreen, DPI scaling and other windows on top all record correctly. Resizing the window or switching to fullscreen mid-recording finishes the current segment and starts a new one at the new frame size, so the file never gets corrupted.\n<br />\n<br />[b]No external programs[/b]\n<br />This build encodes with the Media Foundation H.264/AAC encoder that ships with Windows. Nothing to download, no ffmpeg to install.\n<br />\n<br />[b]Requirements[/b]\n<br />[list]\n<br />[*]SMAPI 4.0.0 or newer, Stardew Valley 1.6+\n<br />[*]Windows 10 / 11 with the Media Foundation H.264 encoder (N editions may need the Media Feature Pack)\n<br />[*]Optional: Generic Mod Config Menu for the in-game settings page\n<br />[/list]\n<br />[b]Install[/b]\n<br />Drop the StardewRecorder folder into Mods&#92;. Do not install this build together with the Requires FFmpeg build.\n<br />\n<br />[b]Hotkeys[/b]\n<br />Alt+H start/stop recording, Ctrl+H open the settings page, Ctrl+F12 game screenshot. All rebindable, modifier combos supported.\n<br />\n<br />[b]Output[/b]\n<br />REC HH:MM:SS:FF timecode in the top right, on screen only, never baked into the video. Files land in Mods&#92;StardewRecorder&#92;录像&#92; as 星露谷_YYYYMMDD_HHMMSS_录制.mp4.\n<br />\n<br />[b]Commands[/b]\n<br />rec start / stop / status / reload / path [dir] / open / menu / devices / shot / shots\n<br />\n<br />[b]Logs[/b]\n<br />Mods&#92;StardewRecorder&#92;日志&#92;录制.log, kept out of the SMAPI console.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/58214",
+	"Version": "0.4.0",
+	"Updated": "2026-12-31T15:58:25+00:00",
+	"Downloads": [
+		{
+			"Id": 198148,
+			"Type": "Main",
+			"DisplayName": "Game Recorder - No FFmpeg Required 0.4.0",
+			"FileName": "21/39/ce/2139ce9b-f8ce-4df4-b39d-8e1fcd9b690f",
+			"Description": "",
+			"Version": "0.4.0",
+			"SizeInBytes": 294809,
+			"Uploaded": "2026-12-31T15:58:25+00:00",
+			"Mods": [],
+			"DownloadError": "Could not get download URLs: File currently not available. Game Recorder (Self-developed version) - No FFmpeg Required (Mod ID: 58214) is under moderation",
+			"OtherFields": {
+				"Uid": 5596342584836,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444902,
+		"UploaderId": 200635337,
+		"CategoryId": 10,
+		"Adult": false
+	}
+}

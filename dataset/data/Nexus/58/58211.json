@@ -1,0 +1,52 @@
+{
+	"Site": "Nexus",
+	"Id": 58211,
+	"Name": "DeepSeekNoThinkProxy",
+	"Author": "Gok285",
+	"Description": "DeepSeek NoThink Proxy / DeepSeek 关思考本地代理\n<br />[heading]中文简介[/heading]\n<br />一个极简的星露谷物语 SMAPI Mod:游戏启动时自动在后台开启一个本地转发服务,监听 \n<br />[code]http://127.0.0.1:8088[/code],把 AI NPC(如 AliveNpcs)发来的对话请求转发给 \n<br />[code]https://api.deepseek.com[/code],并强制关闭 DeepSeek 的思考模式(\n<br />[code]enable_thinking=false[/code])。\n<br />作用:\n<br />[list]\n<br />[*][b]回复更快[/b]:跳过思考阶段,首字延迟明显降低。[/*]\n<br />[*][b]更省 token[/b]:不产生也不计费思考内容,输出更短。[/*]\n<br />[*][b]更干净[/b]:转发前会删除 \n<br />[code]thinking[/code]/ \n<br />[code]reasoning[/code]等字段,避免思考内容混进 NPC 台词。[/*]\n<br />[*][b]免外部工具[/b]:不需要 Termux、不需要电脑常驻脚本,随游戏启动、随游戏退出。[/*]\n<br />[*][b]与 AliveNpcs 解耦[/b]:不修改 AliveNpcs.dll,它以后怎么更新都不影响本 Mod。[/*]\n<br />[/list]用法:在 NPC mods 的接口地址里填 \n<br />[code]http://127.0.0.1:8088/v1[/code],模型填 DeepSeek 的模型名即可。 游戏日志中出现「DeepSeek 关思考本地代理已启动」即表示运行成功。\n<br />[heading]English overview[/heading]\n<br />A tiny SMAPI mod for Stardew Valley. When the game starts, it launches a background local proxy listening on \n<br />[code]http://127.0.0.1:8088[/code]and forwards AI-NPC chat requests (e.g. from AliveNpcs) to \n<br />[code]https://api.deepseek.com[/code], forcing DeepSeek's thinking mode off (\n<br />[code]enable_thinking=false[/code]).\n<br />Why:\n<br />[list]\n<br />[*][b]Faster replies[/b]: the thinking phase is skipped, so the first token arrives sooner.[/*]\n<br />[*][b]Cheaper[/b]: no reasoning content is generated or billed.[/*]\n<br />[*][b]Cleaner[/b]: \n<br />[code]thinking[/code]/ \n<br />[code]reasoning[/code]fields are stripped before the response reaches the NPC.[/*]\n<br />[*][b]No external tools[/b]: no Termux, no separate script — it starts and stops with the game.[/*]\n<br />[*][b]Decoupled[/b]: AliveNpcs.dll is never patched, so mod updates cannot break it.[/*]\n<br />[/list]Usage: point your NPC mod's base URL to \n<br />[code]http://127.0.0.1:8088/v1[/code]and keep your DeepSeek model name. Look for \"DeepSeek 关思考本地代理已启动\" in the SMAPI log to confirm it is running.\n<br />[heading]安装 / Install[/heading]\n<br />把本文件夹整个复制到手机 Mods 目录:\n<br />Copy this entire folder into the Mods directory:\n<br />[heading]注意 / Notes[/heading]\n<br />[list]\n<br />[*]API key 由 NPC mod 自己提供,本 Mod 只做转发,不保存密钥。[/*]\n<br />[/list]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/58211",
+	"Version": "1.0",
+	"Updated": "2026-12-31T15:07:15+00:00",
+	"Downloads": [
+		{
+			"Id": 198135,
+			"Type": "Main",
+			"DisplayName": "DeepSeekNoThinkProxy V1.0",
+			"FileName": "5c/d7/36/5cd73652-bc89-4e1d-b0ce-2f551f657f82",
+			"Description": "",
+			"Version": "1.0",
+			"SizeInBytes": 7463,
+			"Uploaded": "2026-12-31T15:07:15+00:00",
+			"Mods": [
+				{
+					"Id": "Local.DeepSeekNoThinkProxy",
+					"DisplayName": "DeepSeek NoThink Proxy",
+					"Type": "Smapi",
+					"RelativePath": "DeepSeekNoThinkProxy",
+					"Manifest": {
+						"Name": "DeepSeek NoThink Proxy",
+						"Description": "星露谷内置本地转发代理(127.0.0.1:8088):把 NPC 对话请求转发给 DeepSeek,并强制关闭思考模式、删除思考内容,让回复更快更省 token。与 AliveNpcs 完全解耦,随游戏启动/退出。 | Built-in local proxy (127.0.0.1:8088): forwards NPC chat to DeepSeek with thinking mode forced off and reasoning content stripped, for faster and cheaper replies. Fully decoupled from AliveNpcs; starts and stops with the game.",
+						"Author": "Local",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "DeepSeekNoThinkProxy.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "Local.DeepSeekNoThinkProxy"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584823,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444899,
+		"UploaderId": 95305108,
+		"CategoryId": 27,
+		"Adult": false
+	}
+}

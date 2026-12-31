@@ -1,0 +1,35 @@
+{
+	"Site": "Nexus",
+	"Id": 58213,
+	"Name": "Game Recorder (Self-developed version) - Requires FFmpeg",
+	"Author": "PastLast",
+	"Description": "[size=5][b]Game Recorder (Self-developed version) - Requires FFmpeg[/b][/size]\n<br />In-game recorder and screenshot helper for Stardew Valley 1.6 (SMAPI 4.0.0 or newer, Windows).\n<br />\n<br />[size=4][b]中文说明[/b][/size]\n<br />直接在游戏里录屏 + 截图。录制读的是游戏自己的 Direct3D 后台缓冲，所以窗口化、无边框、独占全屏、DPI 缩放、别的窗口挡在前面都不影响画面；游戏声音一起录进去，停止就出 mp4。\n<br />\n<br />本版本用外部 FFmpeg 编码（x264 最高画质或 NVIDIA NVENC）。模组会自己找 ffmpeg，也能在设置页手选，或一键下载。\n<br />\n<br />[size=4][b]Hotkeys / 热键[/b][/size]\n<br />[list]\n<br />[*][b]Alt+H[/b] — 开始 / 停止录制（可改，支持 Ctrl+Shift+R 这类组合键）[/*]\n<br />[*][b]Ctrl+H[/b] — 打开本模组设置页[/*]\n<br />[*][b]Ctrl+F12[/b] — 调用游戏自带的截图（也可改键）[/*]\n<br />[/list]录制时右上角显示电影级时间码 REC 时:分:秒:帧，这条只画在屏幕上，不会被录进视频。文件默认存到 Mods&#92;StardewRecorder&#92;录像&#92;，名字是 星露谷_年月日_时分秒_录制.mp4。\n<br />\n<br />[size=4][b]How it records[/b][/size]\n<br />[list]\n<br />[*]Frames come from the game's own back buffer, so windowed, borderless and exclusive fullscreen all record correctly, and occlusion by other windows does not matter.[/*]\n<br />[*]Game audio is captured through WASAPI loopback (16-bit stereo, 48 kHz) and muxed into the same mp4.[/*]\n<br />[*]Switching to fullscreen or resizing the window is handled: the current segment is closed and recording continues at the new frame size, so the file never gets corrupted.[/*]\n<br />[*]The REC overlay only shows the timecode (hh:mm:ss:ff). It is drawn on screen only and never appears in the video.[/*]\n<br />[/list][size=4][b]Requirements for this build / 本版本依赖[/b][/size]\n<br />This build needs FFmpeg on your machine. Any of these works:\n<br />[list]\n<br />[*]You already have ffmpeg installed (winget, scoop, chocolatey, a manual unzip) - the mod finds it automatically.[/*]\n<br />[*]In game: Options -&gt; Mod Options -&gt; Game Recorder -&gt; \"选择 ffmpeg.exe...\" and pick your ffmpeg.exe.[/*]\n<br />[*]Or use the \"下载 ffmpeg\" button on the same page to let the mod download and unpack one for you.[/*]\n<br />[*]Console alternative: [b]rec ffmpeg &lt;full path&gt;[/b] or [b]rec ffmpegdl[/b].[/*]\n<br />[/list]If you would rather not install anything, use the sibling build \"Game Recorder (Self-developed version) - No FFmpeg Required\" instead; it encodes with the Windows built-in Media Foundation encoder.\n<br />\n<br />[size=4][b]Settings page / 设置页[/b][/size]\n<br />Install GMCM (Generic Mod Config Menu) and everything is adjustable in game:\n<br />recording hotkey, screenshot hotkey (press the row, then the key combination), encoder backend (auto / FFmpeg / Media Foundation), FPS, quality, bitrate cap, NVENC, record audio, audio device, output folder (\"浏览...\" to pick a folder, \"打开录像文件夹\" to open it), screenshot folder buttons, and the resolved ffmpeg path.\n<br />\n<br />[size=4][b]Console commands[/b][/size]\n<br />rec start / rec stop / rec status / rec reload / rec path [folder] / rec open / rec menu / rec devices / rec shot / rec shots / rec ffmpeg [path] / rec ffmpegdl\n<br />\n<br />[size=4][b]Logs and privacy / 日志[/b][/size]\n<br />The mod writes its own log only: Mods&#92;StardewRecorder&#92;日志&#92;录制.log. The SMAPI console is not spammed, and nothing is sent over the network (except the optional ffmpeg download you trigger yourself).\n<br />\n<br />[size=4][b]Notes[/b][/size]\n<br />[list]\n<br />[*]SMAPI 4.0.0+ and Stardew Valley 1.6.x are required. GMCM is optional.[/*]\n<br />[*]Install by unzipping the archive and putting the StardewRecorder folder into Stardew Valley&#92;Mods.[/*]\n<br />[*]Do not install this build and the \"No FFmpeg Required\" build at the same time - they are two packages of the same mod.[/*]\n<br />[*]Uninstall by deleting Mods&#92;StardewRecorder after closing the game.[/*]\n<br />[/list]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/58213",
+	"Version": "0.4.0",
+	"Updated": "2026-12-31T15:47:43+00:00",
+	"Downloads": [
+		{
+			"Id": 198146,
+			"Type": "Main",
+			"DisplayName": "Game Recorder - Requires FFmpeg 0.4.0",
+			"FileName": "5b/73/54/5b735498-0b8d-4b2d-b52e-f407b65a5500",
+			"Description": "",
+			"Version": "0.4.0",
+			"SizeInBytes": 298299,
+			"Uploaded": "2026-12-31T15:47:43+00:00",
+			"Mods": [],
+			"DownloadError": "Could not get download URLs: File currently not available. Game Recorder (Self-developed version) - Requires FFmpeg (Mod ID: 58213) is under moderation",
+			"OtherFields": {
+				"Uid": 5596342584834,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444901,
+		"UploaderId": 200635337,
+		"CategoryId": 10,
+		"Adult": false
+	}
+}
