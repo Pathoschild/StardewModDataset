@@ -1,33 +1,59 @@
 {
 	"Site": "Nexus",
 	"Id": 58041,
-	"Name": "ValleyTalk SVE Expansion Pack",
+	"Name": "ValleyTalk Expanded_SVE_Fine Frequency Control",
 	"Author": "Vv77vV",
-	"Description": "ValleyTalk SVE Expansion Pack\n<br />A pure Content Patcher data expansion for [b]ValleyTalk[/b] that adds AI dialogue biographies, relationships, personality traits, preoccupations, portrait emotion mappings, and SVE location/villager summaries for [b]17 social and interactive Stardew Valley Expanded characters[/b].\n<br />[heading]Included Characters (17)[/heading]\n<br />[list]\n<br />[*][b]Marriageable Women (4)[/b]: Sophia, Claire, Olivia, Scarlett[/*]\n<br />[*][b]Marriageable Men (2)[/b]: Victor, Lance[/*]\n<br />[*][b]Befriendable Villagers (8)[/b]: Andy, Susan, Martin, Morgan, Apples, GuntherSilvian, MarlonFay, MorrisTod[/*]\n<br />[*][b]Key Interactive NPCs (3)[/b]: Camilla, Alesia, Isaac[/*]\n<br />[/list][i](Note: Wizard and Sandy are already included in [CP] ValleyTalk Base and are intentionally left untouched to avoid conflicts. Sophia's Cosplay slots 15-19 are intentionally excluded from ExtraPortraits so casual dialogue won't unexpectedly swap her outfit.)[/i]\n<br />[heading]Added SVE Locations in\n<br />[code]ValleyTalk/GameSummary[/code][/heading]\n<br />Blue Moon Vineyard, Fairhaven Farm, Aurora Vineyard, Emerald Farm, Jenkins Manor, Crimson Badlands, The Highlands, and Castle Village.\n<br />[heading]Requirements[/heading]\n<br />[list]\n<br />[*][url=https://smapi.io/]SMAPI[/url][/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/1915]Content Patcher[/url][/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/30319]ValleyTalk[/url] (dandm1.ValleyTalk&amp;dandm1.CPValleyTalk)[/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/3753]Stardew Valley Expanded[/url] (FlashShifter.StardewValleyExpandedCP)[/*]\n<br />[/list][heading]Installation[/heading]\n<br />[list=1]\n<br />[*]Extract the [CP] ValleyTalk SVE folder into your Stardew Valley Mods directory (or install the zip via Vortex).[/*]\n<br />[*]Make sure ValleyTalk is configured with a valid API key (or local model).[/*]\n<br />[*]Launch the game. New daily dialogues appear when NPCs refresh their dialogue queue (sleeping to the next morning is recommended when testing mid-save). You can also hold your ValleyTalk typed-dialogue hotkey (default LeftAlt) and click an NPC to test immediately.[/*]\n<br />[/list][heading]Permissions &amp; Credits[/heading]\n<br />[list]\n<br />[*]Character concepts and lore belong to [b]FlashShifter[/b] and the [b]Stardew Valley Expanded[/b] team.[/*]\n<br />[*]Dialogue framework and Bio schema belong to [b]dandm1[/b] ([b]ValleyTalk[/b]).[/*]\n<br />[*]You are welcome to translate this pack or submit improvements with proper credit.[/*]\n<br />[/list]",
+	"Description": "[size=5][b]ValleyTalk Expanded - SVE &amp; Fine Frequency Control (v2.0.0)[/b][/size]\n<br />[i]A companion enhancement &amp; expansion suite for ValleyTalk that adds 0%–100% category-based AI dialogue frequency sliders (merged directly into ValleyTalk's own GMCM page) and full Stardew Valley Expanded (SVE) character support.[/i]\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]1. About the Base Mod: ValleyTalk[/b][/size]\n<br />\n<br />[url=https://www.nexusmods.com/stardewvalley/mods/30319][b]ValleyTalk[/b][/url] brings dynamic, AI-generated dialogue to Stardew Valley by connecting NPCs to your chosen LLM provider (Google Gemini, OpenAI, Claude, DeepSeek, Mistral, VolcEngine, OpenRouter / OpenAI-compatible endpoints, or local llama.cpp). It tracks context such as season, weather, location, friendship/marriage state, recent town events, nearby villagers, and conversation history—allowing villagers to react naturally to your farm life, remember past exchanges, express matching portrait emotions, and respond to free-typed replies.\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]2. What This Mod Improves (v2.0.0)[/b][/size]\n<br />\n<br />By default, ValleyTalk only offers five coarse global frequency steps (0% / 25% / 50% / 75% / 100%), where the lowest non-zero option (25%) can still burn through API quotas quickly—especially with free-tier rate limits or large modpacks.\n<br />\n<br />[b]ValleyTalk Expanded[/b] solves this cleanly [b]without modifying the original ValleyTalk.dll[/b]:\n<br />\n<br />[list]\n<br />[*][b]Fine-Grained 0%–100% Frequency Sliders (7 Independent Settings)[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*][b]Marriageable Women:[/b] Daily Dialogue (default 60%) &amp; Gift Reaction (default 100%)\n<br />\u00A0 [/*]\n<br />[*][b]Marriageable Men:[/b] Daily Dialogue (default 20%) &amp; Gift Reaction (default 50%)\n<br />\u00A0 [/*]\n<br />[*][b]Other NPCs[/b] (non-marriageable, non-binary, etc.): Daily Dialogue (default 10%) &amp; Gift Reaction (default 25%)\n<br />\u00A0 [/*]\n<br />[*][b]Spouse / Roommate:[/b] Marriage &amp; Daily Dialogue (default 100%), with an optional toggle for spouse gifts (SpouseGiftUsesSpouseFrequency)\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[*][b]Seamlessly Merged Into ValleyTalk's Own GMCM Page[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*]Automatically injects the 7 sliders and master toggle directly into [b]ValleyTalk's[/b] Generic Mod Config Menu page—no cluttered second mod entry.\n<br />\u00A0 [/*]\n<br />[*]Hides ValleyTalk's 3 original 0/25/50/75/100% dropdowns so there is only one unified frequency interface.\n<br />\u00A0 [/*]\n<br />[*]Clicking [b]Save / Reset[/b] inside ValleyTalk's GMCM page automatically saves/resets this mod's config.json and clears the daily roll cache immediately.\n<br />\u00A0 [/*]\n<br />[*]Includes a safe fallback: if merging ever fails after a future ValleyTalk update, it gracefully falls back to its own standalone GMCM entry.\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[*][b]Full Compatibility &amp; Zero Interruption[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*]Auto-classifies NPCs using native Stardew Valley fields (npc.datable.Value &amp; npc.Gender), so it works with [b]Vanilla, SVE, and any other expansion mod[/b].\n<br />\u00A0 [/*]\n<br />[*]Holding LeftAlt to force typed dialogue, reply continuations (ChooseResponse), and external API checks remain unaffected and always work at 100%.\n<br />\u00A0 [/*]\n<br />[*]Preserves ValleyTalk's original safety guards (EnableMod, LlmDisabled, DisableCharacters, and BlockModdedContent / bio checks).\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[size=4][b]3. Stardew Valley Expanded (SVE) Character Adaptation[/b][/size]\n<br />\n<br />ValleyTalk's base pack only includes biographies for the 33 vanilla characters. This suite adds complete Content Patcher data for [b]17 social and interactive SVE characters[/b] plus [b]8 SVE locations[/b] in ValleyTalk/GameSummary:\n<br />\n<br />[list]\n<br />[*][b]Marriageable Women (4):[/b] Sophia, Claire, Olivia, Scarlett[/*]\n<br />[*][b]Marriageable Men (2):[/b] Victor, Lance[/*]\n<br />[*][b]Befriendable Villagers (8):[/b] Andy, Susan, Martin, Morgan, Apples, GuntherSilvian, MarlonFay, MorrisTod[/*]\n<br />[*][b]Key Interactive NPCs (3):[/b] Camilla, Alesia, Isaac[/*]\n<br />[/list]\n<br />[b]SVE Highlights:[/b]\n<br />[list]\n<br />[*][b]Accurate Portrait Emotion Alignment:[/b] Every character's ExtraPortraits and Unique tags match SVE 1.6's official portrait layouts (no invalid out-of-range emotion tags). Sophia's Cosplay outfit slots (15–19) are intentionally excluded so casual dialogue won't unexpectedly swap her outfit.[/*]\n<br />[*][b]Pure JSON &amp; Zero Portrait Dependencies:[/b] Works seamlessly with vanilla SVE pixel portraits or any portrait mod following SVE's standard layout.[/*]\n<br />[*][b]Added SVE Locations:[/b] Blue Moon Vineyard, Fairhaven Farm, Aurora Vineyard, Emerald Farm, Jenkins Manor, Crimson Badlands, The Highlands, and Castle Village.[/*]\n<br />[*][b]AI Permission Declared:[/b] Includes \"permitAiUse\": true in manifest.json.[/*]\n<br />[/list]\n<br />[i]Note: Wizard and Sandy are already included in [CP] ValleyTalk Base and are intentionally left untouched to avoid conflicts.[/i]\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[list]\n<br />[*][url=https://smapi.io/]SMAPI[/url][/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/1915]Content Patcher[/url][/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/30319]ValleyTalk[/url] (dandm1.ValleyTalk &amp; dandm1.CPValleyTalk)[/*]\n<br />[*][url=https://www.nexusmods.com/stardewvalley/mods/3753]Stardew Valley Expanded[/url] (FlashShifter.StardewValleyExpandedCP)[/*]\n<br />[*][i]Optional:[/i] [url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url] (strongly recommended for in-game sliders)[/*]\n<br />[/list]\n<br />[size=4][b]Installation[/b][/size]\n<br />[list=1]\n<br />[*]Install via [b]Vortex[/b], or extract both folders inside the zip ([CP] ValleyTalk SVE and ValleyTalkSVEFrequency) into your Stardew Valley Mods directory.[/*]\n<br />[*]Launch the game and open [b]ValleyTalk[/b] inside [b]Generic Mod Config Menu[/b] to customize all 7 probability sliders (0%–100%).[/*]\n<br />[*]New daily dialogue triggers when NPCs refresh their daily dialogue queue (sleep to the next morning if testing mid-save).[/*]\n<br />[/list]\n<br />[size=4][b]Credits &amp; Permissions[/b][/size]\n<br />[list]\n<br />[*][b]ValleyTalk[/b] framework and Bio schema by [b]dandm1[/b].[/*]\n<br />[*][b]Stardew Valley Expanded[/b] characters and lore by [b]FlashShifter[/b] and the SVE team.[/*]\n<br />[*]Original ValleyTalk.dll is [b]not[/b] modified or redistributed here.[/*]\n<br />[*]Translations and feedback are welcome with proper credit.[/*]\n<br />[/list]\n<br />[size=4][b]Changelog[/b][/size]\n<br />[list]\n<br />[*][b]2.0.0:[/b] Added ValleyTalkSVEFrequency SMAPI/Harmony module with 7 independent 0%–100% category frequency sliders merged directly into ValleyTalk's own GMCM page (replacing the 3 original coarse dropdowns); unified release with the cleaned [CP] ValleyTalk SVE pack.[/*]\n<br />[*][b]1.0.0:[/b] Initial [CP] ValleyTalk SVE Content Patcher expansion covering 17 SVE characters and 8 SVE locations.[/*]\n<br />[/list]",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/58041",
-	"Version": "1.0.0",
-	"Updated": "2026-12-29T08:32:18+00:00",
+	"Version": "2.0.0",
+	"Updated": "2026-12-31T08:54:45+00:00",
 	"Downloads": [
 		{
-			"Id": 197699,
+			"Id": 198094,
 			"Type": "Main",
-			"DisplayName": "ValleyTalk SVE V1.0.0",
-			"FileName": "8c/aa/ce/8caacebc-6ddc-4e23-8f72-ce6c94b3b6e2",
+			"DisplayName": "ValleyTalk SVE V2.0.0",
+			"FileName": "d7/db/80/d7db8078-f5fa-4398-b059-4fe6606fc622",
 			"Description": "",
-			"Version": "1.0.0",
-			"SizeInBytes": 25661,
-			"Uploaded": "2026-12-29T08:32:18+00:00",
+			"Version": "2.0.0",
+			"SizeInBytes": 47930,
+			"Uploaded": "2026-12-31T08:54:45+00:00",
 			"Mods": [
 				{
+					"Id": "77.ValleyTalk.SVEFrequency",
+					"DisplayName": "ValleyTalk Expanded - Frequency Control",
+					"Type": "Smapi",
+					"RelativePath": "ValleyTalkSVEFrequency",
+					"Manifest": {
+						"Name": "ValleyTalk Expanded - Frequency Control",
+						"Description": "Part of ValleyTalk Expanded v2.0.0. Replaces ValleyTalk's 0/25/50/75/100% limits with 0%-100% fine-grained frequency sliders by NPC category (marriageable women/men, others, spouse) and interaction type (dialogue/gift), merged directly into ValleyTalk's own GMCM page.",
+						"Author": "77",
+						"Version": "2.0.0",
+						"MinimumApiVersion": "4.1.0",
+						"EntryDll": "ValleyTalkSVEFrequency.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "dandm1.ValleyTalk",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "spacechase0.GenericModConfigMenu",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [],
+						"UniqueId": "77.ValleyTalk.SVEFrequency"
+					}
+				},
+				{
 					"Id": "77.CPValleyTalk.SVE",
-					"DisplayName": "ValleyTalk SVE Expansion Pack",
+					"DisplayName": "ValleyTalk Expanded - SVE Bios",
 					"Type": "ContentPack",
 					"RelativePath": "[CP] ValleyTalk SVE",
 					"Manifest": {
-						"Name": "ValleyTalk SVE Expansion Pack",
-						"Description": "Adds ValleyTalk AI dialogue bios and SVE locations for 17 social and interactive Stardew Valley Expanded characters, aligned with SVE portrait emotion slots.",
+						"Name": "ValleyTalk Expanded - SVE Bios",
+						"Description": "Part of ValleyTalk Expanded v2.0.0. Adds AI dialogue bios, SVE portrait emotion mappings, and SVE location summaries for 17 social and interactive Stardew Valley Expanded characters.",
 						"Author": "77",
-						"Version": "1.0.0",
+						"Version": "2.0.0",
 						"MinimumApiVersion": "4.1.0",
 						"ContentPackFor": {
 							"UniqueId": "Pathoschild.ContentPatcher"
@@ -55,7 +81,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342584387,
+				"Uid": 5596342584782,
 				"CategoryId": 1,
 				"Primary": true
 			}
