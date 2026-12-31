@@ -1,0 +1,54 @@
+{
+	"Site": "Nexus",
+	"Id": 56346,
+	"Name": "PinAndDemote - Stack Quality Demote and Merge with Per-Stack Pin Protection",
+	"Author": "neverthen",
+	"Description": "[b]Tired of 3–4 quality stacks clogging every chest — or feeding mixed-quality fruit into 1.6 Dehydrators?[/b]\n<br />\n<br />[b]PinAndDemote[/b] is a lightweight, zero-Harmony, zero-asset alternative to Quality Smash for Stardew Valley 1.6+:\n<br />[list]\n<br />[*][b]Per-stack Pin Protection[/b] — Press [b]LeftAlt + Right Click[/b] on any stack in an open chest or Inventory page to lock that exact stack (stored natively in [code]item.modData[/code], moves with the item, safe to uninstall with zero save bloat). Same crop, different quality? Only the stack you pinned is protected.\n<br />[*][b]Demote &amp; Merge In-Place[/b] — Press [b]K[/b] to flatten matching stacks to the lowest existing quality in the current container and merge them in-place without scrambling your slot layout.\n<br />[*][b]New in v1.2 — Force Normal Quality Mode[/b] — Enable in GMCM (or [code]config.json[/code]) to flatten any unprotected non-iridium stack straight to 0-star regular quality for Dehydrators, Kegs, and Preserves Jars.\n<br />[*][b]Built-in Safety Guards[/b] — Automatically skips iridium quality, artisan goods, cooking, quest items, non-stackables, and big craftables. Respects 999 stack caps with zero item loss. Separates flower colors. Strictly isolated to open chests (incl. fridge / Junimo Chest) and Inventory page.\n<br />[*][b]Optional GMCM + Vanilla Sounds + EN/ZH[/b] — Auto-switches English/Simplified Chinese via SMAPI i18n.\n<br />[/list]\n<br />[size=4][b]Lock one stack. Merge the rest.[/b][/size]\n<br />\n<br />Your chest is full of the same crop at three different qualities — normal, silver, and gold parsnips eating slots where one stack would do. [b]PinAndDemote[/b] fixes that in two moves: lock the exact stack you want to keep, then flatten and merge everything else with a single key.\n<br />\n<br />[b][size=3]TL;DR[/size][/b]\n<br />[list]\n<br />[*][b]LeftAlt + Right-Click[/b] — Lock (pin) / unlock [b]one[/b] item stack so it can never be demoted or merged.[/*]\n<br />[*][b]K[/b] — Demote &amp; merge all unlocked mixed-quality stacks in the open chest or your backpack down to the lowest quality already present, [b]in place[/b].[/*]\n<br />[*][b]Safe by Design[/b] — [b]Zero Harmony[/b] (no patches, minimal mod conflicts), [b]Uninstall-safe[/b] (pure vanilla\n<br />[code]item.modData[/code], zero save corruption), and [b]Iridium + full 999 groups are never touched[/b].[/*]\n<br />[*][b]Stardew Valley 1.6[/b] | [b]SMAPI 4.0+[/b] | Built-in [b]English &amp; Simplified Chinese[/b].[/*]\n<br />[/list][size=4][b]What It Does[/b][/size]\n<br />\n<br />[b]1. Lock (Pin) One Stack — Per-Stack Protection[/b]\n<br />[list]\n<br />[*]Hover any eligible stack in an open chest or on the backpack page and press [b]LeftAlt + Right-Click[/b] to lock it. Press again to unlock. [i](In-game, the hover badge reads \"[Pinned]\" — same feature, just the badge's wording.)[/i][/*]\n<br />[*]Locks are stored directly on that exact stack via Stardew Valley's native\n<br />[code]item.modData[/code]. Locking a stack of gold-star parsnips does [b]not[/b] lock your normal or silver parsnips — only the stack you picked is protected, with zero config exclude lists to maintain.[/*]\n<br />[*]The lock travels with the item between chests and your backpack and saves with your game. Uninstall the mod anytime and nothing breaks.[/*]\n<br />[*]Locked stacks are skipped when merging, and display the game's built-in vanilla padlock icon in the slot corner plus\n<br />[code][Pinned][/code]on hover.[/*]\n<br />[/list][b]2. One-Key Demote &amp; Merge (K)[/b]\n<br />[list]\n<br />[*]Press [b]K[/b] while a chest is open to tidy that chest, or on the backpack page / with no menu open to tidy your backpack.[/*]\n<br />[*]Every unlocked group of the same stackable item is lowered to the [b]lowest quality already present[/b] in that container, then merged in place — slots are never reordered, and freed slots simply stay empty.[/*]\n<br />[*]A single HUD message summarizes the result (e.g., [i]\"Merged 3 group(s), freed 2 slot(s)\"[/i], or [i]\"Merged 3 group(s), demoted 5 stack(s)\"[/i] when a merge fills an existing stack without freeing a slot).[/*]\n<br />[*]Single isolated stacks are left untouched so nothing is demoted for no reason. Flowers are grouped by item [b]and colour[/b], so different flower shades are never mixed.[/*]\n<br />[/list][size=4][b]How Is This Different?[/b][/size]\n<br />[list]\n<br />[*][b]Vanilla Organize button[/b]: Sorts slots, but different qualities still refuse to stack.[/*]\n<br />[*][b]Bulk-demote tools[/b]: One click flattens every quality in the container; protecting high-value stacks requires editing config exclude lists or pulling items out manually.[/*]\n<br />[*][b]PinAndDemote[/b]: Protect exact stacks right inside the game with a click, see the padlock icon before you press K, and merge the rest in place.[/*]\n<br />[/list][size=4][b]What It Never Touches[/b][/size]\n<br />[list]\n<br />[*][b]Iridium-quality (purple star) items[/b]: Never locked, never demoted, never badged. Always safe.[/*]\n<br />[*][b]Protected categories[/b]: Tools, unstackables, big craftables, quest items, artisan goods, and cooked dishes are always skipped.[/*]\n<br />[*][b]Excluded menus &amp; states[/b]: Shipping bin, mini shipping bin, shops, museum, fishing treasure chests, dialogue, cutscenes, hotbar while walking around (for locking), typing in chat, or holding an item on your cursor.[/*]\n<br />[*][b]Strict container isolation[/b]: Pressing K in a chest never touches your backpack, and vice versa.[/*]\n<br />[*][b]Full 999 protection[/b]: If earlier stacks in a group are already full at 999 with no merge capacity, the group is skipped so high-quality items are never wasted for zero freed slots. Merging strictly respects the 999 cap.[/*]\n<br />[/list",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56346",
+	"Version": "1.2.0",
+	"Updated": "2026-12-23T04:59:10+00:00",
+	"Downloads": [
+		{
+			"Id": 196519,
+			"Type": "Main",
+			"DisplayName": "PinAndDemote 1.2.0",
+			"FileName": "7a/cc/2f/7acc2fd1-c9f5-43da-b762-d798698b43a0",
+			"Description": "v1.2.0 — Force Normal Quality (0-star) mode, optional GMCM support, vanilla sounds, and a shop/shipping-bin right-click fix.",
+			"Version": "1.2.0",
+			"SizeInBytes": 26201,
+			"Uploaded": "2026-12-23T04:59:10+00:00",
+			"Mods": [
+				{
+					"Id": "Yuki.PinAndDemote",
+					"DisplayName": "PinAndDemote",
+					"Type": "Smapi",
+					"RelativePath": "PinAndDemote",
+					"Manifest": {
+						"Name": "PinAndDemote",
+						"Description": "Pin specific item stacks to protect them, then demote multi-quality stackable items to the lowest existing quality in the current chest or inventory and merge in-place.",
+						"Author": "Yuki",
+						"Version": "1.2.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "PinAndDemote.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:56346"
+						],
+						"UniqueId": "Yuki.PinAndDemote"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342583207,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443034,
+		"UploaderId": 78309258,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}

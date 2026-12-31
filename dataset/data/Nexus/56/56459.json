@@ -1,0 +1,52 @@
+{
+	"Site": "Nexus",
+	"Id": 56459,
+	"Name": "Custom Critters - Unofficial 1.6 Update",
+	"Author": "Sycopup",
+	"Description": "[size=4][b]Description[/b][/size]\n<br />Unofficial 1.6 update of Custom Critters (by spacechase0), a framework that lets content packs add custom critters to the world. The original v1.3.3 (29 Oct 2022) is tagged Broken in Version 1.6 and no longer loads. This update finishes raytalities' unofficial 1.6 work and fixes the remaining bugs, including several Android-only defects.\n<br />\n<br />This mod does nothing on its own — install at least one Custom Critters content pack (e.g. bees, moths, or Cranber's Fireflies) to see critters in your world. Content packs go in the Critters folder inside the Custom Critters mod folder.\n<br />\n<br />[size=4][b]What was fixed in 1.3.4[/b][/size]\n<br />[list]\n<br />[*]The light crash: every glowing critter (fireflies, luna moths, anything with a Light section) used the vanilla light name (e.g. sconceLight) as its light source's ID and registered it with Dictionary.Add. The second glowing critter of the same type crashed the game with ArgumentException: An item with the same key has already been added. Key: sconceLight (most often when returning to the farm at night). The fix copies exactly what vanilla fireflies do in 1.6: every critter light gets a unique ID, lights are registered so a repeat can never throw, and lights are removed when their critter despawns.\n<br />[*]Glowing critters lost their glow: the glow colour was inverted (255 - R/G/B, a 1.5 leftover). In 1.6 the colour is used directly as the tint, so white glows were black/invisible. Colours are now passed through unchanged.\n<br />[*]Critters wouldn't draw at all on Android: the old draw call used an 8-argument AnimatedSprite.draw overload that doesn't exist on Android 1.6.15.3. Now uses the 10-argument overload.\n<br />[*]Crash on warp (Android): the warp handler used WarpedEventArgs.NewLocation, which is unusable on Android. Now uses Game1.currentLocation.\n<br />[/list]\n<br />[size=4][b]Requirements[/b][/size]\n<br />SMAPI (4.x). No other dependencies. Content packs are separate.\n<br />\n<br />[size=4][b]Tested on[/b][/size]\n<br />Stardew Valley 1.6.15.3 / SMAPI 4.3.2.5 (Android via JunimoGate), and PC 1.6. Confirmed in-game: fireflies glow on the farm at night with no crash.\n<br />\n<br />[size=4][b]Credits[/b][/size]\n<br />spacechase0 — original author of Custom Critters; raytalities — unofficial 1.6 update (1.3.4-unofficial.1) this revival is built on; sweetyhigh — posted about the unofficial update on Nexus; Sycopup — this unofficial 1.6 update (1.3.4).\n<br />\n<br />[size=4][b]License[/b][/size]\n<br />MIT License — Copyright (c) 2021 Chase W. Included in the mod folder.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56459",
+	"Version": "1.3.4",
+	"Updated": "2026-12-05T04:11:01+00:00",
+	"Downloads": [
+		{
+			"Id": 193932,
+			"Type": "Main",
+			"DisplayName": "CustomCritters 1.3.4",
+			"FileName": "43/7c/75/437c75ce-6263-4fd1-8811-67e05327e0f3",
+			"Description": "",
+			"Version": "1.3.4",
+			"SizeInBytes": 26397,
+			"Uploaded": "2026-12-05T04:11:01+00:00",
+			"Mods": [
+				{
+					"Id": "spacechase0.CustomCritters",
+					"DisplayName": "Custom Critters",
+					"Type": "Smapi",
+					"RelativePath": "CustomCritters",
+					"Manifest": {
+						"Name": "Custom Critters",
+						"Description": "Lets content packs add custom critters to the world.",
+						"Author": "spacechase0",
+						"Version": "1.3.4",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "CustomCritters.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "spacechase0.CustomCritters"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580620,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443147,
+		"UploaderId": 44163097,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}

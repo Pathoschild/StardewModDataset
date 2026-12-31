@@ -1,0 +1,52 @@
+{
+	"Site": "Nexus",
+	"Id": 56518,
+	"Name": "Portrait Rect Fix",
+	"Author": "CnNameMoFaShaoNvOcYveWen",
+	"Description": "# Portrait Rect Fix\n<br />\n<br />Fixes high-resolution portraits in menus that read `NPC.getMugShotSourceRect()` — the social page, NPC Map Locations, and anything else that draws a small mug shot instead of the dialogue portrait.\n<br />\n<br />## The problem\n<br />\n<br />`NPC.getMugShotSourceRect()` returns `Data/Characters → MugShotSourceRect` when a mod defines it, otherwise `new Rectangle(0, 0, 16, 24)`. Both assume the vanilla 64×96 portrait sheet.\n<br />\n<br />A 256×512 or 512×1024 portrait sheet run through that rectangle shows only a small block from the top-left corner — in practice, a hat and a chin.\n<br />\n<br />## What this mod does\n<br />\n<br />Postfix on `NPC.getMugShotSourceRect`. When the NPC's portrait texture is at least 192 px wide, it returns the first square cell instead:\n<br />\n<br />```csharp\n<br />int cell = tex.Width / 2;\n<br />if (tex.Height % cell != 0) return;\u00A0 \u00A0 \u00A0 // skip half-cut sheets\n<br />__result = new Rectangle(0, 0, cell, cell * 3 / 2);\u00A0 // 2:3, like vanilla's 16x24\n<br />```\n<br />\n<br />Sheets whose height is not an exact multiple of the cell size are left untouched, so partially exported images do not get sliced.\n<br />\n<br />The crop keeps vanilla's 2:3 ratio because menus draw mug shots in a 2:3 box; a square crop would be squashed. If a sheet is too short for the taller crop, it falls back to a square.\n<br />\n<br />## Config\n<br />\n<br />`config.json` is created on first launch:\n<br />\n<br />```json\n<br />{\n<br />\u00A0 \"KeepPortraitAspect\": true\n<br />}\n<br />```\n<br />\n<br />Set it to `false` to use a square crop instead.\n<br />\n<br />## Install\n<br />\n<br />1. SMAPI 4.0.0 or later.\n<br />2. Unzip into `Stardew Valley/Mods`.\n<br />\n<br />No dependency on Portraiture; it works on the raw `NPC.Portrait` texture.\n<br />\n<br />## Limits\n<br />\n<br />- The crop is a fixed 2:3 box at the top-left cell. Sheets where the face is not centred in the first cell will look off.\n<br />- Portraits already handled by Portraiture's own drawing path are unaffected.\n<br />\n<br />## Changelog\n<br />\n<br />**1.1.0** — 2:3 crop by default (was square), config option `KeepPortraitAspect`.\n<br />\n<br />**1.0.1** — English log output; UniqueID changed to `Nile.PortraitRectFix`.\n<br />\n<br />**1.0.0** — initial release.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56518",
+	"Version": "1",
+	"Updated": "2026-12-06T07:58:47+00:00",
+	"Downloads": [
+		{
+			"Id": 194072,
+			"Type": "Main",
+			"DisplayName": "Portrait Rect Fix",
+			"FileName": "59/ea/44/59ea44ef-1e0c-41a9-8182-5a81159f1c2d",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 4977,
+			"Uploaded": "2026-12-06T07:58:47+00:00",
+			"Mods": [
+				{
+					"Id": "Nile.PortraitRectFix",
+					"DisplayName": "Portrait Rect Fix",
+					"Type": "Smapi",
+					"RelativePath": "Portrait Rect Fix",
+					"Manifest": {
+						"Name": "Portrait Rect Fix",
+						"Description": "Fixes high-resolution portraits in menus that read NPC.getMugShotSourceRect (social page, NPC Map Locations). 2:3 crop by default, configurable.",
+						"Author": "Nile",
+						"Version": "1.1.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "PortraitRectFix.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "Nile.PortraitRectFix"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580760,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443206,
+		"UploaderId": 222985419,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}

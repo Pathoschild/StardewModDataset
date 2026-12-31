@@ -1,0 +1,53 @@
+{
+	"Site": "Nexus",
+	"Id": 58161,
+	"Name": "Stardew Data Collector",
+	"Author": "GZALATARA",
+	"AuthorLabel": "zalataraglados-prog",
+	"Description": "[size=4][b]What happened after the player pressed a key?[/b][/size]\n<br />Stardew Data Collector records single-player gameplay as a sequence of structured events and state snapshots. Follow a stack of items from the backpack to a chest, inspect a nearby machine as it becomes ready, or compare an evening shipment with its overnight settlement. The recorder captures observations, leaving you to decide what the player intended.\n<br />\n<br />[b]Requirements and installation[/b]\n<br />Tested on Windows 11 with Stardew Valley 1.6.15 and SMAPI 4.5.2. Extract the ZIP into Mods so the StardewDataCollector folder contains manifest.json, StardewDataCollector.dll and LICENSE.txt. No other mod or model is required. Back up Recordings and config.json before upgrading or removing the mod.\n<br />\n<br />[b]Record a session[/b]\n<br />1. Launch through SMAPI and load a single-player save. Recording is off by default.\n<br />2. Enter [b]sdc_start morning[/b] in the SMAPI console. Walk a few tiles and open a chest.\n<br />3. Enter [b]sdc_mark chest[/b] to add a marker and snapshot. Check status with [b]sdc_status[/b].\n<br />4. Enter [b]sdc_stop[/b] and wait for [b]Sealed[/b] before closing the game.\n<br />\n<br />[b]What gets recorded[/b]\n<br />Open Mods/StardewDataCollector/Recordings. Each session folder contains events.jsonl, numbered JSON snapshots, and a session-manifest.json with file sizes and SHA-256 hashes. Each game day gets its own segment. A shared run_id connects consecutive days.\n<br />\n<br />Events include button changes, cursor positions at input changes, movement between tiles, inventory and menu changes, nearby machines, chests, debris and shipping. Snapshots include player state, time and weather, plus objects, crops and characters on the current map and farm. This mod does not capture video, play back recordings or automate gameplay.\n<br />\n<br />[b]Privacy and settings[/b]\n<br />The mod writes locally and does not upload recordings. Button capture is enabled during recording by default. To omit buttons and cursor positions, set CaptureInputs to false in config.json and restart the game. Recognized text entry and chat are skipped, but other mods may use custom text boxes. Stop recording before typing sensitive information. Review identifiers, labels and inputs before sharing. Only collect and process material you have permission to use.\n<br />\n<br />For large farms, turn off HourlySnapshots or SnapshotOnWarp to reduce snapshot frequency. Multiplayer, split-screen and large mod packs are outside the tested scope.\n<br />\n<br />[b]Version 0.1.1[/b]\n<br />Fixes duplicate shipping settlements at day boundaries. An accelerated eight-day test recorded 3,117 events and 110 snapshots across seven saves. Use tools/verify.py from the repository to check each session before analysis.\n<br />\n<br />[url=https://github.com/zalataraglados-prog/StardewValley-DataCollector/tree/v0.1.1]Source code, data format, validation report and Python verification tool[/url]\n<br />\n<br />[b]License[/b]\n<br />PolyForm Noncommercial 1.0.0. See LICENSE.txt for permitted purposes, exceptions and notice requirements. Commercial use outside the license requires separate permission.\n<br />\n<br />[b]AI disclosure[/b]\n<br />OpenAI Codex generated and adapted substantial portions of the collector code, tests, verification tools, documentation and this listing. The mod itself does not run an AI model or send data to an AI service.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/58161",
+	"Version": "0.1.1",
+	"Updated": "2026-12-30T20:48:00+00:00",
+	"Downloads": [
+		{
+			"Id": 197998,
+			"Type": "Main",
+			"DisplayName": "Stardew Data Collector 0.1.1",
+			"FileName": "df/65/5a/df655afa-4eb5-436e-b7d4-649e533d0e44",
+			"Description": "",
+			"Version": "0.1.1",
+			"SizeInBytes": 78504,
+			"Uploaded": "2026-12-30T20:48:00+00:00",
+			"Mods": [
+				{
+					"Id": "zalataraglados.StardewDataCollector",
+					"DisplayName": "Stardew Data Collector",
+					"Type": "Smapi",
+					"RelativePath": "StardewDataCollector",
+					"Manifest": {
+						"Name": "Stardew Data Collector",
+						"Description": "Opt-in, local-only collection of structured gameplay data for single-player demonstrations.",
+						"Author": "zalataraglados-prog",
+						"Version": "0.1.1",
+						"MinimumApiVersion": "4.5.2",
+						"EntryDll": "StardewDataCollector.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "zalataraglados.StardewDataCollector"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584686,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444849,
+		"UploaderId": 298970376,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}

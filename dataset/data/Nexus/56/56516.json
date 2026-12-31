@@ -1,0 +1,57 @@
+{
+	"Site": "Nexus",
+	"Id": 56516,
+	"Name": "Portrait Column Fix",
+	"Author": "CnNameMoFaShaoNvOcYveWen",
+	"Description": "# Portrait Column Fix\n<br />\n<br />A compatibility patch for [Portraiture](https://www.nexusmods.com/stardewvalley/mods/999).\n<br />\n<br />Portraiture assumes every portrait sheet has **two columns**: it treats one frame as `texture.Width / 2` pixels wide. Portrait packs that store a single column of frames therefore get scaled to half width, and in-game you only see the left half of each portrait (usually a headless torso or a cropped face).\n<br />\n<br />This mod fixes that, and also fills a gap in Portraiture's HDP mode.\n<br />\n<br />## What it does\n<br />\n<br />**1. Single-column support**\n<br />\n<br />After Portraiture loads its portrait sets, each texture is checked in two steps.\n<br />\n<br />1. **Geometry.** Two columns require `height % (width / 2) == 0`; one column requires `height % width == 0`.\n<br />\u00A0 - only one fits → that is the layout\n<br />\u00A0 - neither fits → skip the sheet (it cannot be sliced cleanly either way)\n<br />\u00A0 - both fit → step 2\n<br />2. **Gutter.** Sample eight horizontal strips, build a per-column alpha profile, and look at the middle band (46%–54% of the width). An empty gutter there means two columns; content means one column.\n<br />\n<br />Single-column sheets get their scale recalculated as `width / 64` instead of `(width / 2) / 64`. Two-column sheets, animated sheets and vanilla portraits are not touched.\n<br />\n<br />&gt; Version 1.1.0 used a simpler test (average coverage of a 42%–58% band). That misfires on two-column sheets whose frames are full-bleed — it classified Wizard and Abigail as single-column and would have zoomed them 2×. 1.2.0 replaces it with the two-step test above; 10 hand-checked sheets (Wizard, Abigail, Amon, Grandpa, Dwarf, Gunther, Marlon, Aisty, …) now classify correctly.\n<br />\n<br />**2. HDP asset bridge**\n<br />\n<br />Portraiture 1.12.x can read HD Portraits (`HDP`) style metadata from the asset `Mods/HDPortraits/&lt;NPC&gt;`, but that asset is only registered by the original HD Portraits framework, which is not usable on Stardew Valley 1.6 (it depends on the discontinued AeroCore).\n<br />\n<br />This mod scans for `&lt;any mod&gt;/Portraits/HDPortraits/&lt;NPC&gt;/` (or `&lt;any mod&gt;/HDPortraits/&lt;NPC&gt;/`) and registers both the metadata model and the texture for Portraiture, so the HDP branch works without HD Portraits installed.\n<br />\n<br />`metadata.json` inside each NPC folder may contain `{ \"Size\": 256 }`; without it, `Size` defaults to 64.\n<br />\n<br />## Install\n<br />\n<br />1. Install [SMAPI](https://smapi.io/) 4.0.0 or later.\n<br />2. Install Portraiture.\n<br />3. Unzip this mod into `Stardew Valley/Mods`.\n<br />\n<br />The mod does nothing (and logs a single line) when Portraiture is not installed.\n<br />\n<br />## Config\n<br />\n<br />`config.json` is created on first launch:\n<br />\n<br />```json\n<br />{\n<br />\u00A0 \"EnableColumnFix\": true,\n<br />\u00A0 \"EnableHdpBridge\": true,\n<br />\u00A0 \"VerboseLogging\": false\n<br />}\n<br />```\n<br />\n<br />| Option\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Default | Meaning\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />| ----------------- | ------- | --------------------------------------------- |\n<br />| `EnableColumnFix` | `true`\u00A0 | Rescale single-column portrait sheets\u00A0 \u00A0 \u00A0 \u00A0 |\n<br />| `EnableHdpBridge` | `true`\u00A0 | Register HDP portrait folders for Portraiture |\n<br />| `VerboseLogging`\u00A0 | `false` | Log empty HDP scans and similar detail\u00A0 \u00A0 \u00A0 \u00A0 |\n<br />\n<br />## Using HDP portraits\n<br />\n<br />Portraiture only reads `Mods/HDPortraits/&lt;NPC&gt;` when its active set is `HDP`. Either:\n<br />\n<br />- set `\"HPDOption\": true` in Portraiture's `config.json` and switch sets in game (default key `P`), or\n<br />- keep your current set and use the HDP folders as an alternative preset.\n<br />\n<br />If the original HD Portraits mod (`tlitookilakin.HDPortraits`) is installed, this mod's bridge turns itself off to avoid competing with it.\n<br />\n<br />## Compatibility\n<br />\n<br />- Built against Stardew Valley 1.6.15 / SMAPI 4.x.\n<br />- Patch target: `Portraiture.TextureLoader.loadAllPortraits` (Portraiture 1.12.x). If a future Portraiture version renames that method, the column fix logs a warning and skips instead of throwing.\n<br />- Safe to install without Portraiture; no patches are applied in that case.\n<br />\n<br />## Notes\n<br />\n<br />- The single-column test reads pixel data from the top 128 rows of each sheet, so very small or fully transparent sheets are ignored.\n<br />- Animated portrait sheets (`*_anim_*` naming) are left as-is.\n<br />\n<br />## Changelog\n<br />\n<br />**1.2.1** — HDP assets are registered at low priority, so a content pack that supplies the same asset wins.\n<br />\n<br />**1.2.0**\n<br />\n<br />- Column detection rewritten: geometry feasibility first, then a centre-gutter test.\n<br />- Fixes a false-positive bug in 1.1.0 that classified full-bleed two-column sheets (e.g. Wizard, Abigail) as single-column and doubled their scale.\n<br />- Verified against 10 hand-checked sheets; on a 496-sheet set it now marks 55 as single-column instead of 264.\n<br />\n<br />**1.1.0**\n<br />\n<br />- Config options (`EnableColumnFix`, `EnableHdpBridge`, `VerboseLogging`).\n<br />- HDP bridge disables itself when the original HD Portraits mod is present.\n<br />- English log output; UniqueID changed to `Nile.PortraitColumnFix`.\n<br />\n<br />**1.0.0**\n<br />\n<br />- Single-column rescale patch.\n<br />- HDP asset registration.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56516",
+	"Version": "1.0",
+	"Updated": "2026-12-06T07:25:30+00:00",
+	"Downloads": [
+		{
+			"Id": 194069,
+			"Type": "Main",
+			"DisplayName": "Portrait Column Fix",
+			"FileName": "61/fc/21/61fc2119-3d1d-417d-ae34-93210f208eb7",
+			"Description": "",
+			"Version": "1.0",
+			"SizeInBytes": 11177,
+			"Uploaded": "2026-12-06T07:25:30+00:00",
+			"Mods": [
+				{
+					"Id": "Nile.PortraitColumnFix",
+					"DisplayName": "Portrait Column Fix",
+					"Type": "Smapi",
+					"RelativePath": "Portrait Column Fix",
+					"Manifest": {
+						"Name": "Portrait Column Fix",
+						"Description": "Makes Portraiture handle single-column portrait sheets correctly, and registers HDP portrait folders for Portraiture's HDP mode.",
+						"Author": "Nile",
+						"Version": "1.2.1",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "PortraitColumnFix.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "Platonymous.Portraiture",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [],
+						"UniqueId": "Nile.PortraitColumnFix"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580757,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443204,
+		"UploaderId": 222985419,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}

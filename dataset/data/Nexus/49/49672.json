@@ -1,22 +1,22 @@
 {
 	"Site": "Nexus",
 	"Id": 49672,
-	"Name": "Proactive Talk - Portugues do Brasil (PT-BR)",
+	"Name": "Proactive Talk - API and Multilanguage Support",
 	"Author": "WSAEZ",
-	"Description": "Tradução para Português do Brasil do mod [url=https://www.nexusmods.com/stardewvalley/mods/48245]Proactive Talk[/url], do Miricancan.\n<br />\n<br />[b]O QUE O MOD FAZ[/b]\n<br />- NPCs se aproximam e puxam conversa com você quando você passa perto deles\n<br />- A chance de abordagem cresce com o nível de amizade (corações)\n<br />- 212 falas novas: sazonais, por nível de coração e condições especiais (chuva, manhã, Kent presente/ausente)\n<br />\n<br />[b]SOBRE ESTA VERSÃO[/b]\n<br />O mod original (v1) tem apenas inglês e chinês, escolhidos no menu de configuração do próprio mod (GMCM) — ele não usa o sistema i18n do SMAPI. Esta versão foi recompilada, adicionando a opção \"Português (BR)\" e a tradução completa das 212 falas (feita a partir do inglês e conferida com o texto original em chinês). Falas sem tradução caem automaticamente no inglês.\n<br />\n<br />O autor planeja uma versão oficial com mais idiomas; quando ela sair com o PT-BR integrado, esta página será aposentada em favor da oficial.\n<br />\n<br />[b]INSTALAÇÃO[/b]\n<br />1. Instale o [url=https://smapi.io/]SMAPI[/url] (obrigatório)\n<br />2. Extraia o zip na pasta Mods do Stardew Valley\n<br />3. O idioma já vem em Português; para trocar: menu do jogo → opções → configuração de mods (GMCM, opcional) → Proactive Talk\n<br />4. A tradução pode ser ajustada editando ProactiveTalk/assets/dialogue.json (chaves \"pt\") — não precisa recompilar\n<br />\n<br />[b]CRÉDITOS[/b]\n<br />- Miricancan — mod original e todos os diálogos (EN/ZH). Tradução criada e publicada com sua autorização.\n<br />- WillianSaez — opção PT-BR e tradução\n<br />- Tradução assistida por IA (Claude Fable), com revisão — por isso a tag \"AI-Generated Content\"",
+	"Description": "Proactive Talk with a Brazilian Portuguese option, a public API for other mods, and multilanguage support (EN / ZH / PT-BR). Based on [url=https://www.nexusmods.com/stardewvalley/mods/48245]Proactive Talk[/url] by Miricancan.\n<br />\n<br />[b]WHAT THE MOD DOES[/b]\n<br />- NPCs walk up and start a conversation when you pass near them\n<br />- The chance grows with friendship level (hearts)\n<br />- 212 new lines: seasonal, by heart level and special conditions (rain, morning, Kent present/absent)\n<br />\n<br />[b]ABOUT THIS VERSION[/b]\n<br />The original mod (v1) has English and Chinese only, chosen in the mod's own config menu (GMCM); it does not use SMAPI's i18n system. This version was rebuilt to add a \"Português (BR)\" option and a full translation of the 212 lines (made from the English text and checked against the original Chinese). Lines without a translation fall back to English.\n<br />\n<br />The author plans an official version with more languages; when it ships with PT-BR included, this page will be retired in favour of the official one.\n<br />\n<br />[b]API FOR MOD AUTHORS (1.1.0)[/b]\n<br />Other mods can ask an NPC to approach the player:\n<br />- IsNearby(npc): whether the NPC is within 3 tiles of the player, in the same location\n<br />- TryApproach(npc, text): opens the NPC's dialogue now with the given text; returns true if delivered, false if discarded\n<br />- TryApproachByKey(npc, translationKey): same, with a game translation key (Asset:Key)\n<br />Copy the IProactiveTalkApi interface into your mod and get it with helper.ModRegistry.GetApi&lt;IProactiveTalkApi&gt;(\"Custom.ProactiveTalk\").\n<br />Console command to try it: protalk_api near &lt;NPC&gt; | protalk_api say &lt;NPC&gt; &lt;text&gt; | protalk_api key &lt;NPC&gt; &lt;Asset:Key&gt;\n<br />\n<br />[b]INSTALL[/b]\n<br />1. Install [url=https://smapi.io/]SMAPI[/url] (required)\n<br />2. Unzip into the Stardew Valley Mods folder\n<br />3. The language defaults to Portuguese; to change it: game menu → options → mod config (GMCM, optional) → Proactive Talk\n<br />4. The translation can be adjusted by editing ProactiveTalk/assets/dialogue.json (\"pt\" keys); no rebuild needed\n<br />\n<br />Install this version OR the original, never both (same UniqueID).\n<br />\n<br />[b]CREDITS[/b]\n<br />- Miricancan: original mod and all dialogue (EN/ZH). Translation created and published with their permission.\n<br />- WillianSaez: PT-BR option, translation and API\n<br />- AI-assisted translation (Claude Fable), reviewed; hence the \"AI-Generated Content\" tag",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/49672",
-	"Version": "1.0.2",
-	"Updated": "2026-07-25T13:55:08+00:00",
+	"Version": "1.1.0",
+	"Updated": "2026-12-09T14:31:23+00:00",
 	"Downloads": [
 		{
-			"Id": 176228,
+			"Id": 194492,
 			"Type": "Main",
-			"DisplayName": "ProactiveTalk PTBR 1.0.2",
-			"FileName": "da/27/12/da271219-c7ed-46c7-82ea-7618ba6b616c",
-			"Description": "",
-			"Version": "1.0.2",
-			"SizeInBytes": 23115,
-			"Uploaded": "2026-07-25T13:55:08+00:00",
+			"DisplayName": "ProactiveTalk PTBR 1.1.0",
+			"FileName": "34/00/ee/3400eeab-652f-4e4a-a37f-2cf08a3d05b9",
+			"Description": "PT-BR option and translation, plus a public API for other mods (IProactiveTalkApi) and the protalk_api console command. Install this OR the original mod, never both.",
+			"Version": "1.1.0",
+			"SizeInBytes": 24514,
+			"Uploaded": "2026-12-09T14:31:23+00:00",
 			"Mods": [
 				{
 					"Id": "Custom.ProactiveTalk",
@@ -27,7 +27,7 @@
 						"Name": "Proactive Talk",
 						"Description": "NPCs occasionally approach the player to chat, with seasonal dialogue and language toggle (EN/ZH/PT-BR).",
 						"Author": "Miricancan (original), WillianSaez (PT-BR)",
-						"Version": "1.0.2",
+						"Version": "1.1.0",
 						"MinimumApiVersion": "4.0.0",
 						"EntryDll": "ProactiveTalk.dll",
 						"Dependencies": [
@@ -42,7 +42,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342562916,
+				"Uid": 5596342581180,
 				"CategoryId": 1,
 				"Primary": true
 			}

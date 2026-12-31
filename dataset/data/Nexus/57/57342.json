@@ -1,0 +1,78 @@
+{
+	"Site": "Nexus",
+	"Id": 57342,
+	"Name": "PapaMandari_PY - Citrus Crop and Two NPCs",
+	"Author": "crocodile723",
+	"Description": "[size=4][b]Description[/b][/size]\n<br />新增作物：耙耙柑，可重复收获，搭配专属进食 Buff ；\n<br />新增两位原创不可婚 NPC：朋朋、丫丫，包含独立日程、专属事件、四季对话。\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[list=1]\n<br />[*]先安装 SMAPI 与 Content Patcher；[/*]\n<br />[*]下载本模组的两个文件夹：\n<br />[code]PapaMandarin_Core、PapaMandarin_Content[/code][/*]\n<br />[*]将两个文件夹一起放入\n<br />[code]Stardew Valley/Mods[/code][/*]\n<br />[*]启动游戏，通过 SMAPI 进入。[/*]\n<br />[/list][size=4][b]Main features[/b][/size]\n<br />[list]\n<br />[*]耙耙柑：夏秋可种植，成熟后持续重复收获，拥有专属收益、食用效果与 Buff；[/*]\n<br />[*]延迟晕倒机制：触发 Buff 时，延后晕倒至 2:30；[/*]\n<br />[*]原创 NPC 朋朋、丫丫：独立肖像、行走贴图、日常行程；[/*]\n<br />[*]季节剧情：春、夏、秋、冬固定日期触发专属对话事件；[/*]\n<br />[*]出货感谢信：累计卖出耙耙柑后，有概率收到专属信件。[/*]\n<br />[/list][size=4][b]Requirements[/b][/size]\n<br />[list]\n<br />[*]SMAPI[/*]\n<br />[*]Content Patcher[/*]\n<br />[/list]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57342",
+	"Version": "1",
+	"Updated": "2026-12-19T14:08:52+00:00",
+	"Downloads": [
+		{
+			"Id": 195861,
+			"Type": "Main",
+			"DisplayName": "PapaMandarin 1.0.0",
+			"FileName": "89/5e/75/895e7504-f194-46ef-89ba-9c36b9898bc2",
+			"Description": "",
+			"Version": ".2",
+			"SizeInBytes": 50214,
+			"Uploaded": "2026-12-19T14:08:52+00:00",
+			"Mods": [
+				{
+					"Id": "723.PapaMandarinContent",
+					"DisplayName": "PapaMandarin Content",
+					"Type": "ContentPack",
+					"RelativePath": "PapaMandarin-1.0.0\\PapaMandarin Content 1.0.0",
+					"Manifest": {
+						"Name": "PapaMandarin Content",
+						"Description": "`1.新增作物-耙耙柑 2.新增两位NPC-朋朋、丫丫",
+						"Author": "723",
+						"Version": "1.0.0",
+						"ContentPackFor": {
+							"UniqueId": "Pathoschild.ContentPatcher"
+						},
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "723.PapaMandarinContent"
+					}
+				},
+				{
+					"Id": "723.PapaMandarinCore",
+					"DisplayName": "PapaMandarin Core",
+					"Type": "Smapi",
+					"RelativePath": "PapaMandarin-1.0.0\\PapaMandarin Core 1.0.0",
+					"Manifest": {
+						"Name": "PapaMandarin Core",
+						"Description": "耙耙柑逻辑与NPC互动",
+						"Author": "723",
+						"Version": "1.0.0",
+						"EntryDll": "PapaMandarin_Core.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "Pathoschild.ContentPatcher",
+								"IsRequired": true
+							},
+							{
+								"UniqueId": "723.PapaMandarinContent",
+								"IsRequired": true
+							}
+						],
+						"UpdateKeys": [],
+						"UniqueId": "723.PapaMandarinCore"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342582549,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444030,
+		"UploaderId": 170486303,
+		"CategoryId": 5,
+		"Adult": false
+	}
+}

@@ -1,0 +1,54 @@
+{
+	"Site": "Nexus",
+	"Id": 57912,
+	"Name": "Big Craftables",
+	"Author": "aedenthorn",
+	"Description": "[u][b][size=5]Overview[/size][/b][/u]\n<br />\n<br />With this mod, you can designate specific craftable \"[url=https://stardewvalleywiki.com/Modding:Machines]machines[/url]\" as having big counterparts that can be created by placing four of the ordinary version in a square and pressing the toggle key (default [b]Left Shift + B[/b]) while hovering over any of the machines.\n<br />\n<br />You can also set the mod to automatically convert four applicable machines into one on placement, via the config.\n<br />\n<br />By default, the mod recognizes the following machines:\n<br />[list]\n<br />[*](BC)12 - Keg[/*]\n<br />[*](BC)15 -\u00A0Preserves Jar[/*]\n<br />[*](BC)163 - Cask[/*]\n<br />[*](BC)Dehydrator - Dehydrator[/*]\n<br />[/list]You can add or remove machines in the config.json file that is created when you first run the game with the mod installed, just make sure you follow the syntax and have commas between each entry.\n<br />\n<br />By default, big versions receive and produce 8x the input and output material of the smaller ones.\n<br />\n<br />By default, big versions use the original graphic scaled up. You can set your own graphic texture, see Advanced below.\n<br />\n<br />\n<br />[u][b][size=5]Advanced[/size][/b][/u]\n<br />\n<br />The default entries in the config.json file have no specific information about each big machine.\u00A0You can optionally add information about the machines, either in the config.json file or by creating a content patcher pack.\n<br />\n<br />For example, in config.json:\n<br />\n<br />[code]\"(BC)12\": { \"BigMult\": 16 }[/code]\n<br />This sets the multiplier for the big Keg to 16, overriding the global setting.\n<br />\n<br />Or, using Content Patcher:\n<br />\n<br />[code]{\n<br />\u00A0 \u00A0 \"Format\": \"2.9.0\",\n<br />\u00A0 \u00A0 \"Changes\": [\n<br />\u00A0 \u00A0 \u00A0 \u00A0 {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Action\": \"EditData\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Target\": \"aedenthorn.BigCraftables/dict\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Entries\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"(BC)12\": {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"TexturePath\": \"{{ModId}}_BigKeg\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"BigMult\": 16,\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Data\": null\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 \u00A0 \u00A0 },\n<br />\u00A0 \u00A0 \u00A0 \u00A0 {\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Action\": \"Load\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"Target\": \"{{ModId}}_BigKeg\",\n<br />\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \"FromFile\": \"assets/keg.png\"\n<br />\u00A0 \u00A0 \u00A0 \u00A0 }\n<br />\u00A0 \u00A0 ]\n<br />}[/code]\n<br />This uses Content Patcher to tell the mod to load a custom graphic for the big Keg, and that its input and output multipliers should be fixed at 16.\n<br />\n<br />The \"Data\" field can contain an entire machine data entry following the syntax in [url=https://stardewvalleywiki.com/Modding:Machines][b]Data/Machines[/b][/url]. If it is left as null, the mod will copy the machine data from the original, modifying the input and output amounts as specified.\n<br />\n<br />\n<br />[u][b][size=5]Technical[/size][/b][/u]\n<br />\n<br />Requires SMAPI.\n<br />\n<br />Implements a\u00A0[url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url]\u00A0interface to change config settings in-game. To change colors, you will need [url=https://www.nexusmods.com/stardewvalley/mods/10505]GMCM Options[/url] as well.\n<br />\n<br />Translations should use config variable names as the keys, adding .Desc to the end of the key for hover descriptions.\n<br />\n<br />Code is at [url=https://github.com/aedenthorn/StardewValleyMods]https://github.com/aedenthorn/StardewValleyMods[/url].\n<br />\n<br />A list of all my mods for Stardew Valley is available at [url=https://www.nexusmods.com/stardewvalley/articles/895]https://www.nexusmods.com/stardewvalley/articles/895[/url].",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57912",
+	"Version": "0.1.1",
+	"Updated": "2026-12-27T14:55:22+00:00",
+	"Downloads": [
+		{
+			"Id": 197428,
+			"Type": "Main",
+			"DisplayName": "BigCraftables",
+			"FileName": "0d/bd/12/0dbd1204-3b2f-43da-8b1e-722417f39e14",
+			"Description": "Changes:<br /><br />Automate compatibility",
+			"Version": "0.1.1",
+			"SizeInBytes": 28238,
+			"Uploaded": "2026-12-27T14:55:22+00:00",
+			"Mods": [
+				{
+					"Id": "aedenthorn.BigCraftables",
+					"DisplayName": "Big Craftables",
+					"Type": "Smapi",
+					"RelativePath": "BigCraftables",
+					"Manifest": {
+						"Name": "Big Craftables",
+						"Description": "Big Craftables.",
+						"Author": "aedenthorn",
+						"Version": "0.1.1",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "BigCraftables.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:57912"
+						],
+						"UniqueId": "aedenthorn.BigCraftables"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584116,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444600,
+		"UploaderId": 18901754,
+		"CategoryId": 15,
+		"Adult": false
+	}
+}

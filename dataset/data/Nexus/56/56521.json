@@ -1,0 +1,57 @@
+{
+	"Site": "Nexus",
+	"Id": 56521,
+	"Name": "CP Manager",
+	"Author": "CnNameMoFaShaoNvOcYveWen",
+	"Description": "# CP Manager\n<br />\n<br />Console commands to inspect and toggle Content Patcher content packs without leaving the game or deleting files.\n<br />\n<br />## Commands\n<br />\n<br />| Command\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Effect\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />| ------------------------- | -------------------------------------------------------------- |\n<br />| `cpman list [n]`\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | List content packs with size and state (default 40)\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />| `cpman info &lt;keyword&gt;`\u00A0 \u00A0 | Show name, ID, version, folder, size, dependencies\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />| `cpman disable &lt;keyword&gt;` | Rename `manifest.json` → `manifest.json.off`\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />| `cpman enable &lt;keyword&gt;`\u00A0 | Rename it back\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 |\n<br />| `cpman diag`\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Count manifests, list packs with missing required dependencies |\n<br />| `cpman stat`\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 | Totals per first-level folder under `Mods` (count + size)\u00A0 \u00A0 \u00A0 |\n<br />\n<br />Keywords are matched against pack name and unique ID. If a keyword matches several packs, the command lists them and asks for a narrower one.\n<br />\n<br />## How disabling works\n<br />\n<br />The pack's `manifest.json` is renamed to `manifest.json.off`. Nothing is deleted, and `cpman enable` restores it. **A restart is required** — Content Patcher reads manifests at startup.\n<br />\n<br />Disabled packs still appear in `cpman list`, marked as disabled, because the scan reads the file system rather than SMAPI's loaded-mod list.\n<br />\n<br />## Notes\n<br />\n<br />- SMAPI 4.0.0 or later.\n<br />- Console output is English as of 1.0.1.\n<br />- Only content packs are touched. Code mods are listed but not toggled.\n<br />\n<br />## Changelog\n<br />\n<br />**1.1.0** — `cpman stat`: totals per first-level folder under `Mods`.\n<br />\n<br />**1.0.1** — English console output.\n<br />\n<br />**1.0.0** — initial release.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56521",
+	"Version": "1",
+	"Updated": "2026-12-06T08:19:23+00:00",
+	"Downloads": [
+		{
+			"Id": 194077,
+			"Type": "Main",
+			"DisplayName": "CP Manager",
+			"FileName": "ef/1a/cb/ef1acbb0-0828-4f51-a4be-4ba876d51f3c",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 9861,
+			"Uploaded": "2026-12-06T08:19:23+00:00",
+			"Mods": [
+				{
+					"Id": "Nile.CPManager",
+					"DisplayName": "CP Manager",
+					"Type": "Smapi",
+					"RelativePath": "CP Manager",
+					"Manifest": {
+						"Name": "CP Manager",
+						"Description": "Console commands to list, inspect and toggle Content Patcher packs without deleting files.",
+						"Author": "Nile",
+						"Version": "1.1.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "CPManager.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "Pathoschild.ContentPatcher",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [],
+						"UniqueId": "Nile.CPManager"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580765,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443209,
+		"UploaderId": 222985419,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}

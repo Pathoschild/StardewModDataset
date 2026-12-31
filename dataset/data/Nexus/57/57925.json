@@ -1,0 +1,52 @@
+{
+	"Site": "Nexus",
+	"Id": 57925,
+	"Name": "LinuxCoopFix",
+	"Author": "Mosty323",
+	"Description": "Linux Coop Fix\n<br />\n<br />Fixes co-op multiplayer issues for Linux players caused by a broken Galaxy SDK initialization.\n<br />\n<br />The Problem\n<br />On Linux systems running glibc 2.41+ (common on newer distros like Ubuntu 24.10, Arch, etc.), Stardew Valley fails to load the Galaxy SDK on startup. This causes the game to hang on \"Connecting to online services...\" and makes co-op completely unavailable — even via Steam.\n<br />\n<br />The root cause is that the Galaxy .so files ship with an executable GNU_STACK header, which glibc 2.41 no longer allows.\n<br />\n<br />What This Mod Does\n<br />On first launch, the mod patches the Galaxy .so files directly to remove the executable stack flag. After a restart, the Galaxy SDK loads correctly and co-op works again.\n<br />\n<br />- No external tools required (no patchelf needed)\n<br />- The patch is only applied once and remembered\n<br />- On Windows and macOS the mod does nothing\n<br />\n<br />Requirements\n<br />- SMAPI 4.0.0 or later\n<br />- Stardew Valley 1.6+\n<br />- Linux with glibc 2.41+ (the mod has no effect on other systems)\n<br />\n<br />Installation\n<br />1. Install SMAPI\n<br />2. Download this mod and unzip it\n<br />3. Place the LinuxCoopFix folder into your Mods folder\n<br />4. Launch the game via SMAPI\n<br />5. Restart the game once after the first launch\n<br />\n<br />Troubleshooting / Notes\n<br />If co-op still does not work after restarting, check your SMAPI log for errors from [Linux Coop Fix].\n<br />Your SMAPI log is located at: ~/.config/StardewValley/ErrorLogs/SMAPI-latest.txt\n<br />You can upload your log at smapi.io/log for easier reading.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57925",
+	"Version": "1",
+	"Updated": "2026-12-27T14:50:25+00:00",
+	"Downloads": [
+		{
+			"Id": 197426,
+			"Type": "Main",
+			"DisplayName": "LinuxCoopFix",
+			"FileName": "11/57/75/1157756a-1ee3-4dbc-8447-3b3c5b4b92b8",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 4798,
+			"Uploaded": "2026-12-27T14:50:25+00:00",
+			"Mods": [
+				{
+					"Id": "Mosty.LinuxCoopFix",
+					"DisplayName": "Linux Coop Fix",
+					"Type": "Smapi",
+					"RelativePath": "LinuxCoopFix",
+					"Manifest": {
+						"Name": "Linux Coop Fix",
+						"Description": "Fixes co-op multiplayer issues for Linux players (Galaxy SDK + Steam).",
+						"Author": "Mosty",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "LinuxCoopFix.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "Mosty.LinuxCoopFix"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584114,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444613,
+		"UploaderId": 263799781,
+		"CategoryId": 4,
+		"Adult": false
+	}
+}

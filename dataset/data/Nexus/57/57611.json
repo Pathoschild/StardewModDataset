@@ -1,0 +1,59 @@
+{
+	"Site": "Nexus",
+	"Id": 57611,
+	"Name": "Reliable Night Events",
+	"Author": "NoisyFox",
+	"Description": "[size=5][b]What does this mod do?[/b][/size]\n<br />\n<br />Did you know that when Stardew Valley decides you're going to receive a meteorite, there's a good chance you won't actually get one? The game selects a random landing location and checks whether it's suitable. If it isn't, the entire event is cancelled.\n<br />\n<br />Other night events suffer from similar problems, particularly as your farm becomes more developed and available space becomes scarce.\n<br />\n<br />Reliable Night Events changes this behaviour by giving these events a [b]much [/b]better chance of completing successfully.\n<br />\n<br />[b]It does NOT increase the chances of night events actually triggering -\u00A0[/b]it only makes sure that when an event triggers the game tries harder to find somewhere to put it.\n<br />\n<br />\n<br />[size=5][b]Features[/b][/size]\n<br />\n<br />[size=4][b]Meteorites[/b][/size]\n<br />Vanilla Stardew makes just [b]one attempt[/b] to find a suitable landing location. If that location is unsuitable, you lose the event this time. This is devastating since meteor events are somewhat rare.\n<br />\n<br />This mod searches every eligible landing location and randomly selects a valid alternative.\n<br />\n<br />As an added bonus, you can also completely protect your crops from meteorite impacts!\u00A0\n<br />\n<br />Note that if crop protection is enabled it takes priority over meteorite success;\u00A0if the [b]only [/b]valid spots for a meteorite strike are tiles with crops, the event will be cancelled. In practice this should be very rare because if there are any other valid spots one of those will be chosen instead. I guess if you've covered every square inch of your farm with crops it might fail but otherwise you should be ok.\n<br />\n<br />Other terrain features remain subject to normal vanilla meteorite damage.\n<br />\n<br />[size=4][b]Stone Owls[/b][/size]\n<br />Vanilla Stardew makes 50 random attempts to find somewhere to place your mysterious new garden ornament.\n<br />\n<br />If all 50 attempts fail, the mod searches every eligible location instead.\n<br />\n<br />[size=4][b]Strange Capsules[/b][/size]\n<br />Like Stone Owls, Strange Capsules get 50 attempts to find a suitable location.\n<br />\n<br />However, there's an additional problem. The game can mark the Strange Capsule event as having occurred [b]before it has successfully placed the capsule[/b]. Since this is normally a once-per-save event, you could miss out on it entirely!\n<br />\n<br />This mod searches for a valid alternative location and can also preserve your eligibility for a future Strange Capsule event if placement is genuinely impossible.\n<br />\n<br />[size=4][b]The Witch[/b][/size]\n<br />The Witch can visit your coop, perform her little ritual and leave without actually giving you an egg.\n<br />\n<br />Vanilla Stardew makes 200 random placement attempts inside the selected coop. If these fail, this mod searches all eligible locations for somewhere to place your Void Egg or Golden Egg.\n<br />\n<br />The Witch must still select an eligible coop. This mod does not change building eligibility requirements, Witch appearance chances or Slime Hutch visits.\n<br />\n<br />\n<br />[size=5][b]How does it work?[/b][/size]\n<br />\n<br />The mod allows the game to perform its normal placement checks first.\n<br />\n<br />If vanilla finds a suitable location, the mod leaves it alone, provided it doesn't violate your crop protection settings.\n<br />\n<br />If placement fails, the mod searches every possible location within the event's normal placement boundaries, applying the game's placement requirements and randomly selecting from the valid results.\n<br />\n<br />This means:\n<br />[list]\n<br />[*]No changes to the original event trigger probabilities.[/*]\n<br />[*]No changes to event priority or progression requirements.[/*]\n<br />[*]No unnecessary changes to successful vanilla placements.[/*]\n<br />[*]No arbitrary limit on the number of locations checked during fallback.[/*]\n<br />[*]No preference for one area of your farm over another within the eligible search area.[/*]\n<br />[*]No continuous background scanning of your farm.[/*]\n<br />[/list]If a suitable location exists within the normal search boundaries, the fallback search will find one.\n<br />\n<br />\n<br />[size=5][b]Configuration[/b][/size]\n<br />\n<br />All features can be independently enabled or disabled using [url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url] or by editing the generated config.json file.\n<br />\n<br />[b]All six options are enabled by default.[/b]\n<br />\n<br />[list]\n<br />[*][b]Reliable Meteorite Placement[/b] — Find an alternative landing location when placement fails.[/*]\n<br />[*][b]Protect Crops from Meteorites[/b] — Prevent meteorites from landing on planted crops.[/*]\n<br />[*][b]Reliable Stone Owl Placement[/b] — Find an alternative location for Stone Owls.[/*]\n<br />[*][b]Reliable Strange Capsule Placement[/b] — Find an alternative location for Strange Capsules.[/*]\n<br />[*][b]Preserve Eligibility on Failure[/b] — Allow a future Strange Capsule event if placement fails.[/*]\n<br />[*][b]Reliable Witch Egg Placement[/b] — Find an alternative location for Void and Golden Eggs.[/*]\n<br />[/list]Crop protection and Strange Capsule eligibility preservation can both be used independently of their respective placement improvements.\n<br />\n<br />Disabling all six options restores vanilla behaviour.\n<br />\n<br />\n<br />[size=5][b]Installation[/b][/size]\n<br />\n<br />[list=1]\n<br />[*]Install [url=https://smapi.io/]SMAPI[/url] (4.5.2 or later).[/*]\n<br />[*]Optionally (but [b]highly reccommende[/b]) install [url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu[/url].[/*]\n<br />[*]Download and extract this mod into your Stardew Valley Mods folder.[/*]\n<br />[*]Launch Stardew Valley through SMAPI.[/*]\n<br />[/list][size=5][b]Compatibility[/b][/size]\n<br />\n<br />[list]\n<br />[*]Developed and tested with Stardew Valley 1.6.15.[/*]\n<br />[*]Works with existing saves. No new game required.[/*]\n<br />[*]Tested alongside [url=https://www.nexusmods.com/stardewvalley/mods/10633]Night Event Chance Tweak[/url].[/*]\n<br />[*]Should work on all farm maps including custom maps.[/*]\n<br />[*]Multiplayer untested but should work :\u00A0install on the host and all farmhands. The host's settings take priority.[/*]\n<br />[/list][size=5][b]Frequently Asked Questions[/b][/size]\n<br />\n<br />[b]Will this make rare night events happen more often?[/b]\n<br />It won't increase the underlying chances of an event being selected. However, you may experience more successful events because fewer of them will be silently cancelled by the game.\n<br />\n<br />[b]Does this guarantee that every event will succeed?[/b]\n<br />Not if there is genuinely nowhere suitable to place the object. The mod respects the game's placement restrictions rather than forcing objects into invalid locations.\n<br />\n<br />[b]Will this give me another Strange Capsule if I've already received one?[/b]\n<br />No. The normal once-per-save restriction remains intact. The eligibility protection only applies when a newly selected capsule event fails to place its capsule. It cannot retroactively recover a previously missed event.\n<br />\n<br />[b]Why hasn't the Witch visited my coop?[/b]\n<br />The normal eligibility requirements still apply. The Witch needs a Big Coop or Deluxe Coop with spare animal capacity and fewer than 50 objects inside, and must also pass the game's additional building selection roll.\n<br />\n<br />[b]What about the Crop Fairy?[/b]\n<br />The Crop Fairy already searches through all eligible crops when choosing a target, so she doesn't suffer from the same random placement problem. There's nothing to fix!\n<br />\n<br />[b]Will this affect performance?[/b]\n<br />The additional search only runs when a relevant event needs intervention. During testing on the Standard Farm, successful fallback searches typically took only a few milliseconds.\n<br />\n<br />[b]Can I uninstall it?[/b]\n<br />Yes. Simply remove the mod from your Mods folder. All objects placed by this mod are normal vanilla game objects and remain after removal.\u00A0\n<br />\n<br />\n<br />[size=5][b]Bug Reports[/b][/size]\n<br />\n<br />If you encounter any problems, please include your [url=https://smapi.io/log]SMAPI log[/url], your farm type and the in-game date on which the problem occurred.\n<br />\n<br />The mod records placement decisions and fallback results in the SMAPI log to help with troubleshooting.\n<br />\n<br />\n<br />[size=5][b]Credits &amp; Thanks[/b][/size]\n<br />\n<br />A very special thank you to [url=https://www.nexusmods.com/stardewvalley/users/18901754]aedenthorn[/url] for [url=https://www.nexusmods.com/stardewvalley/mods/10633]Night Event Chance Tweak[/url], which was invaluable for testing this mod.\n<br />\n<br />Being able to reliably trigger otherwise rare night events made testing and verifying all of these placement improvements considerably easier!",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57611",
+	"Version": "1.0.1",
+	"Updated": "2026-12-27T13:53:44+00:00",
+	"Downloads": [
+		{
+			"Id": 197417,
+			"Type": "Main",
+			"DisplayName": "ReliableNightEvents 1.0.1",
+			"FileName": "50/b4/63/50b4638b-7a7a-4420-acf4-0f40915a55e5",
+			"Description": "Manifest updated with Nexus ID",
+			"Version": "1.0.1",
+			"SizeInBytes": 21914,
+			"Uploaded": "2026-12-27T13:53:44+00:00",
+			"Mods": [
+				{
+					"Id": "Stephen.ReliableNightEvents",
+					"DisplayName": "Reliable Night Events",
+					"Type": "Smapi",
+					"RelativePath": "ReliableNightEvents",
+					"Manifest": {
+						"Name": "Reliable Night Events",
+						"Description": "Find valid spots for meteorites, Stone Owls, Strange Capsules and Witch eggs without changing event odds. Protect crops from impacts.",
+						"Author": "Stephen",
+						"Version": "1.0.1",
+						"MinimumApiVersion": "4.5.2",
+						"EntryDll": "ReliableNightEvents.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "spacechase0.GenericModConfigMenu",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [
+							"Nexus:57611"
+						],
+						"UniqueId": "Stephen.ReliableNightEvents"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584105,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444299,
+		"UploaderId": 594738,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}

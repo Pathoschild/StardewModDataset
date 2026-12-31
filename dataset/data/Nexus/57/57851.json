@@ -1,0 +1,74 @@
+{
+	"Site": "Nexus",
+	"Id": 57851,
+	"Name": "Stardew Enhanced Visuals",
+	"Author": "SHASHFORGE",
+	"Description": "[b][color=#e69138][size=5][font=Times New Roman]Stardew Enhanced Visuals[/font][/size][/color][/b]\n<br />[heading][b]Description[/b][/heading]\n<br />[b]Stardew Visual Enhancer (SVE)[/b] is a real-time GPU visual overhaul for Stardew Valley 1.6 that upgrades lighting, shadows, water, textures, weather, and world motion using custom MGFX v9 shaders, G-buffer normal cues, and cached ONNX depth-assisted normal maps—while keeping pixel art crisp and leaving save files untouched.\n<br />Instead of applying a flat screen tint or external overlay, SVE integrates directly into Stardew Valley's rendering pipeline through two coordinated SMAPI mods ( [SVE] Core and\u00A0[size=2][font=Monaco, Menlo, Consolas, monospace][SVE] Dynamic Lighting[/font][/size]) to bring balanced HD-2D atmosphere, realistic water reflections, volumetric sunlight, and living environmental motion to every season and time of day. Press [b]F10[/b] in-game anytime to switch instantly between SVE and vanilla visuals for side-by-side comparison.\n<br />[line]\n<br />[heading][b]Installation Instructions[/b][/heading]\n<br />[list=1]\n<br />[*]Install [b]SMAPI 4.0.0[/b] or later.[/*]\n<br />[*][i](Recommended)[/i] Install [b]Generic Mod Config Menu (GMCM)[/b] so you can adjust every preset, slider, and toggle in-game.[/*]\n<br />[*]Download \n<br />[code]StardewVisualEnhancer-1.2.3.zip[/code]and extract it directly into your \n<br />[code]Stardew Valley/Mods/[/code]folder.[/*]\n<br />[*]Verify your folder layout looks like this (do not move files out of the two sub-folders):\n<br />text\n<br />\n<br />Stardew Valley/Mods/StardewVisualEnhancer/\n<br />├── README.md\n<br />├── [SVE] Core/\n<br />└── [SVE] Dynamic Lighting/[/*]\n<br />[*]Launch Stardew Valley via SMAPI.\n<br />[list]\n<br />[*][i](Note on First Launch)[/i]: Cached AI normal maps (\n<br />[code]_n.png[/code]) are generated once per spritesheet in \n<br />[code][SVE] Core/Cache/[/code]and reused automatically on future launches so gameplay stays smooth.[/*]\n<br />[*][i](Updating)[/i]: Delete the previous \n<br />[code]StardewVisualEnhancer[/code]folder cleanly before extracting a new version (back up your \n<br />[code]config.json[/code]first if you want to keep custom slider values).[/*]\n<br />[/list][/*]\n<br />[/list][line]\n<br />[heading][b]Main Features[/b][/heading]\n<br />[list]\n<br />[*][b]Two Distinct Lighting Styles (Live-Switchable)[/b]\n<br />[list]\n<br />[*][b]SVE Smooth Relief &amp; Moonlight [i](Default)[/i][/b]: Cool balanced moonlight outdoors, warm amber dawn/sunset curves, readable mines/interiors, and light-smoothed relief shading that preserves crisp sprite outlines.[/*]\n<br />[*][b]SVE Cinematic HDR[/b]: High-contrast HD-2D PBR lighting with crisp directional shading.[/*]\n<br />[/list][/*]\n<br />[*][b]Deferred Point Lights, PBR Materials &amp; Volumetric Glow[/b]\n<br />[list]\n<br />[*]Torches, campfires, fireplaces, streetlamps, windows, and indoor TVs act as real colored point lights reacting to material specular/roughness classes (wood, stone, metal, glass, cloth, foliage).[/*]\n<br />[*]Screen-space outdoor [b]Volumetric God Rays[/b] plus [b]Dynamic Window Light Spills &amp; Golden Hour Shafts[/b] indoors, paired with tight highlight-safe HDR bloom.[/*]\n<br />[/list][/*]\n<br />[*][b]True Water &amp; Post-Rain Puddle Reflections[/b]\n<br />[list]\n<br />[*]Real-time inverted reflections of buildings, bridges, cliffs, furniture, fences, lamps, crab pots, trees, NPCs, horses, and farmers across rivers, oceans, ponds, and lakes.[/*]\n<br />[*]Includes multiple Water Pack themes (TropicalTeal, CrystalClear, DeepOcean, NaturalRiver, Subtle, Custom), animated shimmer, underwater caustics, pixel-crisp diamond glints, shoreline foam, rain ripples, and night star/shooting-star reflections.[/*]\n<br />[*]Rain creates wet darkened sand/ground and reflective puddles with dynamic footstep/hoof water splashes and configurable drying times.[/*]\n<br />[/list][/*]\n<br />[*][b]Dynamic Cast Shadows &amp; Forest Canopy Lighting[/b]\n<br />[list]\n<br />[*][code][SVE] Dynamic Lighting[/code]Casts solar-aligned shadows beneath buildings, trees, bushes, stumps, boulders, giant crops, farmers, NPCs, and horses, alongside deciduous tree canopy sun shafts and pine rim highlights.[/*]\n<br />[/list][/*]\n<br />[*][b]ONNX AI Normal Maps, HD Synthesis &amp; Super-Resolution[/b]\n<br />[list]\n<br />[*]Generates cached \n<br />[code]_n.png[/code]depth normal maps once via \n<br />[code]depth_model.onnx[/code](with optional DirectML GPU acceleration) so light wraps naturally around roofs, tools, furniture, crops, and hotbar/inventory item boxes.[/*]\n<br />[*]GPU HD texture synthesis (2x–4x) and structure-tensor Super-Resolution (CAS) sharpen edges cleanly without blurry AI smoothing.[/*]\n<br />[/list][/*]\n<br />[*][b]Atmosphere, Weather &amp; Living World Motion[/b]\n<br />[list]\n<br />[*]Morning valley fog that lifts by daytime, nocturnal mist with warm lamp scatter, multi-stroke thunderstorm lightning flashes, and layered overhead drifting clouds with ground shadows.[/*]\n<br />[*]Living wind sway on crops/grass, directional wind gusts with seasonal drifting leaves (and leaf-free coastal sea breezes at the beach), subtle idle character breathing/eye blinking/posture sway, and post-sprint recovery breathing with exhale puffs.[/*]\n<br />[*]Optional next-gen toggles: 3D Film LUT color grading, Tilt-Shift Depth of Field, Palette-Ramp Hue Reshading, Terrain Blending &amp; Non-Repeating Ground, Parallax Relief, and Seasonal/Weather Decals.[/*]\n<br />[/list][/*]\n<br />[*][b]Full GMCM Integration &amp; Zero Save Risk[/b]\n<br />[list]\n<br />[*]Includes 8 built-in Visual Presets (VanillaPlus, Subtle, Cinematic, Vibrant, Nocturne, Natural, Dreamy, NightEnhanced), Low–Ultra Performance Modes, live Save updates, automatic cache rebuilds when HD scale settings change, and README.md reference docs for every option.[/*]\n<br />[/list][/*]\n<br />[*]Character: Blinks every specified second and also has a breathing effect and has a heavy breathing effect after running.[/*]\n<br />[*]Rain and wind effect: Added some breeze over the beaches and the farm, and town breeze carried leaves and added a puddle in rain weather. Let's see about adding the Footpaths in a future update.[/*]\n<br />[/list][line]\n<br />[heading][b]Requirements[/b][/heading]\n<br />[list]\n<br />[*][b]Stardew Valley[/b]: Version [b]1.6.x[/b]\u00A0[/*]\n<br />[*][b]SMAPI[/b]: [b]4.0.0[/b] or newer[/*]\n<br />[*][b]Platform[/b]: Windows x64 (.NET 6.0/ MonoGame OpenGL MGFX v9\n<br />; optional DirectML GPU acceleration falls back automatically to CPU if unsupported)[/*]\n<br />[*]Well, other os will be supported but can't ensure the performance.[/*]\n<br />[*][b]Optional / Strongly Recommended[/b]:\n<br />[list]\n<br />[*][b]Generic Mod Config Menu (GMCM)[/b] — needed if you want to customize presets, lighting styles, water packs, and sliders in-game (works with defaults without it).[/*]\n<br />[/list][/*]\n<br />[/list]Bugs and Suggestions are welcomed! Thanks for reading and downloading my mod❤️",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57851",
+	"Version": "1",
+	"Updated": "2026-12-26T17:04:23+00:00",
+	"Downloads": [
+		{
+			"Id": 197273,
+			"Type": "Main",
+			"DisplayName": "StardewVisualEnhancer 1.2.3",
+			"FileName": "8d/cd/b1/8dcdb144-66a2-4d03-b720-3cf1e23f9f02",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 58134714,
+			"Uploaded": "2026-12-26T17:04:23+00:00",
+			"Mods": [
+				{
+					"Id": "ShashwathKing.SVE.Core",
+					"DisplayName": "Stardew Visual Enhancer",
+					"Type": "Smapi",
+					"RelativePath": "StardewVisualEnhancer\\[SVE] Core",
+					"Manifest": {
+						"Name": "Stardew Visual Enhancer",
+						"Description": "A configurable shader-based visual enhancement for Stardew Valley with volumetric god rays, tile-accurate water reflections, edge-directed super-resolution, color grading, bloom, weather, and atmosphere.",
+						"Author": "Shashwath King",
+						"Version": "1.2.3",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "StardewVisualEnhancer.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "ShashwathKing.SVE.Core"
+					}
+				},
+				{
+					"Id": "ShashwathKing.SVE.DynamicLighting",
+					"DisplayName": "Stardew Visual Enhancer - Dynamic Lighting & Shadows",
+					"Type": "Smapi",
+					"RelativePath": "StardewVisualEnhancer\\[SVE] Dynamic Lighting",
+					"Manifest": {
+						"Name": "Stardew Visual Enhancer - Dynamic Lighting & Shadows",
+						"Description": "Original dynamic directional shadows, forest canopy illumination, and real-time world water reflections.",
+						"Author": "Shashwath King",
+						"Version": "1.2.3",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "StardewVisualEnhancer.Lighting.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "ShashwathKing.SVE.Core",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [],
+						"UniqueId": "ShashwathKing.SVE.DynamicLighting"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342583961,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444539,
+		"UploaderId": 246945353,
+		"CategoryId": 25,
+		"Adult": false
+	}
+}

@@ -1,0 +1,57 @@
+{
+	"Site": "Nexus",
+	"Id": 56519,
+	"Name": "CP Profiler",
+	"Author": "CnNameMoFaShaoNvOcYveWen",
+	"Description": "# CP Profiler\n<br />\n<br />Read-only timing for Content Patcher asset loads. Answers one question: which asset actually costs time during startup.\n<br />\n<br />## What it reports\n<br />\n<br />At `GameLaunched` it prints:\n<br />\n<br />- number of asset requests and completions\n<br />- **B. real load time** — sum of `AssetRequested → AssetReady` per asset\n<br />- **C. unattributed time** — everything else (mod entry, Harmony patching, engine startup)\n<br />- the slowest individual assets, with real milliseconds\n<br />\n<br />## Why the distinction matters\n<br />\n<br />Measuring the gap between consecutive asset requests attributes *all* intervening work — including mod initialization — to the next asset. On a heavily modded install that produces numbers like \"this sprite sheet took 40 seconds\", which is wrong. This mod times each request individually.\n<br />\n<br />Reference result on a 553-manifest install: 212 assets, real load total **0.5 s**, slowest single asset 37 ms. The remaining ~59 s was mod entry and engine startup.\n<br />\n<br />## Install\n<br />\n<br />1. SMAPI 4.0.0 or later.\n<br />2. Unzip into `Stardew Valley/Mods`.\n<br />3. Start the game and read the SMAPI log; output starts with `CP Profiler`.\n<br />\n<br />No config, no patches, no writes. It only subscribes to `AssetRequested` and `AssetReady`.\n<br />\n<br />## Changelog\n<br />\n<br />**1.0.1** — English console output.\n<br />\n<br />**1.0.0** — per-asset timing, three-way attribution.",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/56519",
+	"Version": "1",
+	"Updated": "2026-12-06T08:07:47+00:00",
+	"Downloads": [
+		{
+			"Id": 194074,
+			"Type": "Main",
+			"DisplayName": "CP Profiler",
+			"FileName": "0d/d8/52/0dd852f3-75aa-4040-be93-f31be4c2b59b",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 6338,
+			"Uploaded": "2026-12-06T08:07:47+00:00",
+			"Mods": [
+				{
+					"Id": "Nile.CPProfiler",
+					"DisplayName": "CP Profiler",
+					"Type": "Smapi",
+					"RelativePath": "CP Profiler",
+					"Manifest": {
+						"Name": "CP Profiler",
+						"Description": "Per-asset load timing for Content Patcher. Separates real asset time from mod initialization.",
+						"Author": "Nile",
+						"Version": "1.0.1",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "CPProfiler.dll",
+						"Dependencies": [
+							{
+								"UniqueId": "Pathoschild.ContentPatcher",
+								"IsRequired": false
+							}
+						],
+						"UpdateKeys": [],
+						"UniqueId": "Nile.CPProfiler"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342580762,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443207,
+		"UploaderId": 222985419,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}

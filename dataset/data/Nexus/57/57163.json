@@ -1,0 +1,53 @@
+{
+	"Site": "Nexus",
+	"Id": 57163,
+	"Name": "Farmhouse Floors",
+	"Author": "EtafArmy",
+	"Description": "[size=5][b]Farmhouse Floors / 农舍楼层[/b][/size]\n<br />\n<br />\n<br />[i]Independent upper floors, custom house types, and per-spouse floor residence for Stardew Valley 1.6.[/i]\n<br />\n<br />[i]为《星露谷物语》1.6 添置独立楼层、自定义房型与伴侣分层居住。[/i]\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]简体中文[/b][/size]\n<br />\n<br />[b]简介[/b]\n<br />Farmhouse Floors 为农舍添加真正独立的额外楼层。每个楼层都是独立地图和独立房间，拥有自己的家具、墙纸、地板和存档数据；一楼仍然是原版主农舍，不会被替换。你可以给楼层命名、调整顺序、更换房型，并把已婚伴侣分配到不同楼层居住。读取存档后按 T（可在 GMCM 改键）打开游戏内楼层控制菜单，楼层、房型和伴侣设置都在这里完成。\n<br />\n<br />[b]功能[/b]\n<br />[list]\n<br />[*][b]独立可装饰楼层[/b]：最多新增 50 层；每层可独立命名、排序和选择房型，家具、墙纸、地板各自保存，主农舍保持不变。[/*]\n<br />[*][b]游戏内楼层菜单（默认 T，可在 GMCM 改键）[/b]：三页菜单管理楼层、房型和伴侣分配，并可切换默认、蓝、红、黄、灰白五套主题；进出主农舍时也可从目的菜单选择楼层，可选项目达到 5 项时每页显示 5 项并可翻页。安装 GMCM 后，可在本模组的设置页或 GMCM 统一快捷键页修改打开菜单的按键。[/*]\n<br />[*][b]通用 CP 房型自动导入[/b]：新增楼层可使用原版农舍地图、HouseTypes/ 中的自定义房型，或受支持的 Content Patcher 农舍包；启动时用隔离进程运行真实 Content Patcher 和目标包，捕获最终地图及实际贴图后自动生成房型，条件、Include、EditMap、DynamicTokens、Load/EditImage 以及 .tbin/.tmx 等由 CP 本身处理。第一次加载会自动依次启动并适配房型，后续游玩不再需要。[/*]\n<br />[*][b]伴侣分层居住[/b]：所有现有楼层都可分配已婚伴侣，已有分配不会因为房型未适配而消失。本地新增原版楼层和带作者预留房位的 CP 房型会生成配偶房与床位；未适配房型保留原图、不追加伴侣房，但分配仍然有效。配合 Polyamory Sweet 支持多层及一层多伴侣，伴侣保留原版日程与农场行为。[/*]\n<br />[*][b]按作者布局适配与按楼层开关[/b]：CP 房型只有在地图明确声明有效 SpouseRoomPosition，或保留原版空置的 6×9 预留房位时，才在作者的位置生成配偶房；普通空房间、装饰地板或任意贴图不会被当作预留房位。可生成伴侣房的楼层可整层隐藏或恢复，不改变分配；未适配房型显示“未适配”并禁用该开关。[/*]\n<br />[*][b]安全的换型与删除[/b]：可删除本地新增楼层；换型或删除前家具会回收到专用储物。玩家在目标层时会阻止操作；有 NPC 时会先迁出，并在当天结束时执行。[/*]\n<br />[*][b]扩展与内容包[/b]：配偶房模板支持 SVE、Ridgeside Village、East Scarp、Looking for Love 等模组角色；其他作者也可用内容包添加楼层。[/*]\n<br />[/list]\n<br />[b]前置要求[/b]\n<br />[list]\n<br />[*]Stardew Valley 1.6+（在 1.6.15 测试）[/*]\n<br />[*]SMAPI 4.0+（在 4.5.2 测试）[/*]\n<br />[*]Generic Mod Config Menu（可选；安装后注册本模组的设置页与统一快捷键项，用于自定义打开楼层菜单的按键；不安装时默认按 T。楼层、房型和伴侣的实际管理仍在本模组的游戏内菜单中）[/*]\n<br />[*]Polyamory Sweet（使用伴侣房间/伴侣分层居住时需要；仅使用独立楼层时可不装）[/*]\n<br />[*][b]仅支持单人游戏[/b]，不支持多人游戏。[/*]\n<br />[/list]\n<br />[b]安装[/b]\n<br />[list]\n<br />[*]先安装 SMAPI，以及需要时的 Polyamory Sweet；Generic Mod Config Menu 可选。[/*]\n<br />[*]将压缩包解压到 Stardew Valley/Mods/FarmhouseFloors，确保 manifest.json 位于该文件夹内。[/*]\n<br />[*]用 SMAPI 启动游戏。初始没有新增楼层，读取存档后按 T（或你设置的快捷键）打开菜单配置即可。[/*]\n<br />[*]更新时直接替换 mod 文件夹；楼层和伴侣分配数据保存在存档中。[/*]\n<br />[*]更改房型或安装前建议备份存档。\n<br />[/*]\n<br />[/list][b]房型与内容包[/b]\n<br />[list]\n<br />[*]房型放在 HouseTypes/&lt;目录&gt;/，包含 house.json 和地图文件。[/*]\n<br />[*]要修改已布置家具的楼层房型：先离开该楼层（玩家在目标层时会被阻止），在 T 菜单第 2 页选择新房型；没有 NPC 占用时关闭菜单后生效，有 NPC 时会延到当天结束/存档时并先移出 NPC，无需保存并重启游戏。取回家具： 在罗宾的木匠商店购买“家具回收箱”（500 金），拿在手上按右键打开回收界面 。\n<br />[/*]\n<br />[/list][b][i]仅支持单人游戏；联机尚未支持。[/i][/b]\n<br />\n<br />[line]\n<br />\n<br />\n<br />\n<br />[size=4][b]English[/b][/size]\n<br />\n<br />[b]Overview[/b]\n<br />Farmhouse Floors adds truly independent extra floors to the farmhouse. Each floor is a separate map and room with its own furniture, wallpaper, flooring, and save data. The first floor remains the vanilla main farmhouse and is never replaced. You can name and reorder floors, change their house types, and assign married spouses to live on different floors. After loading a save, press T (rebindable in GMCM) to open the in-game floor control menu, where floor, house-type, and spouse settings are managed.\n<br />\n<br />[b]Features[/b]\n<br />[list]\n<br />[*][b]Independent decoratable floors:[/b] Add up to 50 extra floors. Each floor can be named, reordered, and assigned a house type independently, with its own furniture, wallpaper, and flooring. The main farmhouse remains unchanged.[/*]\n<br />[*][b]In-game floor menu (T by default, rebindable in GMCM):[/b] Manage floors, house types, and spouse assignments across three pages, and switch among five themes: Default, Blue, Red, Yellow, and Gray-White. You can also choose a floor from a destination menu when entering or leaving the main farmhouse; once five or more options are available, the menu shows five per page with paging. With GMCM installed, change the menu hotkey on this mod's settings page or on GMCM's unified keybind page.[/*]\n<br />[*][b]Universal CP house auto-import:[/b] Extra floors can use vanilla farmhouse maps, custom house types in HouseTypes/, or supported Content Patcher farmhouse packs. On startup, an isolated process runs the real Content Patcher and target pack, then captures the final maps and actual textures to generate the house type. Conditions, Include, EditMap, DynamicTokens, Load/EditImage, and .tbin/.tmx files are handled by CP itself. It will automatically launch and adapt in sequence on the first load, which is not needed for subsequent gameplay.[/*]\n<br />[*][b]Multi-floor spouse residence:[/b] All existing floors can be assigned to married spouses, and existing assignments remain even when a house type is unsupported. Locally added vanilla floors and CP house types with an author-reserved bay generate spouse rooms and beds. Unsupported house types keep their original maps and receive no added spouse rooms, but assignments remain valid. With Polyamory Sweet, spouses can live across multiple floors or several on one floor while keeping their vanilla schedules and farm behaviors.[/*]\n<br />[*][b]Author-layout support and per-floor switch:[/b] A CP house type gets spouse rooms at the author's position only when its map explicitly declares a valid SpouseRoomPosition or preserves the vanilla empty 6×9 reserved bay. Ordinary empty rooms, decorative flooring, or arbitrarily named sprites are not treated as reserved bays. Floors that can generate spouse rooms can hide or restore them for the whole floor without changing assignments. Unsupported house types show “Unsupported” and disable this switch.[/*]\n<br />[*][b]Safe house-type changes and deletion:[/b] Locally added floors can be deleted. Before a house-type change or deletion, furniture is moved to dedicated recovery storage. The action is blocked while the player is on the target floor. If NPCs are present, they are moved out first and the change is applied at the end of the day.[/*]\n<br />[*][b]Extensions and content packs:[/b] Spouse-room templates support modded characters such as those from SVE, Ridgeside Village, East Scarp, and Looking for Love. Other authors can also add floors through content packs.[/*]\n<br />[/list]\n<br />[b]Requirements[/b]\n<br />[list]\n<br />[*]Stardew Valley 1.6+ (tested on 1.6.15)[/*]\n<br />[*]SMAPI 4.0+ (tested on 4.5.2)[/*]\n<br />[*]Generic Mod Config Menu (optional; registers this mod's settings page and a unified keybind entry for customizing the floor-menu hotkey. Without it, the default is T. Actual floor, house-type, and spouse management remains in this mod's in-game menu.)[/*]\n<br />[*]Polyamory Sweet (required for spouse rooms and per-floor spouse residence; optional if you only use independent floors)[/*]\n<br />[*]Single-player only; multiplayer is not supported.[/*]\n<br />[/list]\n<br />[b]Installation[/b]\n<br />[list]\n<br />[*]Install SMAPI first, plus Polyamory Sweet if needed. Generic Mod Config Menu is optional.[/*]\n<br />[*]Extract the archive to Stardew Valley/Mods/FarmhouseFloors and make sure manifest.json is inside that folder.[/*]\n<br />[*]Launch the game through SMAPI. No floors are added initially; after loading a save, press T (or your bound hotkey) to open the menu and configure them.[/*]\n<br />[*]To update, replace the mod folder directly. Floor and spouse-assignment data are stored in the save.[/*]\n<br />[*]Back up your save before changing house types or installing.\n<br />[/*]\n<br />[/list][b]House Types and Content Packs[/b]\n<br />[list]\n<br />[*]Place house types in HouseTypes/&lt;folder&gt;/, with house.json and the map file(s).[/*]\n<br />[*]To change the house type of a furnished floor, leave that floor first (the change is blocked while the player is on the target floor), then select the new house type on page 2 of the floor menu. With no NPCs on the floor, the change applies after the menu closes; with NPCs, it is deferred until the end of the day or save, and the NPCs are moved out first. No saving and restarting the game is required. To recover furniture, buy the Furniture Recovery Box (500g) from Robin's carpenter shop and right-click while holding it to open the recovery menu.\n<br />[/*]\n<br />[/list][b][i]Single-player only; multiplayer is not yet supported.[/i][/b]\n<br />",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/57163",
+	"Version": "1.5.8",
+	"Updated": "2026-12-25T07:23:17+00:00",
+	"Downloads": [
+		{
+			"Id": 196907,
+			"Type": "Main",
+			"DisplayName": "FarmhouseFloors 1.5.8",
+			"FileName": "ce/83/ed/ce83ed5a-559b-4f75-93c2-34b46019eb54",
+			"Description": "对存在不规范命名、空白贴图等问题而无法适配的房型mod进行了适配更新",
+			"Version": "1.5.8",
+			"SizeInBytes": 345915,
+			"Uploaded": "2026-12-25T07:23:17+00:00",
+			"Mods": [
+				{
+					"Id": "Community.FarmhouseFloors",
+					"DisplayName": "Farmhouse Floors",
+					"Type": "Smapi",
+					"Manifest": {
+						"Name": "Farmhouse Floors",
+						"Description": "Independent farmhouse floors, custom house types, automatic Content Patcher house-type import, in-game floor and spouse management with floor deletion and menu themes, per-floor spouse-room switches, and vanilla-compatible schedule exits.",
+						"Author": "Open Community",
+						"Version": "1.5.8",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "FarmhouseFloors.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:57163"
+						],
+						"UniqueId": "Community.FarmhouseFloors"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342583595,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342443851,
+		"UploaderId": 141085728,
+		"CategoryId": 17,
+		"Adult": false
+	}
+}
