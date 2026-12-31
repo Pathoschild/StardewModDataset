@@ -1,0 +1,54 @@
+{
+	"Site": "Nexus",
+	"Id": 58182,
+	"Name": "Automatic Mods Folder Backup",
+	"Author": "shounlol",
+	"Description": "[font=Arial][size=4][b]Description[/b][/size][/font]\n<br />[font=Arial][color=#D4D4D8]Creates a timestamped ZIP backup of your Stardew Valley Mods folder. Automatically replaces older instances of the ZIP files. Older instances of the ZIP files are replaced by newer ones when limit is reached.[/color][/font]\n<br />\n<br />[font=Arial][size=4][b]Installation instructions[/b][/size][/font]\n<br />[font=Arial][color=#d4d4d8]Download the mod file through the mod installation page.[/color][/font]\n<br />[font=Arial][color=#d4d4d8]Extract the contents and place it into your Stardew Valley Mods folder.[/color][/font]\n<br />\n<br />[font=Arial][size=4][b]Main features[/b][/size][/font]\n<br />[list]\n<br />[*][font=Arial][color=#D4D4D8]Back up automatically on game launch, every N launches, or when mod files change.[/color][/font][/*]\n<br />[/list][list]\n<br />[*][font=Arial]Choose the backup folder and how many archives to keep.[/font][/*]\n<br />[/list][list]\n<br />[*][font=Arial]Create a backup manually with through the\u00A0SMAPI console using the following command:\u00A0[/font]\n<br />\n<br />[code]backup_mods[/code][/*]\n<br />[/list][list]\n<br />[*][font=Arial]Backups are stored outside the Mods folder by default, in:\n<br />(Windows):[/font]\n<br />[code]%AppData%&#92;StardewValley&#92;ModBackups[/code](MacOS):\n<br /> ~/.config/StardewValley/ModBackups[/*]\n<br />[/list][font=Arial][size=4][b]Requirements[/b][/size][/font]\n<br />SMAPI 4.0.0 or newer\n<br />\n<br />[font=Arial][size=4][b]The following are important configuration parameters that are configurable through config.json[/b][/size][/font]\n<br />\n<br />[list]\n<br />[*][font=Arial][color=#D4D4D8]BackupOnLaunch is `[/color][color=#d4d4d8]true`\u00A0[/color][color=#d4d4d8]by default. When enabled, the mod backs up on every launch, regardless of the other triggers. To use the every n launches or mod folder change detection options without backing up every time, set this to `false`[/color][color=#d4d4d8].[/color][/font][/*]\n<br />[*][font=Arial]`EnableBackupEveryNLaunches`\u00A0[color=#d4d4d8]is turned off by default (set as `false`). When enabled (set to `true`), use `LaunchesBetweenBackups` to\u00A0[/color][color=#D4D4D8]set the interval between backups (the default is `5` and the limit is `1`-`1000`). The counter is saved between launches. A manual backup resets it. Note: You must set `BackupOnLaunch` to `false`.[/color][/font][/*]\n<br />[*][font=Arial]`EnableBackupWhenModsChange`\u00A0[color=#d4d4d8]is turned off by default (set to `false`). When enabled (set it to `true`), the mod hashes files in the Mods folder to detect changes, do note that this might increase Stardew Valley startup time if the mod folder is very large. Note x2: You must set `BackupOnLaunch` to `false`.[/color][/font][/*]\n<br />[*][font=Arial]If `EnableBackupWhenModsChange` and `EnableBackupEveryNLaunches` are both enabled, a detected change triggers the backup first and resets the launch counter. If nothing changed, the N-launch interval applies as normal.[/font][/*]\n<br />[*][font=Arial][color=#D4D4D8]`MaxBackups`\u00A0[/color][color=#d4d4d8]defaults to `[/color][color=#d4d4d8]10`.[/color][color=#d4d4d8]\u00A0Older ZIP file instances are removed when the limit set is exceeded. Note x3: you should not have a big number for this (limit is `1` to `100`), as more backups saved can drive up storage fast, depending on mod folder size)[/color][/font][/*]\n<br />[*][font=Arial][color=#D4D4D8]`BackupFolder`\u00A0[/color][color=#d4d4d8]defaults to an empty string, which selects the default location stated above. For Windows paths, use doubled backslashes, such as\u00A0[/color][color=#d4d4d8]\"C:&#92;&#92;Backups&#92;&#92;Stardew\"\u00A0[/color][color=#d4d4d8]or forward slashes, such as\u00A0[/color][color=#d4d4d8]\"C:/Backups/Stardew\".[/color][/font][/*]\n<br />[*][font=Arial][b]You may also turn off all configurations (set to `false` all above params) and manually create a backup using the `backup_mods` command through the SMAPI console.[/b][/font][/*]\n<br />[/list][font=Arial][size=4][b]Shout outs[/b][/size][/font]\n<br />[color=#d4d4d8][font=Arial]Idea for mod came from\u00A0 [/font][url=https://github.com/StardewModders/mod-ideas/issues/1502][font=Arial]Automatic Mods Folder Backup · Issue #1502 · StardewModders/mod-ideas[/font][/url][/color]\n<br />\n<br />[b][size=4]Feedback[/size][/b]\n<br />Feel free to dm or leave any feedback/suggestions for the mod or other mod requests. ",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/58182",
+	"Version": "1.0.0",
+	"Updated": "2026-12-31T04:07:26+00:00",
+	"Downloads": [
+		{
+			"Id": 198064,
+			"Type": "Main",
+			"DisplayName": "AutoModBackup 1.0.0",
+			"FileName": "3f/e6/a8/3fe6a8b9-09f0-40f9-8300-e786d9501571",
+			"Description": "Configure through config.json. Read main mod page for details.",
+			"Version": "1.0.0",
+			"SizeInBytes": 17604,
+			"Uploaded": "2026-12-31T04:07:26+00:00",
+			"Mods": [
+				{
+					"Id": "shounlol.AutoModBackup",
+					"DisplayName": "Automatic Mods Folder Backup",
+					"Type": "Smapi",
+					"RelativePath": "AutoModBackup",
+					"Manifest": {
+						"Name": "Automatic Mods Folder Backup",
+						"Description": "Creates rotating zip folder backups of the Stardew Valley Mods folder.",
+						"Author": "shounlol",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "AutoModBackup.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:58182"
+						],
+						"UniqueId": "shounlol.AutoModBackup"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584752,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444870,
+		"UploaderId": 180620517,
+		"CategoryId": 9,
+		"Adult": false
+	}
+}
