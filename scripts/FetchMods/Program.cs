@@ -22,12 +22,16 @@ internal static class Program
 	/// <inheritdoc cref="FileHelper.DataPath" />
 	private static readonly string DataPath = FileHelper.DataPath;
 
+	/// <summary>How long to wait before each retry if a mod site's export can't be fetched.</summary>
+	private static readonly TimeSpan[] ExportRetryDelays = [TimeSpan.FromSeconds(10), TimeSpan.FromSeconds(30)];
+
 
 	/*********
 	** Public methods
 	*********/
 	/// <summary>Run the tool.</summary>
-	public static async Task Main()
+	/// <returns>Returns the exit code.</returns>
+	public static async Task<int> Main()
 	{
 		ConsoleHelper.WriteLine("Initializing...");
 
@@ -41,6 +45,7 @@ internal static class Program
 			throw new InvalidOperationException("The current app has no version number."); // shouldn't be possible
 
 		// process sites
+		List<ModSite> failedSites = [];
 		ConsoleHelper.WriteLine();
 		await ConsoleHelper.RunWithProgressBarsAsync(
 			labels: [
@@ -50,18 +55,47 @@ internal static class Program
 			],
 			run: async progress =>
 			{
-				await ProcessSiteAsync(() => new CurseForgeApiClient(settings.CurseForgeExportUrl, settings.UserAgent), downloadManager, settings, progress);
-				await ProcessSiteAsync(() => new ModDropApiClient(settings.ModDropExportUrl, settings.UserAgent, settings.ModDropUser, settings.ModDropPassword), downloadManager, settings, progress);
-				await ProcessSiteAsync(() => new NexusApiClient(settings.NexusExportUrl, settings.UserAgent, settings.NexusApiKey, "StardewModDataset", version), downloadManager, settings, progress);
+				await TryProcessSiteAsync(ModSite.CurseForge, () => new CurseForgeApiClient(settings.CurseForgeExportUrl, settings.UserAgent), downloadManager, settings, progress, failedSites);
+				await TryProcessSiteAsync(ModSite.ModDrop, () => new ModDropApiClient(settings.ModDropExportUrl, settings.UserAgent, settings.ModDropUser, settings.ModDropPassword), downloadManager, settings, progress, failedSites);
+				await TryProcessSiteAsync(ModSite.Nexus, () => new NexusApiClient(settings.NexusExportUrl, settings.UserAgent, settings.NexusApiKey, "StardewModDataset", version), downloadManager, settings, progress, failedSites);
 			}
 		);
+
+		// log result
+		if (failedSites.Count > 0)
+		{
+			ConsoleHelper.WriteWarningLine($"Done. Some mod sites couldn't be fully processed ({string.Join(", ", failedSites)}); see errors above.");
+			return 1;
+		}
 		ConsoleHelper.WriteLine("Done.");
+		return 0;
 	}
 
 
 	/*********
 	** Private methods
 	*********/
+	/// <summary>Fetch mods from a mod site and update the data files and downloads to match, and log an error if it fails.</summary>
+	/// <param name="site">The mod site to process.</param>
+	/// <param name="buildClient"><inheritdoc cref="ProcessSiteAsync" path="/param[@name='buildClient']"/></param>
+	/// <param name="downloadManager"><inheritdoc cref="ProcessSiteAsync" path="/param[@name='downloadManager']"/></param>
+	/// <param name="settings"><inheritdoc cref="ProcessSiteAsync" path="/param[@name='settings']"/></param>
+	/// <param name="progress"><inheritdoc cref="ProcessSiteAsync" path="/param[@name='progress']"/></param>
+	/// <param name="failedSites">The list to which to add the mod site if it fails.</param>
+	private static async Task TryProcessSiteAsync(ModSite site, Func<IModSiteClient> buildClient, DownloadManager downloadManager, Settings settings, ConsoleProgress progress, List<ModSite> failedSites)
+	{
+		try
+		{
+			await ProcessSiteAsync(buildClient, downloadManager, settings, progress);
+		}
+		catch (Exception ex)
+		{
+			ConsoleHelper.WriteWarningLine($"  Failed processing {site}. Any mod pages updated before the error were saved.\n{ex}");
+			ConsoleHelper.WriteLine();
+			failedSites.Add(site);
+		}
+	}
+
 	/// <summary>Fetch mods from a mod site and update the data files and downloads to match.</summary>
 	/// <param name="buildClient">Create a new instance of the mod site's API client. This will be disposed automatically after use.</param>
 	/// <param name="downloadManager">The mod download manager with which to download and analyze mod files.</param>
@@ -80,7 +114,7 @@ internal static class Program
 		{
 			// fetch export
 			ConsoleHelper.WriteLine("  Fetching new or updated mods...");
-			ExportResult export = await client.GetAllModsAsync();
+			ExportResult export = await FetchExportAsync(client);
 			ConsoleHelper.WriteLine($"  Export last updated {export.LastModified:u}.");
 			TimeSpan exportAge = DateTimeOffset.UtcNow - export.LastModified;
 			if (exportAge.TotalHours > settings.MaxExportAgeInHours)
@@ -219,6 +253,25 @@ internal static class Program
 
 		ConsoleHelper.WriteLine($"  {added} added, {updated} updated, {skipped} unchanged, {deleted} {(settings.DeleteRemovedMods ? "deleted" : "can be deleted")}.");
 		ConsoleHelper.WriteLine();
+	}
+
+	/// <summary>Fetch a mod site's export, retrying if it fails (e.g. because the connection dropped).</summary>
+	/// <param name="client">The mod site client.</param>
+	private static async Task<ExportResult> FetchExportAsync(IModSiteClient client)
+	{
+		for (int attempt = 0; ; attempt++)
+		{
+			try
+			{
+				return await client.GetAllModsAsync();
+			}
+			catch (Exception ex) when (attempt < ExportRetryDelays.Length)
+			{
+				TimeSpan delay = ExportRetryDelays[attempt];
+				ConsoleHelper.WriteWarningLine($"  Couldn't fetch the {client.SiteKey} export; retrying in {delay.TotalSeconds:0}s. Error: {ex.Message}");
+				await Task.Delay(delay);
+			}
+		}
 	}
 
 	/// <summary>Get the URLs from which a mod download can be fetched.</summary>

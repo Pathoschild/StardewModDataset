@@ -5,7 +5,9 @@ This doc summarizes changes to the dataset's structure, format, and scripts. See
 
 ## Upcoming release
 - Improved `FetchMods` CLI:
+  - Added retry logic when a mod site's export can't be fetched.
   - Added each export's last-updated date to the output.
+  - Fixed remaining mod sites not fetched if one site failed.
 - Improved `UpdateAggregates` CLI:
   - Added `--stats` argument to override whether the stats files are updated.
 
