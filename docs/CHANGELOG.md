@@ -3,6 +3,12 @@
 This doc summarizes changes to the dataset's structure, format, and scripts. See
 [_versioning_ in the README](README.md#versioning) for more info.
 
+## Upcoming release
+- Improved `FetchMods` CLI:
+  - Added each export's last-updated date to the output.
+- Improved `UpdateAggregates` CLI:
+  - Added `--stats` argument to override whether the stats files are updated.
+
 ## 1.0.0
 Released 31 October 2026.
 
