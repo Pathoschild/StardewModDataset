@@ -3,20 +3,20 @@
 	"Id": 49782,
 	"Name": "Ore Spawn Control",
 	"Author": "Shnmg33",
-	"Description": "Ore Spawn Control\n<br />Ore Spawn Control\u00A0is a configurable resource-spawning mod for\u00A0Stardew Valley 1.6\u00A0and\u00A0SMAPI 4.x. It lets players customize how ores, gems, geodes, and Volcano resources appear, making mining progression easier to tailor to different playstyles.\n<br />[heading]Main Features[/heading]\n<br />[list]\n<br />[*]Supports the Mines, Skull Cavern, Quarry Mine, and Volcano Dungeon.[/*]\n<br />[*]Controls copper, iron, gold, iridium, coal, and radioactive ore nodes.[/*]\n<br />[*]Controls amethyst, aquamarine, jade, emerald, ruby, topaz, diamond, and generic gem nodes.[/*]\n<br />[*]Supports geodes, frozen geodes, magma geodes, omni geodes, mystic stones, cinder shards, Volcano gem nodes, and mussel nodes.[/*]\n<br />[*]Provides a global resource multiplier ranging up to 100x[/*]\n<br />[*]Allows each resource to be enabled or disabled individually.[/*]\n<br />[*]Provides independent multipliers and base spawn chances for each resource.[/*]\n<br />[*]Supports a minimum resource-node target for each location.[/*]\n<br />[*]Limits the total number of nodes added to each location.[/*]\n<br />[*]Includes a force mode that converts ordinary stones into a selected resource type.[/*]\n<br />[*]Supports cross-resource conversion, allowing higher-multiplier resources to replace lower-multiplier resource nodes.[/*]\n<br />[*]Supports custom resource rules through\u00A0 config.json[/*]\n<br />[*]Uses deterministic random generation, preventing the same location from being repeatedly processed on the same day.[/*]\n<br />[*]Only the host changes map objects in multiplayer, reducing synchronization issues.[/*]\n<br />[/list][heading]How It Works[/heading]\n<br />This mod does not directly replace or rewrite Stardew Valley’s original mine-generation methods. Instead, after a supported location or mine floor has loaded, it scans the existing breakable stones and converts some of them into resource nodes according to the configured probabilities, multipliers, and limits.\n<br />The game’s original resource nodes are preserved. Disabling a resource or lowering its multiplier only reduces the number of nodes added by this mod; it does not turn existing resources back into ordinary stones. This approach also reduces the risk of conflicts with other mods that modify mines or map generation.\n<br />[heading]Generic Mod Config Menu Support[/heading]\n<br />Ore Spawn Control supports\u00A0Generic Mod Config Menu. With GMCM installed, the following options can be configured directly in-game:\n<br />[list]\n<br />[*]Master mod toggle[/*]\n<br />[*]Global resource multiplier[/*]\n<br />[*]Individual resource toggles[/*]\n<br />[*]Per-resource multipliers and base probabilities[/*]\n<br />[*]Affected locations[/*]\n<br />[*]Minimum resource-node target[/*]\n<br />[*]Maximum added nodes per location[/*]\n<br />[*]Maximum stone conversion rate[/*]\n<br />[*]Cross-resource conversion[/*]\n<br />[*]Force spawning mode[/*]\n<br />[/list]GMCM is optional. If it is not installed, the mod will continue to work and load its settings from\u00A0\n<br />[code]config.json[/code].\n<br />[heading]Requirements[/heading]\n<br />[list]\n<br />[*]Stardew Valley 1.6[/*]\n<br />[*]SMAPI 4.x[/*]\n<br />[*]Generic Mod Config Menu — optional, but recommended[/*]\n<br />[/list][heading]Installation[/heading]\n<br />[list=1]\n<br />[*]Download the latest release.[/*]\n<br />[*]Extract the mod into:[/*]\n<br />[/list]Stardew Valley/Mods/OreSpawnControl\n<br />[list=1]\n<br />[*]Launch the game through SMAPI.[/*]\n<br />[*]Optionally install Generic Mod Config Menu to configure the mod in-game.[/*]\n<br />[/list][heading]Project Links[/heading]\n<br />GitHub repository:\n<br />[url=https://github.com/Shnmg33/OreSpawnControl]https://github.com/Shnmg33/OreSpawnControl[/url]\n<br />Latest releases:\n<br />[url=https://github.com/Shnmg33/OreSpawnControl/releases]https://github.com/Shnmg33/OreSpawnControl/releases[/url]",
+	"Description": "[heading]Ore Spawn Control 3.0[/heading]\n<br />Ore Spawn Control 3.0 is a ground-up rewrite for Stardew Valley 1.6 and SMAPI 4.x. It scales mine resources directly from each floor's vanilla snapshot, adds an independent Force Mode, provides per-item Drop Quantity multipliers, auto-discovers custom resources, includes English and Chinese GMCM localization, and syncs rules from host to clients in multiplayer.\n<br />\n<br />[heading]Normal Mode[/heading]\n<br />Formula: Vanilla count x Global multiplier x Resource multiplier = Target count\n<br />[list]\n<br />[*]Uses each newly generated floor's actual snapshot, preserving vanilla biomes, floor ranges, and dangerous mines (resources with 0 vanilla count stay 0).[/*]\n<br />[*]Default 1x leaves counts unchanged. Set a managed resource to 0x to remove it (ore nodes revert to ordinary stones; forage is removed), or set Managed=false to leave it untouched.[/*]\n<br />[*]Supports per-resource minimums (for naturally present resources), per-resource and total caps, minimum ordinary stones preserved, probabilistic rounding, and fair scarce-space allocation.[/*]\n<br />[*]Separately toggleable for The Mines, Skull Cavern, Quarry Mine, and Volcano Dungeon.[/*]\n<br />[/list]\n<br />[heading]Force Mode[/heading]\n<br />[list]\n<br />[*]Spawns a single chosen resource across enabled locations, bypassing vanilla biome and floor restrictions.[/*]\n<br />[*]Uses Candidate Tile Fill Ratio and a shared Max Tile Changes cap across stone conversion, optional existing-node replacement, and legal empty-tile placement.[/*]\n<br />[*]Protects entrances, elevators, ladders, mine/Skull Cavern chest &amp; treasure rooms, interactive tiles, and existing objects, leaving walking clearance around empty-tile ore nodes.[/*]\n<br />[/list]\n<br />[heading]Drop Quantities[/heading]\n<br />Formula: Actual yield x Global drop multiplier x Item multiplier\n<br />[list]\n<br />[*]Applies to ordinary stones, managed resource nodes, forced nodes, and managed forage for both pickaxes and bombs.[/*]\n<br />[*]Scales only items that actually drop; never alters vanilla rare drop odds, professions, mastery bonuses, mining XP, ladder logic, monsters, fishing, chests, or shops.[/*]\n<br />[/list]\n<br />[heading]Custom Resources &amp; Localization[/heading]\n<br />[list]\n<br />[*]Automatically discovers unknown mine nodes/forage (added unmanaged by default) and newly observed drop items.[/*]\n<br />[*]Also supports manual editing of Resources and DropMultipliers in\n<br />[code]config.json[/code], with live reloading via the SMAPI console command\n<br />[code]osc_reload[/code].[/*]\n<br />[*]Includes built-in English and Simplified Chinese translations (\n<br />[code]i18n/default.json[/code]and\n<br />[code]i18n/zh.json[/code]) that automatically follow your game language in GMCM.[/*]\n<br />[/list]\n<br />[heading]Multiplayer &amp; Upgrading from v2[/heading]\n<br />[list]\n<br />[*]In multiplayer, the host adjusts newly generated floors and syncs configuration to clients. All players should install the same version for full drop-control support.[/*]\n<br />[*]v3 uses SchemaVersion 3. When upgrading from v2.x, keep your existing config.json and replace the DLL, manifest.json, and i18n folder if you want automatic backup (config.json.v2-&lt;timestamp&gt;.bak) before clean 1x defaults are applied.[/*]\n<br />[/list]\n<br />[heading]Requirements[/heading]\n<br />[list]\n<br />[*]Stardew Valley 1.6[/*]\n<br />[*]SMAPI 4.x[/*]\n<br />[*]Generic Mod Config Menu (optional, recommended)[/*]\n<br />[/list]\n<br />[heading]Installation[/heading]\n<br />[list=1]\n<br />[*]Download the latest archive from the Files tab.[/*]\n<br />[*]Extract the OreSpawnControl folder into Stardew Valley/Mods/.[/*]\n<br />[*]Launch the game via SMAPI.[/*]\n<br />[/list]\n<br />[heading]Project Links[/heading]\n<br />[list]\n<br />[*]GitHub Repository: [url=https://github.com/Shnmg33/OreSpawnControl]https://github.com/Shnmg33/OreSpawnControl[/url][/*]\n<br />[*]GitHub Releases: [url=https://github.com/Shnmg33/OreSpawnControl/releases]https://github.com/Shnmg33/OreSpawnControl/releases[/url][/*]\n<br />[/list]",
 	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/49782",
-	"Version": "1",
-	"Updated": "2026-07-30T05:19:37+00:00",
+	"Version": "3.0.1",
+	"Updated": "2027-01-01T07:46:17+00:00",
 	"Downloads": [
 		{
-			"Id": 176739,
+			"Id": 198282,
 			"Type": "Main",
-			"DisplayName": "OreSpawnControl 2.0.0",
-			"FileName": "95/65/31/9565315b-de99-47d8-8b67-3ccef6db5b12",
-			"Description": "",
-			"Version": "3",
-			"SizeInBytes": 38967,
-			"Uploaded": "2026-07-30T05:19:37+00:00",
+			"DisplayName": "OreSpawnControl 3.0.1",
+			"FileName": "fd/25/6c/fd256cb3-641f-4380-bddf-6beb037288f3",
+			"Description": "v3.0.1 - Ground-up v3 rewrite: vanilla-baseline Normal Mode, Force Mode, per-item Drop Control, EN/ZH i18n, mine/Skull Cavern chest-room protection, custom resource auto-discovery, and multiplayer host sync. Auto-backs up legacy v2 config.json.",
+			"Version": "3.0.1",
+			"SizeInBytes": 60670,
+			"Uploaded": "2027-01-01T07:46:17+00:00",
 			"Mods": [
 				{
 					"Id": "Shnmg.OreSpawnControl",
@@ -25,9 +25,9 @@
 					"RelativePath": "OreSpawnControl",
 					"Manifest": {
 						"Name": "Ore Spawn Control",
-						"Description": "可配置矿井、骷髅洞穴、采石场与火山地牢中的矿石节点和散落资源生成。",
+						"Description": "Adjusts mine, Skull Cavern, Quarry Mine, and Volcano resource counts from vanilla baselines, with independent force mode, per-item drop multipliers, and multiplayer host sync.",
 						"Author": "Shnmg",
-						"Version": "2.0.0",
+						"Version": "3.0.1",
 						"MinimumApiVersion": "4.0.0",
 						"EntryDll": "OreSpawnControl.dll",
 						"Dependencies": [
@@ -37,6 +37,7 @@
 							}
 						],
 						"UpdateKeys": [
+							"Nexus:49782",
 							"GitHub:Shnmg33/OreSpawnControl"
 						],
 						"UniqueId": "Shnmg.OreSpawnControl"
@@ -44,7 +45,7 @@
 				}
 			],
 			"OtherFields": {
-				"Uid": 5596342563427,
+				"Uid": 5596342584970,
 				"CategoryId": 1,
 				"Primary": true
 			}
