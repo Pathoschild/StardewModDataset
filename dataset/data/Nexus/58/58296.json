@@ -1,0 +1,75 @@
+{
+	"Site": "Nexus",
+	"Id": 58296,
+	"Name": "ValleyTalk-CN - AI Dialogue and Trading Enhanced",
+	"Author": "FieldLu",
+	"Description": "=== English ===\n<br />ValleyTalk-CN is a Simplified Chinese enhanced derivative fork of dandm1/ValleyTalk v1.3.0 (https://github.com/dandm1/ValleyTalk, Nexus #30319), licensed under GNU Lesser General Public License v2.1 (LGPL-2.1).\n<br />\n<br />Source code:\n<br />- Gitee: https://gitee.com/fieldlu/valleytalk-cn\n<br />\n<br />Key Features:\n<br />1. Full Simplified Chinese localization for UI, GMCM config menu, model diagnostics, time/season/trinket strings, and dialogue prompts.\n<br />2. AI JSON Trade Settlement Judge (primary) with multi-turn haggling, atomic gold deduction &amp; item delivery (checks gold and inventory space before deducting), and smart anti-duplicate lock (allows explicit repeat orders).\n<br />3. Full Stardew Valley 1.6 item registry support (objects, seeds, crops, ores, cooked dishes, weapons, boots, hats, furniture, big craftables, and tools).\n<br />4. Farmer economic status, 5 skill levels, mine depth, stamina/health state, held item, and active quest awareness.\n<br />5. Dynamic friendship strictly driven by [FP:±N] (-20 to +20, daily cap ±50 per NPC), plus optional [GIFT:Item] gifts.\n<br />6. Pelican Town gossip propagation and custom NPC personas/shared memories (CustomPersonas.json &amp; SMAPI console commands).\n<br />7. Dialogue stability fixes: unique question IDs, #$e# truncation guard, multiline continuation merging, % choice tolerance, stage-direction cleanup, save-switch state isolation, main-thread UI marshaling, and LeftAlt default hotkey.\n<br />\n<br />Requirements:\n<br />- Stardew Valley 1.6+\n<br />- SMAPI 4.1+\n<br />- Content Patcher\n<br />- Optional: Generic Mod Config Menu (GMCM)\n<br />\n<br />How to Install &amp; Use:\n<br />1. Install SMAPI 4.1+ and Content Patcher.\n<br />2. Extract ValleyTalk-CN-0.0.1.zip into your Stardew Valley `Mods` folder (it contains `ValleyTalk` and `[CP] ValleyTalk Base`).\n<br />3. Configure your LLM API in `Mods/ValleyTalk/ValleyTalk/config.json` (or via GMCM in-game):\n<br />\u00A0 \u00A0- Provider: `OpenAiCompatible` (supports OpenAI-compatible endpoints, DeepSeek, Ollama/local gateways, etc.), `OpenAI`, `Anthropic`, `Google`, `Mistral`, `DeepSeek`, or `LlamaCpp`\n<br />\u00A0 \u00A0- ServerAddress: Your API base URL (e.g., `https://api.openai.com/v1`)\n<br />\u00A0 \u00A0- ApiKey: Your own API key\n<br />\u00A0 \u00A0- ModelName: The exact model ID supported by your endpoint\n<br />\u00A0 \u00A0- ApplyTranslation: `true` to reply in the game language (Simplified Chinese)\n<br />\u00A0 \u00A0- TypedResponses: `Always` (recommended so you can always reply freely)\n<br />\u00A0 \u00A0- InitiateTypedDialogueKey: `LeftAlt` (default, avoids Chinese IME conflicts)\n<br />4. Launch Stardew Valley via SMAPI.\n<br />5. In-game controls:\n<br />\u00A0 \u00A0- Talk to any villager normally, or **hold LeftAlt + right-click a villager** to open the typed chat box immediately.\n<br />\u00A0 \u00A0- Select the first option (`*打字回复 / 继续聊*`) after any AI reply to continue multi-turn conversations or haggle.\n<br />\u00A0 \u00A0- Ask villagers what they have for sale or negotiate a price; when a deal is confirmed, gold is deducted and items are delivered automatically only if your inventory has space.\n<br />6. SMAPI Console Commands:\n<br />\u00A0 \u00A0- `vt_persona &lt;NpcInternalName&gt; &lt;text&gt;` — Set custom persona or shared memory for an NPC (saved to CustomPersonas.json)\n<br />\u00A0 \u00A0- `vt_memory &lt;NpcInternalName&gt;` — Inspect an NPC's custom persona and latest 10 memories\n<br />\u00A0 \u00A0- `vt_clear_memory &lt;NpcInternalName|all&gt;` — Clear dialogue memory for one NPC or everyone\n<br />\u00A0 \u00A0- `vt_gossip` — View recent Pelican Town gossip entries\n<br />\n<br />=== 中文介绍 ===\n<br />ValleyTalk-CN 是基于 dandm1/ValleyTalk v1.3.0（https://github.com/dandm1/ValleyTalk，Nexus #30319）的《星露谷物语》1.6 AI 大模型村民自由对话增强版（简体中文汉化 + 深度二开），遵循 LGPL-2.1 开源协议。\n<br />\n<br />源码仓库：\n<br />- Gitee: https://gitee.com/fieldlu/valleytalk-cn\n<br />\n<br />核心增强功能：\n<br />1. 完整简体中文汉化：覆盖 UI 弹窗、GMCM 配置菜单、模型检测提示、时间/季节/饰品描述与对话提示词，默认开启中文输出。\n<br />2. AI 独立交易结算判定器 &amp; 多轮讨价还价：支持任意村民报价、多轮砍价与确认成交；由 AI 独立 JSON 判定器（第一关）识别成交并还原简称，严格原子化交易（先验金币和背包空位、放包成功才扣款），智能防重复扣款（允许“再买一份”）。\n<br />3. 全品类物品交易与回礼：支持星露谷 1.6 全部物品类别（普通物品、种子、作物、矿石、料理、武器、靴子、帽子、家具、大型制作物、工具等）。\n<br />4. 农夫属性、经济地位与任务感知：动态感知 5 档经济地位、五项技能等级、矿井深度、体力/生命值、手持物品及进行中的委托任务。\n<br />5. 动态好感度与主动回礼：严格按 AI 隐藏标签 [FP:整数]（-20 ~ +20，每日每 NPC 上限 ±50）增减好感度；聊投机时 NPC 可通过 [GIFT:物品名] 主动送礼。\n<br />6. 鹈鹕镇八卦与自定义人设记忆：记录聊天摘要在小镇传播，支持 CustomPersonas.json 与 SMAPI 控制台命令。\n<br />7. 对话稳定性修复：修复原版选项编号撞车、#$e# 截断、多行续行被吞、% 选项缺空格、# $b# 多余空格与切档未清空状态等问题；默认快捷键 LeftAlt（防中文输入法冲突）。\n<br />\n<br />安装前置：\n<br />- Stardew Valley 1.6+\n<br />- SMAPI 4.1+\n<br />- Content Patcher\n<br />- （可选）Generic Mod Config Menu (GMCM)\n<br />\n<br />详细安装与使用方法：\n<br />1. 先安装前置 Mod：SMAPI 4.1+ 与 Content Patcher。\n<br />2. 将压缩包解压到星露谷游戏目录的 `Mods` 文件夹内（会包含 `ValleyTalk` 和 `[CP] ValleyTalk Base`）。\n<br />3. 配置大模型 API：打开 `Mods/ValleyTalk/ValleyTalk/config.json`（也可在游戏内 GMCM 菜单中修改）：\n<br />\u00A0 \u00A0- `Provider`：填写 `OpenAiCompatible`（兼容 OpenAI 格式、DeepSeek、本地 Ollama/中转网关等），也可选择 `OpenAI`、`Anthropic`、`Google`、`Mistral`、`DeepSeek`、`LlamaCpp`\n<br />\u00A0 \u00A0- `ServerAddress`：你的 API 接口地址（例如 `https://api.openai.com/v1`）\n<br />\u00A0 \u00A0- `ApiKey`：你自己的 API 密钥\n<br />\u00A0 \u00A0- `ModelName`：你的接口实际支持的模型名\n<br />\u00A0 \u00A0- `ApplyTranslation`：保持 `true`（强制以简体中文回复）\n<br />\u00A0 \u00A0- `TypedResponses`：推荐 `Always`（每轮对话都能自由打字回复）\n<br />\u00A0 \u00A0- `InitiateTypedDialogueKey`：默认 `LeftAlt`（左 Alt 键，不会被中文输入法拦截）\n<br />4. 通过 SMAPI 启动星露谷物语。\n<br />5. 游戏内操作：\n<br />\u00A0 \u00A0- 像平常一样找村民聊天，或**按住左 Alt + 右键点击村民**直接弹出打字输入框。\n<br />\u00A0 \u00A0- 每次 AI 回复后，选择第一项 **`*打字回复 / 继续聊*`** 即可连续多轮聊天、追问或砍价。\n<br />\u00A0 \u00A0- 可以直接问村民有什么能卖的、讲价讨价还价；谈妥成交后会自动检查金币和背包空位，确认物品成功放入背包后才扣款（背包满不会扣钱）。\n<br />\u00A0 \u00A0- 聊开心了 NPC 还可能主动送你小礼物。\n<br />6. SMAPI 控制台命令：\n<br />\u00A0 \u00A0- `vt_persona &lt;NPC英文名&gt; &lt;内容&gt;`：设置 NPC 自定义人设或共同记忆（自动保存到 CustomPersonas.json）\n<br />\u00A0 \u00A0- `vt_memory &lt;NPC英文名&gt;`：查看该 NPC 的自定义人设与最新 10 条记忆\n<br />\u00A0 \u00A0- `vt_clear_memory &lt;NPC英文名|all&gt;`：清除指定 NPC 或全部村民的对话记忆\n<br />\u00A0 \u00A0- `vt_gossip`：查看当前鹈鹕镇流传的八卦消息",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/58296",
+	"Version": "0.0.2",
+	"Updated": "2027-01-01T10:47:21+00:00",
+	"Downloads": [
+		{
+			"Id": 198312,
+			"Type": "Main",
+			"DisplayName": "ValleyTalk-CN 0.0.2",
+			"FileName": "64/0e/ab/640eab97-274e-49f5-a43c-04a59343f8f8",
+			"Description": "",
+			"Version": "0.0.2",
+			"SizeInBytes": 296903,
+			"Uploaded": "2027-01-01T10:47:21+00:00",
+			"Mods": [
+				{
+					"Id": "dandm1.ValleyTalk",
+					"DisplayName": "ValleyTalk",
+					"Type": "Smapi",
+					"RelativePath": "ValleyTalk\\ValleyTalk",
+					"Manifest": {
+						"Name": "ValleyTalk",
+						"Description": "Infinite dialogue for Stardew Valley",
+						"Author": "dandm1",
+						"Version": "0.0.2",
+						"MinimumApiVersion": "4.1.0",
+						"EntryDll": "ValleyTalk.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:30319"
+						],
+						"UniqueId": "dandm1.ValleyTalk"
+					}
+				},
+				{
+					"Id": "dandm1.CPValleyTalk",
+					"DisplayName": "ValleyTalk Content Pack",
+					"Type": "ContentPack",
+					"RelativePath": "ValleyTalk\\[CP] ValleyTalk Base",
+					"Manifest": {
+						"Name": "ValleyTalk Content Pack",
+						"Description": "CP Infinite dialogue for Stardew Valley",
+						"Author": "dandm1",
+						"Version": "0.0.2",
+						"MinimumApiVersion": "4.1.0",
+						"ContentPackFor": {
+							"UniqueId": "Pathoschild.ContentPatcher"
+						},
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:30319"
+						],
+						"UniqueId": "dandm1.CPValleyTalk"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342585000,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444984,
+		"UploaderId": 276140146,
+		"CategoryId": 20,
+		"Adult": false
+	}
+}
