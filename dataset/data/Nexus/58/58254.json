@@ -1,0 +1,55 @@
+{
+	"Site": "Nexus",
+	"Id": 58254,
+	"Name": "Multiply Skill and Mastery XP",
+	"Author": "ThixoR",
+	"Description": "[size=5][b]Multiply Skill &amp; Mastery XP[/b][/size]\n<br />\n<br />A lightweight [b]SMAPI[/b] mod for [b]Stardew Valley 1.6+[/b] that lets you multiply experience (XP) gained for all five core skills ([b]Farming[/b], [b]Fishing[/b], [b]Foraging[/b], [b]Mining[/b], [b]Combat[/b]) and [b]Mastery[/b] — configurable from [b]x0.25[/b] to [b]x10.0[/b] via [url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu (GMCM)[/url], config.json, or SMAPI console commands.\n<br />\n<br />Whether you want faster progression ([b]&gt; x1.0[/b]) to cut down the grind or a slower challenge playthrough ([b]&lt; x1.0[/b]), you can tune XP globally, per skill/Mastery, or automatically by save year.\n<br />\n<br />[line]\n<br />[size=4][b]Features[/b][/size]\n<br />\n<br />[list]\n<br />[*][b]Flexible multipliers (x0.25 – x10.0):[/b] Defaults to [b]x2.0[/b], adjustable in [b]0.25[/b] steps through GMCM, config.json, or live SMAPI console commands.[/*]\n<br />[*][b]Three scaling modes (with live-locked GMCM controls):[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0[*][b]Global mode:[/b] One multiplier applied to all enabled skills and Mastery.\n<br />\u00A0 [/*]\n<br />[*][b]Per-skill mode:[/b] Independent multipliers and individual enable/disable toggles for [b]Farming[/b], [b]Fishing[/b], [b]Foraging[/b], [b]Mining[/b], [b]Combat[/b], and [b]Mastery[/b].\n<br />\u00A0 [/*]\n<br />[*][b]Year progression mode (optional):[/b] Automatically adjusts your multiplier based on the current save year ([b]Year 1[/b] default [b]x2.5[/b], [b]Year 2[/b] default [b]x1.75[/b], [b]Year 3+[/b] default [b]x1.0[/b]), with a HUD notification on Spring 1 of Year 2 and Year 3.\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[*][b]Clean Mastery scaling (no double-stacking):[/b] Once all five core skills reach Level 10, Mastery XP is calculated independently from raw activity XP while preserving Stardew Valley 1.6's vanilla [b]50% Farming contribution rate[/b]. For example, setting Mining to [b]x2[/b] and Mastery to [b]x3[/b] grants [b]x3[/b] Mastery XP — never [b]x6[/b].[/*]\n<br />[*][b]Fractional XP accumulator (split-screen safe):[/b] Decimal remainders are buffered separately per skill and for Mastery so small XP gains with fractional multipliers (like 1 XP × 0.25 or 3 XP × 1.5) never lose XP to integer rounding.[/*]\n<br />[*][b]Optional Skill Books scaling (off by default):[/b] Toggle MultiplySkillBooks to decide whether Skill Books, Book of Stars, and re-read books stay vanilla or use your active multipliers.[/*]\n<br />[*][b]Skills tab XP progress bars &amp; tooltips (on by default):[/b] Draws subtle Stardew-styled mini progress bars below skills under Level 10 and adds hover tooltips to every skill row (without touching Level 5/10 profession tooltips) and the Mastery bar (both unlocked and locked ???), displaying current level progress, [b]XP remaining to the next level[/b], total XP, and your active multiplier. Can be toggled locally per player via ShowSkillsPageXpInfo.[/*]\n<br />[*][b]Multiplayer Co-op Sync (Host → Farmhands):[/b] When farmhands also install the mod, the host automatically syncs active XP settings on join and whenever updated live via GMCM or console commands. Farmhands' local config.json is never overwritten, and GMCM shows read-only host values while connected.[/*]\n<br />[*][b]Full game localization:[/b] Translated into all 12 official Stardew Valley languages: English, Español, Português, Français, Deutsch, Italiano, 日本語, 한국어, Русский, 中文, Türkçe, and Magyar.[/*]\n<br />[/list]\n<br />[line]\n<br />[size=4][b]Requirements &amp; Installation[/b][/size]\n<br />\n<br />[list]\n<br />[*][b]Stardew Valley 1.6.14+[/b][/*]\n<br />[*][url=https://smapi.io/][b]SMAPI 4.0.0+[/b][/url][/*]\n<br />[*][i](Optional, recommended)[/i] [url=https://www.nexusmods.com/stardewvalley/mods/5098][b]Generic Mod Config Menu (GMCM)[/b][/url] for in-game configuration[/*]\n<br />[/list]\n<br />[b]How to install:[/b]\n<br />[list=1]\n<br />[*]Install SMAPI.[/*]\n<br />[*]Unzip MultiplySkillMasteryXP into your Stardew Valley/Mods folder.[/*]\n<br />[*]Launch the game via SMAPI and configure your multipliers in GMCM or config.json.[/*]\n<br />[/list]\n<br />[line]\n<br />[size=4][b]SMAPI Console Commands[/b][/size]\n<br />\n<br />Inspect or tweak settings live without restarting:\n<br />[list]\n<br />[*][code]expm_status[/code]— Shows active mode, multipliers, multiplayer sync state, and current skill/Mastery XP progress (including remaining XP and buffered decimal remainders).[/*]\n<br />[*][code]expm_set &lt;value&gt;[/code]— Sets the global multiplier (e.g. expm_set 2.5).[/*]\n<br />[*][code]expm_set &lt;farming|fishing|foraging|mining|combat|mastery&gt; &lt;value|on|off&gt;[/code]— Sets a skill/Mastery multiplier or toggles it on/off.[/*]\n<br />[*][code]expm_set books &lt;on|off&gt;[/code]— Toggles multiplier support for Skill Books and Book of Stars.[/*]\n<br />[*][code]expm_set year [1|2|3 &lt;value&gt; | &lt;y1&gt; &lt;y2&gt; &lt;y3&gt;][/code]— Enables/updates Year progression multipliers.[/*]\n<br />[*][code]expm_set global[/code]— Switches back to Global mode.[/*]\n<br />[*][code]expm_reload[/code]— Reloads config.json from disk live (and broadcasts to connected farmhands if hosting).[/*]\n<br />[/list]\n<br />[line]\n<br />[size=4][b]Configuration ([/b][/size]config.json[b][size=4])[/size][/b]\n<br />\n<br />[spoiler]\n<br />[code]{\n<br />\u00A0 \"ExperienceMultiplier\": 2.0,\n<br />\u00A0 \"MultiplySkillBooks\": false,\n<br />\u00A0 \"ShowSkillsPageXpInfo\": true,\n<br />\u00A0 \"UseSkillMultipliers\": false,\n<br />\u00A0 \"UseYearScaling\": false,\n<br />\u00A0 \"Year1Multiplier\": 2.5,\n<br />\u00A0 \"Year2Multiplier\": 1.75,\n<br />\u00A0 \"Year3PlusMultiplier\": 1.0,\n<br />\u00A0 \"IncludeFarming\": true,\n<br />\u00A0 \"FarmingMultiplier\": 2.0,\n<br />\u00A0 \"IncludeFishing\": true,\n<br />\u00A0 \"FishingMultiplier\": 2.0,\n<br />\u00A0 \"IncludeForaging\": true,\n<br />\u00A0 \"ForagingMultiplier\": 2.0,\n<br />\u00A0 \"IncludeMining\": true,\n<br />\u00A0 \"MiningMultiplier\": 2.0,\n<br />\u00A0 \"IncludeCombat\": true,\n<br />\u00A0 \"CombatMultiplier\": 2.0,\n<br />\u00A0 \"IncludeMastery\": true,\n<br />\u00A0 \"MasteryMultiplier\": 2.0\n<br />}[/code][/spoiler]\n<br />\n<br />[line]\n<br />[size=4][b]Compatibility &amp; Notes[/b][/size]\n<br />\n<br />\n<br />[list]\n<br />[*][b]Save-safe:[/b] Does not modify save files and can be safely added or removed at any time.[/*]\n<br />[*][b]UI compatibility:[/b] If you use another mod that draws custom XP bars or tooltips on the Skills menu, you can toggle off [b]Show Skills tab XP info[/b] (ShowSkillsPageXpInfo) in GMCM or config.json.[/*]\n<br />[*][b]Multiplayer:[/b] Each player who wants scaled XP needs the mod installed. When both host and farmhands have it installed, the host's XP settings sync automatically.[/*]\n<br />[*][b]Development Note:[/b] This mod is developed using an AI-assisted workflow, with all features, releases, and in-game behavior directed, reviewed, and tested by the author.[/*]\n<br />[*][b]Other XP mods[/b]:\u00A0Avoid running alongside other mods that also multiply skill or Mastery XP, as multipliers may stack unexpectedly.\n<br />[/*]\n<br />[/list]\n<br />\n<br />[line]\n<br />[size=4][b]Source Code &amp; License[/b][/size]\n<br />\n<br />Open source under the MIT License: [url=https://github.com/ThixoRR/MultiplySkillMasteryXP]GitHub — ThixoRR/MultiplySkillMasteryXP[/url]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/58254",
+	"Version": "1.0.0",
+	"Updated": "2027-01-01T02:06:50+00:00",
+	"Downloads": [
+		{
+			"Id": 198238,
+			"Type": "Main",
+			"DisplayName": "MultiplySkillMasteryXP 1.0.0",
+			"FileName": "c4/ae/06/c4ae069b-6144-40ce-b788-778187b99118",
+			"Description": "Initial release for Stardew Valley 1.6.14+ and SMAPI 4.0.0+. Unzip into your Stardew Valley/Mods folder.",
+			"Version": "1.0.0",
+			"SizeInBytes": 65254,
+			"Uploaded": "2027-01-01T02:06:50+00:00",
+			"Mods": [
+				{
+					"Id": "ThixoRR.MultiplySkillMasteryXP",
+					"DisplayName": "Multiply Skill & Mastery XP",
+					"Type": "Smapi",
+					"RelativePath": "MultiplySkillMasteryXP",
+					"Manifest": {
+						"Name": "Multiply Skill & Mastery XP",
+						"Description": "Multiplies experience gained for skills and Mastery (x0.25 to x10, global, per skill, or year progression via GMCM), with fractional XP tracking, Skills tab XP progress bars and tooltips, optional skill book support, and Multiplayer Co-op sync.",
+						"Author": "ThixoRR",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "MultiplySkillMasteryXP.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:58254",
+							"GitHub:ThixoRR/MultiplySkillMasteryXP"
+						],
+						"UniqueId": "ThixoRR.MultiplySkillMasteryXP"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342584926,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342444942,
+		"UploaderId": 81837008,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}
