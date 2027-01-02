@@ -1,0 +1,55 @@
+{
+	"Site": "Nexus",
+	"Id": 58355,
+	"Name": "Multiply Shop and Upgrade Prices",
+	"Author": "ThixoR",
+	"Description": "[size=5][b]Multiply Shop &amp; Upgrade Prices[/b][/size]\n<br />\n<br />A lightweight [b]SMAPI[/b] mod for [b]Stardew Valley 1.6+[/b] that lets you multiply gold [b]buy and upgrade prices[/b] across shops, farm buildings, house &amp; community upgrades, animals, and tool/backpack upgrades — configurable from [b]x0.25 to x10.0[/b] via [url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu (GMCM)[/url], config.json, or SMAPI console commands.\n<br />\n<br />Whether you want a relaxed discount economy ([b]&lt; x1.0[/b]) or a hardcore spending challenge ([b]&gt; x1.0[/b] or real-world-style inflation), you can tune prices globally, per category, by fixed save year, or with [b]dynamic random annual inflation &amp; deflation[/b].\n<br />\n<br />[size=4][b]Features[/b][/size]\n<br />[list]\n<br />[*][b]Flexible multipliers (x0.25 – x10.0):[/b] Defaults to [b]x2.0[/b], adjustable in [b]0.25[/b] steps through GMCM, config.json, or live SMAPI console commands.[/*]\n<br />[*][b]Three scaling modes (with live-locked GMCM controls):[/b]\n<br />\u00A0\n<br />[list]\n<br />\u00A0\n<br />[*][b]Global mode:[/b] One multiplier applied to all enabled categories.\n<br />\u00A0 [/*]\n<br />[*][b]Per-category mode:[/b] Independent multipliers and individual enable/disable toggles for 6 categories: [i]Seeds &amp; Farming[/i], [i]General Shops &amp; Food[/i], [i]Animals[/i], [i]Buildings &amp; House Upgrades[/i] (Robin's farm buildings, Wizard's magical buildings, Farmhouse upgrades, paid Home Renovations &amp; Community Upgrades), [i]Tool Upgrades &amp; Backpack[/i], and optional [i]Furniture &amp; Cosmetics[/i] (off by default).\n<br />\u00A0 [/*]\n<br />[*][b]Year progression &amp; Dynamic Annual Inflation (optional):[/b] Automatically adjusts buy prices based on the current save year — choose fixed progressive tiers (Year 1 default [b]x1.0[/b], Year 2 default [b]x1.5[/b], Year 3+ default [b]x2.0[/b]) or enable [b]Randomize yearly inflation[/b] to roll a compound annual inflation/deflation rate every Spring 1 starting in Year 2 (default [b]-15%[/b] to [b]+50%[/b]), persisted per farm with a Spring 1 HUD notification.\n<br />\u00A0 [/*]\n<br />[/list][/*]\n<br />[*][b]Vanilla &amp; last-year price comparison (on by default):[/b] Appends clean vanilla price comparisons (e.g. [i]Vanilla: 30g (x2)[/i]) to shop, building, animal, and upgrade tooltips — plus last year's price and rate (e.g. [i]Last year: 31g (+9%)[/i]) from Year 2 onward in random annual inflation mode. Can be toggled locally per player via ShowVanillaPriceComparison (even by farmhands).[/*]\n<br />[*][b]Buy-price only &amp; strict currency safety:[/b] Never touches sell prices (sellToStorePrice or FarmAnimal.getSellPrice), staying 100% compatible with [url=https://www.nexusmods.com/stardewvalley/mods/57016]Multiply Farm &amp; Artisan Prices[/url]. Scales [b]gold (g) only[/b]: Star Tokens, Casino Qi Coins, Qi Gems, barter item counts (Desert/Island Trader, Calico Eggs, Clint's 5 metal bars), free [b]0g[/b] catalogue items, and shop buyback prices stay untouched. Enforces a [b]&gt;= 1g[/b] floor on paid items and clamps to int.MaxValue (so even the Gold Clock at [b]x10[/b] works safely).[/*]\n<br />[*][b]Automatic modded shop support &amp; exclusions:[/b] Hooks Stardew Valley 1.6's unified ShopMenu and CarpenterMenu, automatically supporting Stardew Valley Expanded, Ridgeside Village, and Content Patcher shops. Exclude specific shops or items/buildings/animals in config.json via ExcludeShopIds and ExcludeItemIds.[/*]\n<br />[*][b]Optional Per-Save Settings (SaveData[/b][b]):[/b] Enable [b]Per-save settings[/b] in GMCM (or msup_set persave on) to keep separate economies per farm without modifying global config.json.[/*]\n<br />[*][b]Multiplayer Co-op Sync (Host → Farmhands):[/b] When farmhands also install the mod, the host automatically syncs active multipliers, categories, exclusions, and annual inflation history on join and whenever updated live via GMCM or console commands. Farmhands' local config.json is never overwritten, and GMCM shows read-only host values while connected.[/*]\n<br />[*][b]Full game localization:[/b] Translated into all 12 official Stardew Valley languages: English, Español, Português, Français, Deutsch, Italiano, 日本語, 한국어, Русский, 中文, Türkçe, and Magyar.[/*]\n<br />[/list]\n<br />[size=4][b]Requirements &amp; Installation[/b][/size]\n<br />[list]\n<br />[*]Stardew Valley [b]1.6.14+[/b][/*]\n<br />[*][url=https://smapi.io/]SMAPI 4.0.0+[/url][/*]\n<br />[*][i](Optional, recommended)[/i] [url=https://www.nexusmods.com/stardewvalley/mods/5098]Generic Mod Config Menu (GMCM)[/url] for in-game configuration[/*]\n<br />[/list]\n<br />[b]How to install:[/b]\n<br />[list=1]\n<br />[*]Install SMAPI.[/*]\n<br />[*]Unzip MultiplyShopUpgradePrices into your Stardew Valley/Mods folder.[/*]\n<br />[*]Launch the game via SMAPI and configure your multipliers in GMCM or config.json.[/*]\n<br />[/list]\n<br />[size=4][b]SMAPI Console Commands[/b][/size]\n<br />Inspect or tweak settings live without restarting:\n<br />[list]\n<br />[*][code]msup_status[/code]— Shows active mode, multipliers, annual inflation status, enabled categories, exclusion counts, and multiplayer sync state.[/*]\n<br />[*][code]msup_set &lt;value&gt;[/code]— Sets the global multiplier (e.g. msup_set 2.5).[/*]\n<br />[*][code]msup_set &lt;seeds|shops|animals|buildings|tools|furniture&gt; &lt;value|on|off&gt;[/code]— Sets a category multiplier or toggles it on/off.[/*]\n<br />[*][code]msup_set year [1|2|3 &lt;value&gt; | &lt;y1&gt; &lt;y2&gt; &lt;y3&gt;][/code]— Enables/updates fixed Year progression multipliers.[/*]\n<br />[*][code]msup_set inflation &lt;on|off | &lt;min%&gt; &lt;max%&gt;&gt;[/code]— Toggles dynamic random annual inflation or sets its min/max % range (e.g. msup_set inflation -15 50).[/*]\n<br />[*][code]msup_set persave &lt;on|off&gt;[/code]— Enables or disables per-save settings for the current farm.[/*]\n<br />[*][code]msup_set global[/code]— Switches back to Global mode.[/*]\n<br />[*][code]msup_reload[/code]— Reloads\n<br />[code]config.json[/code]from disk live (and broadcasts to connected farmhands if hosting).[/*]\n<br />[/list]\n<br />[size=4][b]Configuration (config.json)[/b][/size]\n<br />[spoiler][code]{\n<br />\u00A0 \"PriceMultiplier\": 2.0,\n<br />\u00A0 \"UseCategoryMultipliers\": false,\n<br />\u00A0 \"UseYearScaling\": false,\n<br />\u00A0 \"Year1Multiplier\": 1.0,\n<br />\u00A0 \"Year2Multiplier\": 1.5,\n<br />\u00A0 \"Year3PlusMultiplier\": 2.0,\n<br />\u00A0 \"UseRandomAnnualInflation\": false,\n<br />\u00A0 \"MinAnnualInflationPercent\": -15,\n<br />\u00A0 \"MaxAnnualInflationPercent\": 50,\n<br />\u00A0 \"IncludeSeeds\": true,\n<br />\u00A0 \"SeedsMultiplier\": 2.0,\n<br />\u00A0 \"IncludeGeneralShops\": true,\n<br />\u00A0 \"GeneralShopsMultiplier\": 2.0,\n<br />\u00A0 \"IncludeAnimals\": true,\n<br />\u00A0 \"AnimalsMultiplier\": 2.0,\n<br />\u00A0 \"IncludeBuildings\": true,\n<br />\u00A0 \"BuildingsMultiplier\": 2.0,\n<br />\u00A0 \"IncludeToolsAndBackpack\": true,\n<br />\u00A0 \"ToolsAndBackpackMultiplier\": 2.0,\n<br />\u00A0 \"IncludeFurniture\": false,\n<br />\u00A0 \"FurnitureMultiplier\": 2.0,\n<br />\u00A0 \"ExcludeShopIds\": [],\n<br />\u00A0 \"ExcludeItemIds\": [],\n<br />\u00A0 \"ShowVanillaPriceComparison\": true\n<br />}[/code][/spoiler]\n<br />\n<br />[size=4][b]Compatibility &amp; Notes[/b][/size]\n<br />[list]\n<br />[*][b]Save-safe:[/b] Does not permanently alter vanilla game data and can be safely added or removed at any time (optional per-save settings and annual inflation history are stored cleanly in SMAPI SaveData).[/*]\n<br />[*][b]UI compatibility:[/b] Works cleanly alongside [i]UI Info Suite 2[/i]. If you prefer vanilla-only tooltips, toggle off [i]Show vanilla price comparison[/i] (ShowVanillaPriceComparison) in GMCM or config.json.[/*]\n<br />[*][b]Companion mods (Multiply Series):[/b] Designed to pair seamlessly with [url=https://www.nexusmods.com/stardewvalley/mods/57016]Multiply Farm &amp; Artisan Prices[/url] (sell prices) and [url=https://www.nexusmods.com/stardewvalley/mods/58254]Multiply Skill &amp; Mastery XP[/url] (skill &amp; Mastery XP).[/*]\n<br />[*][b]Multiplayer:[/b] Each player who wants scaled shop and upgrade prices needs the mod installed. When both host and farmhands have it installed, the host's active settings and inflation history sync automatically.[/*]\n<br />[*][b]Development Note:[/b] This mod is developed using an AI-assisted workflow, with all features, releases, and in-game behavior directed, reviewed, and tested by the author.[/*]\n<br />[*][b]Other shop-price mods:[/b] Avoid running alongside other mods that globally multiply shop buy prices, as multipliers may stack unexpectedly — or exclude overlapping shops/items using ExcludeShopIds\n<br /> and ExcludeItemIds.[/*]\n<br />[/list]\n<br />[size=4][b]Source Code &amp; License[/b][/size]\n<br />Open source under the MIT License: [url=https://github.com/ThixoRR/MultiplyShopUpgradePrices]GitHub — ThixoRR/MultiplyShopUpgradePrices[/url]",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/58355",
+	"Version": "1.0.0",
+	"Updated": "2027-01-02T04:29:04+00:00",
+	"Downloads": [
+		{
+			"Id": 198504,
+			"Type": "Main",
+			"DisplayName": "MultiplyShopUpgradePrices 1.0.0",
+			"FileName": "90/16/68/901668ac-8653-4eb2-9603-10d753484e54",
+			"Description": "SMAPI mod for Stardew Valley 1.6.14+ (GMCM optional). Multiplies buy &amp; upgrade prices (x0.25-x10) with Global, Per-category, Year scaling &amp; Dynamic Annual Inflation modes, price comparisons, per-save settings, Co-op sync, and 12 languages.",
+			"Version": "1.0.0",
+			"SizeInBytes": 90635,
+			"Uploaded": "2027-01-02T04:29:04+00:00",
+			"Mods": [
+				{
+					"Id": "ThixoRR.MultiplyShopUpgradePrices",
+					"DisplayName": "Multiply Shop & Upgrade Prices",
+					"Type": "Smapi",
+					"RelativePath": "MultiplyShopUpgradePrices",
+					"Manifest": {
+						"Name": "Multiply Shop & Upgrade Prices",
+						"Description": "Multiplies buy prices across shops, farm buildings, house upgrades, animals, and tool/backpack upgrades (x0.25 to x10, global, per category, year progression, or dynamic annual inflation), with Co-op sync and per-save settings.",
+						"Author": "ThixoRR",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "MultiplyShopUpgradePrices.dll",
+						"Dependencies": [],
+						"UpdateKeys": [
+							"Nexus:58355",
+							"GitHub:ThixoRR/MultiplyShopUpgradePrices"
+						],
+						"UniqueId": "ThixoRR.MultiplyShopUpgradePrices"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342585192,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342445043,
+		"UploaderId": 81837008,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}
