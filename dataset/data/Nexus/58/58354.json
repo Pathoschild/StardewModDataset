@@ -1,0 +1,52 @@
+{
+	"Site": "Nexus",
+	"Id": 58354,
+	"Name": "Mouse Farmer",
+	"Author": "DEANZN",
+	"Description": "Mouse Farmer\n<br />[b]Play Stardew Valley using your mouse.[/b] Click anywhere on the screen and your character will walk there, navigate around obstacles, automatically select the correct tool, and perform the action, including diagonal interactions.\n<br />[b]Version:[/b] 1.0.0\n<br />[b]Author:[/b] SnyX\n<br />[b]Requires:[/b] SMAPI 4.0 or higher\n<br />[b]Tested on:[/b] Stardew Valley 1.6.15 with SMAPI 4.5.2\n<br />[heading]Features[/heading]\n<br />Targeting\n<br />[list]\n<br />[*]The targeting square follows your mouse at any distance without holding Shift.[/*]\n<br />[*]A second square highlights the target while your character moves toward it.[/*]\n<br />[/list]Movement\n<br />[list]\n<br />[*]Eight-directional movement with obstacle avoidance.[/*]\n<br />[*]If a target is unreachable, your character moves to the closest accessible point and stops.[/*]\n<br />[*]Clicking a map exit takes you to the next area.[/*]\n<br />[/list]Automatic Tool Selection\n<br />[table][tr][th]Target[/th]\n<br />[th]Action[/th]\n<br />[/tr]\n<br />[tr][td]Stones and large boulders[/td]\n<br />[td]Pickaxe[/td]\n<br />[/tr]\n<br />[tr][td]Twigs, logs and trees (including stumps)[/td]\n<br />[td]Axe[/td]\n<br />[/tr]\n<br />[tr][td]Weeds and dead crops[/td]\n<br />[td]Scythe[/td]\n<br />[/tr]\n<br />[tr][td]Artifact spots[/td]\n<br />[td]Hoe[/td]\n<br />[/tr]\n<br />[tr][td]Dry crops[/td]\n<br />[td]Watering Can[/td]\n<br />[/tr]\n<br />[tr][td]Mature crops[/td]\n<br />[td]Harvest by hand or with the Scythe[/td]\n<br />[/tr]\n<br />[tr][td]Monsters[/td]\n<br />[td]Weapon — one attack per click[/td]\n<br />[/tr]\n<br />[/table][list]\n<br />[*]Tool swings repeat until the target breaks and stop when stamina is nearly depleted.[/*]\n<br />[*]Automatically searches your entire inventory for the correct tool and restores your previously held item afterward.[/*]\n<br />[/list]Remote Interactions\n<br />[list]\n<br />[*]Open chests, operate machines, open doors, talk to NPCs, pet animals, and collect items from the ground.[/*]\n<br />[*]Plant seeds, apply fertilizer, and place objects.[/*]\n<br />[*]With the Hoe equipped, till the selected tile.[/*]\n<br />[*]With the Watering Can equipped, refill it from a water source.[/*]\n<br />[/list]Safety Features\n<br />[list]\n<br />[*]Prevents accidental damage to growing crops, chests, machines, and fences.[/*]\n<br />[*]Does not chop trees with tappers attached.[/*]\n<br />[*]Only cuts saplings if the Axe is already equipped, and grass if the Scythe is equipped.[/*]\n<br />[/list][heading]Controls[/heading]\n<br />[table][tr][th]Input[/th]\n<br />[th]Action[/th]\n<br />[/tr]\n<br />[tr][td]Left Click[/td]\n<br />[td]Move to the target and perform the action[/td]\n<br />[/tr]\n<br />[tr][td]Hold Left Click[/td]\n<br />[td]Follow the cursor or continue to the next targets[/td]\n<br />[/tr]\n<br />[tr][td]Right Click (distant)[/td]\n<br />[td]Move or interact without using tools[/td]\n<br />[/tr]\n<br />[tr][td]Shift + Click[/td]\n<br />[td]Force the currently held tool, bypassing safety protections[/td]\n<br />[/tr]\n<br />[tr][td]WASD or Esc[/td]\n<br />[td]Cancel the current action[/td]\n<br />[/tr]\n<br />[tr][td]F9[/td]\n<br />[td]Enable or disable the mod[/td]\n<br />[/tr]\n<br />[/table][heading]Configuration (\n<br />[code]config.json[/code])[/heading]\n<br />[table][tr][th]Option[/th]\n<br />[th]Default[/th]\n<br />[th]Description[/th]\n<br />[/tr]\n<br />[tr][td][code]ToggleKey[/code][/td]\n<br />[td][code]F9[/code][/td]\n<br />[td]Toggles the mod on or off[/td]\n<br />[/tr]\n<br />[tr][td][code]ForceToolKey[/code][/td]\n<br />[td][code]LeftShift[/code][/td]\n<br />[td]Forces the currently held tool[/td]\n<br />[/tr]\n<br />[tr][td][code]ShowTile[/code][/td]\n<br />[td][code]true[/code][/td]\n<br />[td]Displays targeting squares[/td]\n<br />[/tr]\n<br />[tr][td][code]AutoSelectTool[/code][/td]\n<br />[td][code]true[/code][/td]\n<br />[td]Automatically switches tools[/td]\n<br />[/tr]\n<br />[tr][td][code]RestoreItem[/code][/td]\n<br />[td][code]true[/code][/td]\n<br />[td]Restores the previously held item[/td]\n<br />[/tr]\n<br />[tr][td][code]StopAtStamina[/code][/td]\n<br />[td][code]2.0[/code][/td]\n<br />[td]Stamina threshold for stopping repeated actions[/td]\n<br />[/tr]\n<br />[/table][heading]Installation[/heading]\n<br />[list=1]\n<br />[*]Install SMAPI.[/*]\n<br />[*]Place the \n<br />[code]MouseFarmer[/code]folder inside your game's \n<br />[code]Mods[/code]folder.[/*]\n<br />[*]Launch the game through SMAPI.[/*]\n<br />[/list]To uninstall, simply delete the \n<br />[code]MouseFarmer[/code]folder. The mod does not store any custom data in your save file.\n<br />[heading]Limitations[/heading]\n<br />[list]\n<br />[*]Vanilla controls remain active while riding a horse, sitting, swimming, fishing, or during festivals and cutscenes.[/*]\n<br />[*]Furniture and wallpaper are placed using the original game mechanics.[/*]\n<br />[*]Closed gates are treated as obstacles. Click them to open them.[/*]\n<br />[/list][b]Not yet tested:[/b] Multiplayer, controller support, mines, animals, and continuous actions while holding the mouse button.\n<br />[heading]Feedback[/heading]\n<br />Bug reports, suggestions, and feedback are always welcome!",
+	"PageUrl": "https://www.nexusmods.com/stardewvalley/mods/58354",
+	"Version": "1",
+	"Updated": "2027-01-02T03:23:47+00:00",
+	"Downloads": [
+		{
+			"Id": 198497,
+			"Type": "Main",
+			"DisplayName": "MouseFarmer",
+			"FileName": "68/92/4f/68924f1f-6f3b-4c3b-a84a-1f9ae6ac48d8",
+			"Description": "",
+			"Version": "1",
+			"SizeInBytes": 13221,
+			"Uploaded": "2027-01-02T03:23:47+00:00",
+			"Mods": [
+				{
+					"Id": "SnyX.MouseFarmer",
+					"DisplayName": "Mouse Farmer",
+					"Type": "Smapi",
+					"RelativePath": "MouseFarmer",
+					"Manifest": {
+						"Name": "Mouse Farmer",
+						"Description": "Jogue com o mouse: clique em qualquer lugar e o personagem vai ate la, escolhe a ferramenta e interage, inclusive na diagonal.",
+						"Author": "SnyX",
+						"Version": "1.0.0",
+						"MinimumApiVersion": "4.0.0",
+						"EntryDll": "MouseFarmer.dll",
+						"Dependencies": [],
+						"UpdateKeys": [],
+						"UniqueId": "SnyX.MouseFarmer"
+					}
+				}
+			],
+			"OtherFields": {
+				"Uid": 5596342585185,
+				"CategoryId": 1,
+				"Primary": true
+			}
+		}
+	],
+	"OtherFields": {
+		"Uid": 5596342445042,
+		"UploaderId": 274852747,
+		"CategoryId": 3,
+		"Adult": false
+	}
+}
